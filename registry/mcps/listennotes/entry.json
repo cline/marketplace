@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "listennotes",
+  "type": "mcp",
+  "name": "Podcast Search by Listen Notes",
+  "tagline": "Podcast search, PR leads, media monitoring, and transcription",
+  "description": "Search podcasts and episodes, research guest interviews, find available producer contacts, and monitor podcast mentions. Read publisher-provided transcripts when available or generate speaker-labeled transcripts on demand after reviewing an estimate and approving it in chat. View current-cycle Podcast API usage and billing. Some fields and tools require PRO or ENTERPRISE access.",
+  "author": { "name": "Listen Notes, Inc.", "url": "https://www.listennotes.com/" },
+  "homepage": "https://www.listennotes.com/api/mcp/",
+  "repo": "https://github.com/PodcastAPI/skills",
+  "icon": "https://raw.githubusercontent.com/PodcastAPI/skills/main/plugins/podcast-search-cursor/assets/logo.png",
+  "tags": ["research", "marketing", "data"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["ListenNotes", "--transport", "http", "https://mcp.listennotes.com/mcp/"],
+    "notes": "At the Authentication prompt, choose OAuth. At the OAuth client ID prompt, leave it empty and press Enter for dynamic registration. Sign in to Listen Notes and select a Podcast API app when prompted. MCP is free; Podcast API usage follows the selected app's plan and billing."
+  }
+}
