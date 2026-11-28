@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "restockalerts",
+  "type": "mcp",
+  "name": "RestockAlerts \u2014 Herm\u00e8s Bag Restock Tracker",
+  "tagline": "Herm\u00e8s Picotin, Lindy and Bolide sizes, colors and restock history, plus your own restock alerts.",
+  "description": "Herm\u00e8s Picotin, Lindy and Bolide sizes, colors and restock history, plus your own restock alerts.\n\nThis is a remotely hosted MCP server (Streamable HTTP at `https://mcp.restockalerts.com/mcp`). Public tools work without a login. Account tools use OAuth 2.1 with PKCE and dynamic client registration.\n\nProduct guides on [RestockAlerts](https://restockalerts.com/): [Bolide](https://restockalerts.com/hermes/bolide/), [Evelyne](https://restockalerts.com/hermes/evelyne/), [Garden Party](https://restockalerts.com/hermes/garden-party/), [Lindy](https://restockalerts.com/hermes/lindy/), and [Picotin](https://restockalerts.com/hermes/picotin/). Japanese guides: [\u30a8\u30eb\u30e1\u30b9\u30aa\u30f3\u30e9\u30a4\u30f3\u901f\u5831](https://restockalerts.com/ja/), [\u30dc\u30ea\u30fc\u30c9](https://restockalerts.com/ja/hermes/bolide/), [\u30a8\u30d6\u30ea\u30f3](https://restockalerts.com/ja/hermes/evelyne/), [\u30ac\u30fc\u30c7\u30f3\u30d1\u30fc\u30c6\u30a3](https://restockalerts.com/ja/hermes/garden-party/), [\u30ea\u30f3\u30c7\u30a3](https://restockalerts.com/ja/hermes/lindy/), [\u30d4\u30b3\u30bf\u30f3](https://restockalerts.com/ja/hermes/picotin/).",
+  "author": {
+    "name": "RestockAlerts",
+    "url": "https://restockalerts.com/"
+  },
+  "homepage": "https://restockalerts.com/",
+  "repo": "https://github.com/restockalerts/restockalerts-mcp",
+  "icon": "./icon.png",
+  "tags": ["business"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "restockalerts",
+      "--transport",
+      "http",
+      "https://mcp.restockalerts.com/mcp"
+    ],
+    "notes": "Public tools do not require a RestockAlerts account. To view or change saved alerts, complete the client's OAuth sign-in in the browser. See https://github.com/restockalerts/restockalerts-mcp for setup."
+  }
+}
