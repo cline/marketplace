@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "dealport",
+  "type": "mcp",
+  "name": "Dealport",
+  "tagline": "Cited US private company, building, parcel, and owner intelligence for agents",
+  "description": "Dealport (com.dealport/dealport on the Official MCP Registry) is the SMB knowledge layer for AI agents and humans, covering 28M+ US private companies, the commercial buildings and 50-state property parcels they own, and the verified human principals behind them, backed by primary public-filing citations. Exposes 47 MCP tools including keyless $0.00 US company market sizing (preview_companies), cited company and NYC building Records (search_companies, search_buildings, get_record at $0.01), 50-state parcel lookup (lookup_property), LLC corporate officer unmasking (resolve_llc_owner), public filings, import manifests, federal contracts, tax exemptions, and permits (preview_market_records, search_market_records), warm connection paths (find_connection), verified human owner contacts (find_owner at $0.09 on hit, $0.00 on miss), deep company research (research_company at $0.50), Projects, Playbooks, and double-opt-in owner introductions through Avery (Dealport's AI outreach specialist, who always discloses she is an AI; $0.02 per email, $25.00 per accepted Warm Yes introduction). API Pro accounts start with a $5.00 free balance on pay-as-you-go (https://app.dealport.com/llms.txt).",
+  "author": {
+    "name": "Dealport",
+    "url": "https://dealport.com"
+  },
+  "homepage": "https://dealport.com",
+  "repo": "https://github.com/Dealport-HQ/dealport",
+  "tags": [
+    "research",
+    "data",
+    "business",
+    "sales",
+    "finance"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "dealport",
+      "--transport",
+      "http",
+      "https://app.dealport.com/api/mcp"
+    ],
+    "notes": "Supports keyless $0.00 preview_companies market sizing out of the box, OAuth 2.1 browser sign-in, or --header 'Authorization: Bearer dp_live_...' ($5.00 free starting balance at https://app.dealport.com/connect?tab=keys). Also available over stdio via npx -y dealport mcp serve."
+  }
+}
