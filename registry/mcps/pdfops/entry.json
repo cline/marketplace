@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "pdfops",
+  "type": "mcp",
+  "name": "PDFops",
+  "tagline": "Fill, inspect, merge, split, edit and create PDFs from your agent",
+  "description": "A remote MCP server with 24 deterministic PDF tools: list a form's AcroForm fields and fill them, merge, split, rotate, extract or delete pages, watermark, add page numbers, protect or unlock, create PDFs from text, Markdown, HTML, images or invoice data, and extract text and tables. Sources are https URLs or base64 data URIs; results come back inline as PDFs. The first 100 calls per IP each month need no key or sign-in.",
+  "author": { "name": "PDFops", "url": "https://pdfops.dev" },
+  "homepage": "https://pdfops.dev/mcp",
+  "repo": "https://github.com/pdfops/pdfops-mcp",
+  "icon": "./icon.svg",
+  "tags": ["productivity", "business"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["pdfops", "--transport", "http", "https://pdfops.dev/api/mcp"]
+  }
+}
