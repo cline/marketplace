@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "pdf-workflows",
+  "type": "skill",
+  "name": "PDF Workflows",
+  "tagline": "Call order and gotchas for filling, merging, editing and creating PDFs with the PDFops tools",
+  "description": "Teaches the agent the right order of PDFops MCP calls: inspect a form's fields before filling, make a flat PDF fillable, merge, split and edit pages, create PDFs and invoices, and extract text and tables, plus the facts that are easy to miss (sources, outputs, limits). Pairs with the PDFops MCP server.",
+  "author": { "name": "PDFops", "url": "https://pdfops.dev" },
+  "homepage": "https://github.com/pdfops/pdfops-mcp/tree/main/skills/pdf-workflows",
+  "repo": "https://github.com/pdfops/pdfops-mcp",
+  "icon": "./icon.svg",
+  "tags": ["productivity", "business"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["pdfops/pdfops-mcp", "--skill", "pdf-workflows"]
+  }
+}
