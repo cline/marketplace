@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "gpt-image-acedatacloud",
+  "type": "mcp",
+  "name": "GPT Image by Ace Data Cloud",
+  "tagline": "GPT Image generation, editing and task retrieval through Ace Data Cloud.",
+  "description": "The dedicated GPT Image profile exposes five image generation, editing, model information and task tools. Connect your Ace Data Cloud application with image and task access. Image generation and editing may incur charges. Use the original task ID to retrieve pending results.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/OpenAIMCP/blob/ac899f1ea6dd1d17a0506f227b63f60a7a35bbaf/GPT_IMAGE.md",
+  "repo": "https://github.com/AceDataCloud/OpenAIMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "gpt-image-acedatacloud",
+      "--",
+      "uvx",
+      "--from",
+      "mcp-openai-pro==2026.11.29.0",
+      "mcp-openai-pro",
+      "--profile",
+      "gpt-image"
+    ],
+    "env": [
+      {
+        "name": "ACEDATACLOUD_API_TOKEN",
+        "required": true,
+        "description": "Raw Ace Data Cloud application API key with access to GPT Image and task retrieval.",
+        "url": "https://platform.acedata.cloud/console/applications"
+      }
+    ],
+    "notes": "Install uv first. Add ACEDATACLOUD_API_TOKEN in this server's private environment settings. Use gpt_image_list_models to check the toolset, then select an explicit model before generating."
+  }
+}
