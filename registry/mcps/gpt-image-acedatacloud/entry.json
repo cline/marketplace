@@ -4,12 +4,12 @@
   "type": "mcp",
   "name": "GPT Image by Ace Data Cloud",
   "tagline": "GPT Image generation, editing and task retrieval through Ace Data Cloud.",
-  "description": "GPT Image tools provided by Ace Data Cloud, with your own Ace account. Uses the existing OpenAIMCP server, which also exposes chat/audio tools; this is not an image-only permission boundary. Install the existing remote MCP server, then authorize OAuth or configure your own API Token as described in the guide. Generation and editing may be charged; query the same task ID for pending results. This is an Ace-maintained integration, not a third-party official connector.",
+  "description": "The dedicated GPT Image profile exposes five image generation, editing, model information and task tools. Connect your Ace Data Cloud application with image and task access. Image generation and editing may incur charges. Use the original task ID to retrieve pending results.",
   "author": {
     "name": "Ace Data Cloud",
     "url": "https://acedata.cloud"
   },
-  "homepage": "https://github.com/AceDataCloud/OpenAIMCP/blob/b057f0420e43fd0d0d1f05d52fee1f5a95471b14/docs/cline-gpt-image.md",
+  "homepage": "https://github.com/AceDataCloud/OpenAIMCP/blob/ac899f1ea6dd1d17a0506f227b63f60a7a35bbaf/GPT_IMAGE.md",
   "repo": "https://github.com/AceDataCloud/OpenAIMCP",
   "icon": "./icon.png",
   "tags": [
@@ -21,10 +21,22 @@
   "install": {
     "args": [
       "gpt-image-acedatacloud",
-      "--transport",
-      "http",
-      "https://openai.mcp.acedata.cloud/mcp"
+      "--",
+      "uvx",
+      "--from",
+      "mcp-openai-pro==2026.11.29.0",
+      "mcp-openai-pro",
+      "--profile",
+      "gpt-image"
     ],
-    "notes": "After installation, open the Cline MCP manager and authorize the server through OAuth. Alternatively, follow the guide to register/sign in to Ace, open Applications → General application, copy or create a dedicated API Token, and add one Authorization: Bearer header in your private user MCP settings. Do not use both fixed headers and OAuth. Check current service pricing and balance before generating. Guide: https://github.com/AceDataCloud/OpenAIMCP/blob/b057f0420e43fd0d0d1f05d52fee1f5a95471b14/docs/cline-gpt-image.md"
+    "env": [
+      {
+        "name": "ACEDATACLOUD_API_TOKEN",
+        "required": true,
+        "description": "Raw Ace Data Cloud application API key with access to GPT Image and task retrieval.",
+        "url": "https://platform.acedata.cloud/console/applications"
+      }
+    ],
+    "notes": "Install uv first. Add ACEDATACLOUD_API_TOKEN in this server's private environment settings. Use gpt_image_list_models to check the toolset, then select an explicit model before generating."
   }
 }
