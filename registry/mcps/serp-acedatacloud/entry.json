@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "serp-acedatacloud",
+  "type": "mcp",
+  "name": "SERP by Ace Data Cloud",
+  "tagline": "Search Google and return structured web, image, news, video, and local results.",
+  "description": "Query Google Search, Images, News, Videos, Places, and Maps through the Ace Data Cloud SERP API. Localize supported queries by language or region and use structured results in Cline. Searches may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/SerpMCP#2-use-the-hosted-server-recommended",
+  "repo": "https://github.com/AceDataCloud/SerpMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "research"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "serp-acedatacloud",
+      "--transport",
+      "http",
+      "https://serp.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize SERP with your Ace Data Cloud account."
+  }
+}
