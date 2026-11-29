@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "seedream-acedatacloud",
+  "type": "mcp",
+  "name": "Seedream by Ace Data Cloud",
+  "tagline": "Generate and edit Seedream images from text and reference images.",
+  "description": "Generate images from prompts, edit existing images, and use image decomposition with supported Seedream models through Ace Data Cloud. Retrieve existing results by task ID. Image requests may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/SeedreamMCP#2-use-the-hosted-server-recommended",
+  "repo": "https://github.com/AceDataCloud/SeedreamMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "seedream-acedatacloud",
+      "--transport",
+      "http",
+      "https://seedream.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize Seedream with your Ace Data Cloud account."
+  }
+}
