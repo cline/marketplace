@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "wan-acedatacloud",
+  "type": "mcp",
+  "name": "Wan by Ace Data Cloud",
+  "tagline": "Create Wan videos from prompts or reference images.",
+  "description": "Generate videos from text prompts or starting images through Ace Data Cloud. Discover supported models and resolutions, and retrieve your existing video using its task ID. Video requests may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/WanMCP#2-use-the-hosted-server-recommended",
+  "repo": "https://github.com/AceDataCloud/WanMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "wan-acedatacloud",
+      "--transport",
+      "http",
+      "https://wan.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize Wan with your Ace Data Cloud account."
+  }
+}
