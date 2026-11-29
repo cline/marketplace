@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "veo-acedatacloud",
+  "type": "mcp",
+  "name": "Veo by Ace Data Cloud",
+  "tagline": "Generate Veo videos from text prompts or reference images.",
+  "description": "Create videos from text or reference images through Ace Data Cloud. Look up an existing video by its task ID and use the available model and prompt guides. Video requests may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/VeoMCP#2-use-the-hosted-server-recommended",
+  "repo": "https://github.com/AceDataCloud/VeoMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "veo-acedatacloud",
+      "--transport",
+      "http",
+      "https://veo.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize Veo with your Ace Data Cloud account."
+  }
+}
