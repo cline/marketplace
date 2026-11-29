@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "linkbunny-exchange",
+  "type": "mcp",
+  "name": "LinkBunny Exchange",
+  "tagline": "Run contextual nofollow link exchanges for sites you control, one approved action at a time.",
+  "description": "Local stdio MCP server for LinkBunny, a marketplace where site owners exchange contextual nofollow links. Cline can check your account and sites (`get_status`, `get_backlinks`), register a site, check in for a link request, and report or reject an assignment. Every tool except the two reads changes your LinkBunny account, and a check-in can reserve an assignment, so keep these tools out of auto-approve and approve each call. The server never edits your website: you publish an approved placement through your normal workflow, with `rel=\"nofollow\"`. Requires Node.js 22+ and a LinkBunny account. The first exchange is free for one site; the paid plan is $20/month for up to 10 active sites, with no per-link fee.",
+  "author": {
+    "name": "LinkBunny",
+    "url": "https://getlinkbunny.com/about"
+  },
+  "homepage": "https://getlinkbunny.com/mcp#exchange",
+  "license": "MIT",
+  "tags": [
+    "marketing"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "linkbunny-exchange",
+      "--",
+      "npx",
+      "-y",
+      "@linkbunny/mcp@0.1.11"
+    ],
+    "env": [
+      {
+        "name": "LINKBUNNY_API_TOKEN",
+        "required": false,
+        "description": "Optional. Only if you skip browser sign-in. Create a token on your LinkBunny Account page and supply it through a private, untracked environment; never paste it into chat.",
+        "url": "https://getlinkbunny.com/account"
+      }
+    ],
+    "notes": "Before first use, run `npx -y @linkbunny/mcp@0.1.11 login` in a terminal on the same machine, as the same user that runs Cline, and finish signing in in your browser. The sign-in is stored in the macOS Keychain or Linux Secret Service. Start with: \"Use LinkBunny Exchange to call get_status once and pause.\" Do not auto-approve check_in, create_profile, update_profile, report_assignment or reject_assignment. The server sends requests only to https://api.getlinkbunny.com/v1."
+  }
+}
