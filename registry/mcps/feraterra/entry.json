@@ -1,0 +1,59 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "feraterra",
+  "type": "mcp",
+  "name": "FeraTerra",
+  "tagline": "Zero-dependency CLOB market data, stateless order preview, and solvency MCP server",
+  "description": "Official FeraTerra Model Context Protocol (MCP) integration (`feraterra-mcp` v4.9.5) for sovereign central limit order book (CLOB) perpetuals, spot, basis spreads, and bounded-claim markets on Base. Runs locally with zero npm dependencies (`npx -y feraterra-mcp`) or connects directly to the hosted Streamable HTTP MCP gateway (`https://mcp.feraterra.app/mcp`). Exposes 14 MCP tools and 4 resources for live market discovery, L2/L3 order book depth, OHLCV candles, stateless zero-key Eigen-SPAN margin and fee simulation (`account_id: 0`), client-side `Keccak-256` + `secp256k1` WAL ledger-tip verification (`ARENA_LEDGER_TIP_V2_1`), and optional HMAC-SHA256 authenticated order and two-sided quote execution.",
+  "author": {
+    "name": "FeraTerra",
+    "url": "https://feraterra.app"
+  },
+  "homepage": "https://feraterra.app",
+  "repo": "https://github.com/FeraTerra/feraterra-mcp",
+  "icon": "./icon.svg",
+  "tags": [
+    "finance",
+    "data",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "feraterra",
+      "--",
+      "npx",
+      "-y",
+      "feraterra-mcp"
+    ],
+    "env": [
+      {
+        "name": "FERATERRA_API_URL",
+        "required": false,
+        "description": "Optional FeraTerra HTTPS gateway URL (defaults to https://testnet.feraterra.app).",
+        "url": "https://feraterra.app"
+      },
+      {
+        "name": "FERATERRA_ACCOUNT_ID",
+        "required": false,
+        "description": "Optional trader account ID (>0) for authenticated portfolio and order tools; omit or set 0 for zero-key stateless order preview.",
+        "url": "https://testnet.feraterra.app"
+      },
+      {
+        "name": "FERATERRA_API_KEY",
+        "required": false,
+        "description": "Optional HMAC-SHA256 API key identifier for authenticated account inspection and order execution.",
+        "url": "https://testnet.feraterra.app"
+      },
+      {
+        "name": "FERATERRA_API_SECRET",
+        "required": false,
+        "description": "Optional HMAC-SHA256 signing secret for authenticated order placement, quote replacement, and cancellation.",
+        "url": "https://testnet.feraterra.app"
+      }
+    ],
+    "notes": "Market discovery, order book depth, ledger-tip verification, and stateless order preview (account_id: 0) work immediately with no API keys. For zero-process remote Streamable HTTP mode (v4.9.5), install with: cline mcp install feraterra --transport http https://mcp.feraterra.app/mcp (or bridge stdio hosts via npx -y feraterra-mcp --remote --mcp-url https://mcp.feraterra.app/mcp)."
+  }
+}
