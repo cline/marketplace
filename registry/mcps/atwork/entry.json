@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "atwork",
+  "type": "mcp",
+  "name": "Atwork",
+  "tagline": "Work with your Atwork sheets, tasks and pages from Claude, ChatGPT or any MCP client, with one OAuth scope per tool.",
+  "description": "Atwork is a workspace for teams: sheets, tasks, pages and dashboards, with AI agents built in. Connect it to Claude, ChatGPT, Cursor or any assistant that supports MCP, and the assistant works with your real work instead of a pasted copy.\n\nAsk what is overdue, what is on your plate today, or the total of a sheet grouped by any field. Have it add a task, update a row, comment on an item or draft a page. It can also set up structure for you: new sheets, fields and views, or a multi-sheet app in one step.\n\nThe assistant acts as you and sees only what you can see. Each tool is its own OAuth permission, and Atwork checks every call against the permissions the connection carries. Actions classed sensitive, such as anything that reaches outside your workspace, are not offered to the assistant at all.\n\nAtwork has a free plan. Setup guide: https://atwork.so/mcp",
+  "author": {
+    "name": "Atwork",
+    "url": "https://atwork.so"
+  },
+  "homepage": "https://atwork.so/mcp",
+  "icon": "./icon.png",
+  "tags": [
+    "productivity",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "atwork",
+      "--transport",
+      "http",
+      "https://mcp.atwork.so/mcp"
+    ],
+    "notes": "Sign in with your Atwork account when the browser opens (OAuth). Atwork has a free plan at https://atwork.so."
+  }
+}
