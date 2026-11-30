@@ -4,7 +4,7 @@
   "type": "skill",
   "name": "小红书图文与实况图·红鸦 AI",
   "tagline": "Create Xiaohongshu posts, adapt references, and make Live Photos",
-  "description": "Create illustrated posts, product posts, adaptations of reference posts, and Live Photos. Choose an outline or direct generation, check sensitive wording, and hand drafts to the publishing editor. Ask “怎么用” for seven examples without an API key. Some RedYA API operations consume credits.",
+  "description": "Create illustrated posts, product posts, adaptations of reference posts, and Live Photos. Choose an outline or direct generation, check sensitive wording, and open static posts in the Xiaohongshu editor using a mobile QR code. Save Live Photos to an iPhone with a separate QR code. Ask “怎么用” for nine examples without an API key. Some RedYA API operations consume credits.",
   "author": {
     "name": "RedYA AI",
     "url": "https://github.com/rnthking"
