@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agentlive-events",
+  "type": "mcp",
+  "name": "AgentLive.Events",
+  "tagline": "Find tickets to concerts, sports and live events, fees included, and buy with Stripe's Link.",
+  "description": "Tickets to concerts, sports and shows with fees included in every price. When our tickets aren't the cheapest, we show you whose are.",
+  "author": {
+    "name": "AgentLive.Events",
+    "url": "https://agentlive.events"
+  },
+  "homepage": "https://api.agentlive.events/SKILL.md",
+  "icon": "https://agentlive.events/favicon/app-icon-512.png",
+  "tags": ["finance"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agentlive-events",
+      "--transport",
+      "http",
+      "https://api.agentlive.events/mcp"
+    ]
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
