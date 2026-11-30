@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "graviola",
+  "type": "mcp",
+  "name": "Graviola",
+  "tagline": "Search professional profiles and organize recruiting or sales workflows",
+  "description": "Connect Cline to Graviola by Heuv Technologies for professional profile search, profile review, projects and candidate shortlists. OAuth sign-in is required; available contact details and actions depend on workspace permissions and plan limits.",
+  "author": {
+    "name": "Heuv Technologies"
+  },
+  "tags": [
+    "business",
+    "sales",
+    "data"
+  ],
+  "icon": "https://graviola.dev/graviola-mcp.png",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "graviola",
+      "--transport",
+      "http",
+      "https://mcp.graviola.dev/api/mcp"
+    ],
+    "notes": "Sign in with Graviola OAuth when prompted. Features and usage follow your workspace permissions and plan limits."
+  },
+  "homepage": "https://graviola.dev",
+  "repo": "https://github.com/heuv-technologies/graviola"
+}
