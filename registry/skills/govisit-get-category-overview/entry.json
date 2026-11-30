@@ -3,8 +3,8 @@
   "id": "govisit-get-category-overview",
   "type": "skill",
   "name": "GoVisit Get Category Overview",
-  "tagline": "Read published overviews of destination category pages.",
-  "description": "Read the published overview for the selected destination category page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Identify a place category on a GoVisit destination page.",
+  "description": "Identify a place category on a GoVisit destination page. Use it to confirm the category and its destination before browsing the places listed under it. Returns the published label and code, with a parent category and count where available. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

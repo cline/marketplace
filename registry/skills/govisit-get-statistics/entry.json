@@ -3,8 +3,8 @@
   "id": "govisit-get-statistics",
   "type": "skill",
   "name": "GoVisit Get Statistics",
-  "tagline": "Read GoVisit catalog coverage counts with observation dates.",
-  "description": "Use when an agent needs exact GoVisit catalog coverage counts for the physical World or a selected Destination, with observation dates and provenance. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Read published GoVisit catalog coverage counts for the world or the destination in scope.",
+  "description": "Read published GoVisit catalog coverage counts for the world or the destination in scope. Use it to answer how much of the catalog is covered and when it was measured. Results include observation metadata and distinguish missing counts from measured zeroes. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

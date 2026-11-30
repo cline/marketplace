@@ -3,8 +3,8 @@
   "id": "govisit-list-destination-categories",
   "type": "skill",
   "name": "GoVisit List Destination Categories",
-  "tagline": "Read category data shown on a destination page.",
-  "description": "Read the published category projection shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "List the categories shown on a GoVisit destination page.",
+  "description": "List the categories shown on a GoVisit destination page. Use it to see how that destination organizes its places and choose a category to explore next. Returns published labels and codes with parent relationships and counts where available. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

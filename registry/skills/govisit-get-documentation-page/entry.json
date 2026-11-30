@@ -3,8 +3,8 @@
   "id": "govisit-get-documentation-page",
   "type": "skill",
   "name": "GoVisit Get Documentation Page",
-  "tagline": "Read bounded structured content from a published GoVisit article.",
-  "description": "Read bounded structured content from the selected published article. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Read a specific GoVisit documentation article or one of its sections.",
+  "description": "Read a specific GoVisit documentation article or one of its sections. Use it to retrieve instructions or reference material after identifying the right page. Returns structured published content, its canonical URL, and any truncation information. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

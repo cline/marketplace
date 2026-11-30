@@ -3,8 +3,8 @@
   "id": "govisit-get-place-section",
   "type": "skill",
   "name": "GoVisit Get Place Section",
-  "tagline": "Read one published section of a place.",
-  "description": "Read one published section of the selected place, including spatial details when requested. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Read one section of a published GoVisit place profile.",
+  "description": "Read one section of a published GoVisit place profile. Use it when a traveler needs detail on a particular part of the profile, such as location, experiences, accessibility, or nearby places. Returns the selected section and its source page. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

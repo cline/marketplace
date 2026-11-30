@@ -3,8 +3,8 @@
   "id": "govisit-get-collection-overview",
   "type": "skill",
   "name": "GoVisit Get Collection Overview",
-  "tagline": "Read published overviews of destination collection pages.",
-  "description": "Read the published overview for the selected destination collection page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Read the published introduction to a GoVisit destination collection.",
+  "description": "Read the published introduction to a GoVisit destination collection. Use it to understand the collection's theme, confirm which destination it belongs to, and decide whether to explore its entries. Returns the title, description, and published count where available. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

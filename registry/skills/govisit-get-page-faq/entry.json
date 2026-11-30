@@ -2,9 +2,9 @@
   "$schema": "../../../schemas/skill.schema.json",
   "id": "govisit-get-page-faq",
   "type": "skill",
-  "name": "GoVisit Get Page Faq",
-  "tagline": "Read published FAQs from a blog or documentation article.",
-  "description": "Read the published questions and answers on the selected blog or documentation article. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "name": "GoVisit Get Page FAQ",
+  "tagline": "Read the published questions and answers on the current GoVisit blog or documentation page.",
+  "description": "Read the published questions and answers on the current GoVisit blog or documentation page. Use it to find an answer already provided by that page. An optional search narrows the returned entries, which include links back to their source. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

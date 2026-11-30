@@ -3,8 +3,8 @@
   "id": "govisit-list-related-places",
   "type": "skill",
   "name": "GoVisit List Related Places",
-  "tagline": "Find related places using optional published-field filters.",
-  "description": "Find bounded, page-local related place cards using optional published-field filters. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Browse or filter the related place cards shown on a GoVisit place profile.",
+  "description": "Browse or filter the related place cards shown on a GoVisit place profile. Use it to discover published nearby suggestions around the selected place and follow their profile links. Results cover the related places featured on that page. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

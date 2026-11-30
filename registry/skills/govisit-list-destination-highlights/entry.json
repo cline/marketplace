@@ -3,8 +3,8 @@
   "id": "govisit-list-destination-highlights",
   "type": "skill",
   "name": "GoVisit List Destination Highlights",
-  "tagline": "Read published highlights shown on a destination page.",
-  "description": "Read the bounded published highlights shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Read the highlights featured on a GoVisit destination page.",
+  "description": "Read the highlights featured on a GoVisit destination page. Use it to get a quick orientation or start a shortlist of notable places to explore. Returns the published highlight cards and links for the selected destination. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

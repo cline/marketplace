@@ -3,8 +3,8 @@
   "id": "govisit-list-destination-places",
   "type": "skill",
   "name": "GoVisit List Destination Places",
-  "tagline": "Filter place cards shown on a destination page.",
-  "description": "Filter the published place cards already present on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Browse or filter the place cards shown on a GoVisit destination page.",
+  "description": "Browse or filter the place cards shown on a GoVisit destination page. Use it to build a shortlist from the places featured on that page and follow their profile links. Results cover the published page selection. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

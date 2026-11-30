@@ -3,8 +3,8 @@
   "id": "govisit-list-destination-activities",
   "type": "skill",
   "name": "GoVisit List Destination Activities",
-  "tagline": "Read published activities shown on a destination page.",
-  "description": "Read the bounded published activities shown on the destination page. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Browse the activities featured on a GoVisit destination page.",
+  "description": "Browse the activities featured on a GoVisit destination page. Use it to discover experiences the destination presents and follow their links for more detail. Results reflect the activities published on the selected page. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"

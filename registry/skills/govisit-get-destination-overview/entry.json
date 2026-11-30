@@ -3,8 +3,8 @@
   "id": "govisit-get-destination-overview",
   "type": "skill",
   "name": "GoVisit Get Destination Overview",
-  "tagline": "Read published overview fields for a destination.",
-  "description": "Read the published overview fields for the selected destination. Use when an agent needs this published GoVisit evidence through HTTP for an integration or travel decision. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "tagline": "Read the published overview of a GoVisit destination.",
+  "description": "Read the published overview of a GoVisit destination. Use it to identify the destination, understand its geographic context, and get an introduction before exploring its places or activities. Returns the overview with its canonical page and freshness. Public GoVisit data use is governed by the GoVisit Data Use License.",
   "author": {
     "name": "inHotel Sàrl",
     "url": "https://govisit.ai"
