@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "govisit-get-collection-section",
+  "type": "skill",
+  "name": "GoVisit Get Collection Section",
+  "tagline": "Read one section of a GoVisit destination collection.",
+  "description": "Read one section of a GoVisit destination collection. Use it to inspect the collection introduction or the place cards gathered under its theme. Returns the selected section as published, with its canonical source page and freshness. Public GoVisit data use is governed by the GoVisit Data Use License.",
+  "author": {
+    "name": "inHotel Sàrl",
+    "url": "https://govisit.ai"
+  },
+  "homepage": "https://govisit.ai/en/docs/developers/agent-skills/overview",
+  "repo": "https://github.com/inhotel-io/govisit-toolkit",
+  "tags": [
+    "research",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "inhotel-io/govisit-toolkit",
+      "--skill",
+      "govisit-get-collection-section"
+    ]
+  }
+}
