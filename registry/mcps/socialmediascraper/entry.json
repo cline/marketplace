@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "socialmediascraper",
+  "type": "mcp",
+  "name": "Social Media Scraper",
+  "tagline": "Research public profiles, posts, comments and video transcripts with prepaid data requests.",
+  "description": "Connect to public social media source data for creator research, competitor comparisons, audience feedback and available video transcripts. The hosted Streamable HTTP server exposes search_operations, get_operation, query, get_request, get_usage and get_limits. Catalog inspection, input validation and price quotes do not make a paid data request. Retrieval uses the connected account’s prepaid website balance, with a maximum USD price and request key on each query; each additional page is separately billed. Sign in to your own account through website OAuth. Availability, fields and pagination vary by operation. Private content, publishing posts, card charges and balance top-ups are outside this integration.",
+  "author": {
+    "name": "PixelForge LLC",
+    "url": "https://socialmediascraper.org/"
+  },
+  "homepage": "https://socialmediascraper.org/mcp/",
+  "icon": "./icon.svg",
+  "tags": [
+    "research",
+    "data",
+    "marketing"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "socialmediascraper",
+      "--transport",
+      "http",
+      "https://socialmediascraper.org/mcp"
+    ],
+    "notes": "Complete website sign-in and approve OAuth when prompted. Check get_usage and inspect an operation and exact input with get_operation before authorizing a paid query. Supply max_price_usd and a stable request_key; use get_request after an uncertain result. Users add funds only on the website."
+  }
+}
