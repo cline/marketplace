@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "fish-audio-acedatacloud",
+  "type": "mcp",
+  "name": "Fish Audio by Ace Data Cloud",
+  "tagline": "Synthesize speech with Fish Audio in Cline.",
+  "description": "Synthesize speech, manage voice models, and retrieve audio tasks through the Ace Data Cloud Fish Audio API. This Ace-maintained integration requires an Ace Data Cloud account with access to the selected API. Use voice recordings only with the necessary rights. Audio generation may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/FishMCP/blob/0ca16a9f71b2cf54f60a76e8073d7c8cbc7af285/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/FishMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "fish-audio-acedatacloud",
+      "--transport",
+      "http",
+      "https://fish.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access and current pricing before use."
+  }
+}
