@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "shorturl-acedatacloud",
+  "type": "mcp",
+  "name": "Short URL by Ace Data Cloud",
+  "tagline": "Create short links in Cline.",
+  "description": "Create individual or batch short links through Ace Data Cloud. This Ace-maintained integration requires an Ace Data Cloud account with access to the API. Review current service terms before creating links.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/ShortURLMCP/blob/97ab174fd4ea7805246672df7ed7fa3498bee5cd/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/ShortURLMCP",
+  "icon": "./icon.svg",
+  "tags": [
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "shorturl-acedatacloud",
+      "--transport",
+      "http",
+      "https://shorturl.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access and current pricing before use."
+  }
+}
