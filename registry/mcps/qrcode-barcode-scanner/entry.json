@@ -3,17 +3,17 @@
   "id": "qrcode-barcode-scanner",
   "type": "mcp",
   "name": "QR Code & Barcode Scanner",
-  "tagline": "Read QR codes and barcodes locally from image bytes with one Rust-backed scanner.",
-  "description": "Use QR Code AI's local scanner to inspect a label, verify a QR design or read QR and Code 128 values from the same image. The pinned MCP adapter 0.2.1 uses scanner engine 0.11.0 and exposes scan_image, which accepts base64 image bytes and returns decoded text, symbology, base64 payload bytes and detection positions in a JSON report. Choose fast, frame or full scanning profiles. Image decoding runs locally. QR Code AI also plans a [QR code image scanner](https://qrcode-ai.com/en-US/qr-code-scanner) and a [barcode image scanner](https://qrcode-ai.com/en-US/barcode-scanner) for browser workflows.",
+  "tagline": "Read QR codes and barcodes locally from images with one Rust-backed scanner.",
+  "description": "Use QR Code AI's local scanner to inspect a label, verify a QR design or read QR and Code 128 values from the same image. The pinned MCP adapter 0.3.5 uses scanner engine 0.12.2; both are under the MIT License. scan_image accepts base64 image bytes and returns decoded text, symbology, base64 payload bytes and detection positions in a JSON report. scan_file reads an image file by absolute path and returns the same report; it is off by default and is listed only when the operator sets QRSCAN_MCP_ALLOWED_DIRECTORIES to the directories the server may read. Choose the fast (default), frame or full scanning profile. Image decoding runs locally: the server fetches no image and follows no decoded link. QR Code AI also plans a [QR code image scanner](https://qrcode-ai.com/en-US/qr-code-scanner) and a [barcode image scanner](https://qrcode-ai.com/en-US/barcode-scanner) for browser workflows.",
   "author": {
     "name": "QR Code AI",
     "url": "https://qrcode-ai.com/"
   },
   "homepage": "https://qrcode-ai.com/",
-  "repo": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner/tree/main/integrations/mcp",
-  "icon": "https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner/c6e4db67c6a07b5778243eb14d42060bd0a070de/docs/logo.svg",
+  "repo": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/mcp",
+  "icon": "https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/30f3629a8eecc9c7df229e0233df330aa2db392c/docs/logo.svg",
   "tags": ["software", "data", "creative"],
-  "license": "AGPL-3.0-or-later",
+  "license": "MIT",
   "verified": false,
   "install": {
     "args": [
@@ -23,8 +23,16 @@
       "npx",
       "--yes",
       "--ignore-scripts",
-      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.2.1"
+      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.3.5"
     ],
-    "notes": "Requires Node.js 22.19+ on the 22 line, or Node.js 24+. Supply canonical base64 image bytes through imageBase64. See the linked MCP README for scan_image arguments, supported native platforms, input limits and the packaged report schema. Treat decoded URLs and text as untrusted data."
+    "env": [
+      {
+        "name": "QRSCAN_MCP_ALLOWED_DIRECTORIES",
+        "required": false,
+        "description": "Optional. Absolute directories the server may read image files from, separated like PATH. Setting it adds the scan_file tool; unset, the server accepts image bytes only.",
+        "url": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/mcp#scan-a-file-by-path-scan_file"
+      }
+    ],
+    "notes": "Requires Node.js 22.19+ on the 22 line, or Node.js 24+. Supply canonical base64 image bytes through imageBase64, or set QRSCAN_MCP_ALLOWED_DIRECTORIES in the server's environment so that scan_file can read image files inside the named directories. See the linked MCP README for the tool arguments, supported native platforms, input limits and the packaged report schema. Treat decoded URLs and text as untrusted data."
   }
 }
