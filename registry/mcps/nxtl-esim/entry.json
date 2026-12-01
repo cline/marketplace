@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "nxtl-esim",
+  "type": "mcp",
+  "name": "NXTL eSIM",
+  "tagline": "Travel eSIM data rates for 180+ countries, trip data estimates, and your NXTL balance and usage.",
+  "description": "Official remote MCP server of NXTL, a reusable pay-as-you-go travel eSIM. Without signing in: per-GB rates and partner networks for any destination, trip data estimates, eSIM device checks and set-up help. After OAuth sign-in: your NXTL balance, eSIMs, usage, orders and spending limits, and top-ups prepared as links you pay on nxtlsim.com.",
+  "author": {
+    "name": "NXTL",
+    "url": "https://nxtlsim.com"
+  },
+  "homepage": "https://nxtlsim.com/mcp/",
+  "repo": "https://github.com/nxtlsim/nxtl-esim-mcp",
+  "icon": "https://raw.githubusercontent.com/nxtlsim/nxtl-esim-mcp/main/assets/nxtl-icon-dark.svg",
+  "license": "MIT",
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "nxtl-esim",
+      "--transport",
+      "http",
+      "https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp"
+    ],
+    "notes": "Public tools work without sign-in; account tools ask you to sign in to NXTL (OAuth) in your browser."
+  }
+}
