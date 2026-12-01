@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "iban-test",
+  "type": "mcp",
+  "name": "IBAN-Test",
+  "tagline": "Validate IBANs and BICs, check SEPA bank participation, and generate example IBANs.",
+  "description": "Use IBAN-Test while developing payment forms, supplier onboarding, and SEPA integrations. Validate one IBAN or a batch, look up bank details and available SEPA scheme results, check BICs, and generate example IBANs for test fixtures. Checks use your IBAN-Test API allowance.",
+  "author": {
+    "name": "ToadTec UG",
+    "url": "https://www.iban-test.eu/"
+  },
+  "homepage": "https://www.iban-test.eu/FAQ/MCP",
+  "tags": ["software", "finance"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["iban-test", "--transport", "http", "https://www.iban-test.eu/mcp"]
+  }
+}
