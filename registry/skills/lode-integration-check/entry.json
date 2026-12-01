@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "lode-integration-check",
+  "type": "skill",
+  "name": "Lode Integration Check",
+  "tagline": "Check an integration's facts before your agent adds, recommends or builds it",
+  "description": "Checks Lode's source-linked facts before an agent adds, recommends or installs a third-party integration: what syncs, prices, platform plans, regions and limits, with sources and dates. Also flags overlapping apps in a stack and writes decision records. No dependencies, no key; sends nothing unless the user agrees.",
+  "author": {
+    "name": "Lode"
+  },
+  "icon": "https://trylode.io/brand/lode-icon-dark-512.png",
+  "homepage": "https://trylode.io/agents/",
+  "repo": "https://github.com/lode-hq/lode-mcp",
+  "tags": [
+    "software",
+    "research"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "lode-hq/lode-mcp",
+      "--skill",
+      "lode-integration-check"
+    ]
+  }
+}

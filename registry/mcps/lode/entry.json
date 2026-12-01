@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "lode",
+  "type": "mcp",
+  "name": "Lode",
+  "tagline": "Source-linked facts on third-party integrations before your agent adds one",
+  "description": "Lode is an independent database of facts about apps that integrate with Stripe, Supabase, Vercel, Netlify, Shopify, HubSpot, Xero, QuickBooks Online, n8n, Cloudflare and more: what syncs and in which direction, prices by currency, platform plans, regions and known limits, each with its source and last-verified date. Hosted remote server; no sign-in or API key.",
+  "author": {
+    "name": "Lode"
+  },
+  "icon": "https://trylode.io/brand/lode-icon-dark-512.png",
+  "tags": [
+    "software",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "lode",
+      "--transport",
+      "http",
+      "https://trylode.io/mcp?src=cline"
+    ]
+  },
+  "homepage": "https://trylode.io/agents/",
+  "repo": "https://github.com/lode-hq/lode-mcp"
+}
