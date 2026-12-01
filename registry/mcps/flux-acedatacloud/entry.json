@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "flux-acedatacloud",
+  "type": "mcp",
+  "name": "FLUX by Ace Data Cloud",
+  "tagline": "Generate and edit FLUX images in Cline.",
+  "description": "Generate or edit FLUX images and retrieve the original task through Ace Data Cloud. This Ace-maintained integration requires an Ace Data Cloud account with access to the selected API. Generation may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/FluxMCP/blob/d419d3f23deaa1ae47a08e1a64d175de9c0bc7d9/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/FluxMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "flux-acedatacloud",
+      "--transport",
+      "http",
+      "https://flux.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access, current pricing and balance before generating."
+  }
+}
