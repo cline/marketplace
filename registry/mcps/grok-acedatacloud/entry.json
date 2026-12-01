@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "grok-acedatacloud",
+  "type": "mcp",
+  "name": "Grok by Ace Data Cloud",
+  "tagline": "Use Grok chat and video tools in Cline.",
+  "description": "Use Grok chat, create videos and retrieve original tasks through Ace Data Cloud. This Ace-maintained integration requires an Ace Data Cloud account with access to the selected API. Generation may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/GrokMCP/blob/c1d043cbc2a958ce23c6b1c9885c9daa80bf8248/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/GrokMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "grok-acedatacloud",
+      "--transport",
+      "http",
+      "https://grok.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access and current pricing before use."
+  }
+}
