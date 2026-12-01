@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "weeple-logistics",
+  "type": "mcp",
+  "name": "Weeple Logistics Tools",
+  "tagline": "Logistics calculators, pincode search and quotes",
+  "description": "Runs 217 logistics calculators (CFT, CBM, volumetric and chargeable weight, truck and part-load freight, container loading, Indian customs duty, GST), searches Indian pincodes and returns prefilled transport quote links. Free, read-only, no account.",
+  "author": {
+    "name": "Weeple Logistics"
+  },
+  "tags": [
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "weeple-logistics",
+      "--transport",
+      "http",
+      "https://www.weeple.in/mcp"
+    ]
+  },
+  "repo": "https://github.com/peeyushx/weeple-mcp",
+  "icon": "https://www.weeple.in/assets/img/weeple-icon-512.png"
+}
