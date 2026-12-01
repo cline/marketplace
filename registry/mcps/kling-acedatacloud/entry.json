@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kling-acedatacloud",
+  "type": "mcp",
+  "name": "Kling by Ace Data Cloud",
+  "tagline": "Create and retrieve Kling videos in Cline.",
+  "description": "Generate Kling videos from text or reference images and retrieve the original task through Ace Data Cloud. This Ace-maintained integration is separate from Kling's own services and requires an Ace Data Cloud account with access to the selected API. Generation may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/KlingMCP/blob/e3ed99e30357328150c1b84298e661f61850aeba/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/KlingMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "kling-acedatacloud",
+      "--transport",
+      "http",
+      "https://kling.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access, current pricing and balance before generating."
+  }
+}
