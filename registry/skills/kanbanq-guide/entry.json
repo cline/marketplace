@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "kanbanq-guide",
+  "type": "skill",
+  "name": "Kanbanq",
+  "tagline": "Workflow guide for Kanbanq status and backlog boards, cycles, cards and team tools",
+  "description": "Teaches coding agents how Kanbanq works: the working-on-now status board vs. the category backlog board, time-boxed cycles, concise card structure, attachments and covers, categories, backgrounds and team invitations.",
+  "author": {
+    "name": "Kanbanq Sp. z o.o.",
+    "url": "https://www.kanbanq.app"
+  },
+  "homepage": "https://www.kanbanq.app/docs/ai-connections",
+  "repo": "https://github.com/Kanbanq/kanbanq-cursor-plugin",
+  "icon": "./icon.svg",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "Kanbanq/kanbanq-cursor-plugin",
+      "--skill",
+      "kanbanq"
+    ]
+  }
+}
