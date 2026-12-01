@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "webextrator-acedatacloud",
+  "type": "mcp",
+  "name": "WebExtrator by Ace Data Cloud",
+  "tagline": "Extract and render web pages in Cline.",
+  "description": "Extract or render web pages and retrieve original tasks through Ace Data Cloud. This Ace-maintained integration requires an Ace Data Cloud account with access to the API. Process URLs only when authorized; usage may consume credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/WebExtratorMCP/blob/e72f95cf1d8ad68c0422405526851374f21b326e/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/WebExtratorMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "research"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "webextrator-acedatacloud",
+      "--transport",
+      "http",
+      "https://webextrator.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access and current pricing before use."
+  }
+}
