@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "qwen-image-acedatacloud",
+  "type": "mcp",
+  "name": "Qwen Image by Ace Data Cloud",
+  "tagline": "Generate and edit Qwen images in Cline.",
+  "description": "Generate images from text, edit reference images, and retrieve the original task using Qwen Image through Ace Data Cloud. This Ace-maintained integration requires an Ace Data Cloud account with access to the selected API. Generation may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/QwenImageMCP/blob/48bb60d95e494ecb03f8334730892de3edd81e06/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/QwenImageMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "qwen-image-acedatacloud",
+      "--transport",
+      "http",
+      "https://qwen-image.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access, current pricing and balance before generating."
+  }
+}
