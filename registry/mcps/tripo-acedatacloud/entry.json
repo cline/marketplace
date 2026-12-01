@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tripo-acedatacloud",
+  "type": "mcp",
+  "name": "Tripo 3D by Ace Data Cloud",
+  "tagline": "Create and prepare 3D models in Cline.",
+  "description": "Generate, texture, convert and rig 3D models and retrieve original tasks through Ace Data Cloud. This Ace-maintained integration requires an Ace Data Cloud account with access to the selected API. Use reference media only with the necessary rights. Model operations may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/TripoMCP/blob/0078037a5f213f091a9cf770663b601121ae6024/README.md#connect",
+  "repo": "https://github.com/AceDataCloud/TripoMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tripo-acedatacloud",
+      "--transport",
+      "http",
+      "https://tripo.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "After installing, open MCP settings in Cline and authorize the server with your Ace Data Cloud account. Check service access and current pricing before use."
+  }
+}
