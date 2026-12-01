@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "coliving",
+  "type": "mcp",
+  "name": "Coliving",
+  "tagline": "Find furnished rooms in coliving communities for a month or longer.",
+  "description": "Search furnished private and shared rooms for rent by destination, dates, and budget. Compare coliving spaces, room types, availability, and prices. Browse without signing in and request to book on Coliving.com.",
+  "author": {
+    "name": "Coliving.com",
+    "url": "https://coliving.com"
+  },
+  "homepage": "https://coliving.com",
+  "tags": [
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "coliving",
+      "--transport",
+      "http",
+      "https://mcp.coliving.com/mcp"
+    ]
+  }
+}
