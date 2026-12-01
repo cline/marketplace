@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kanbanq",
+  "type": "mcp",
+  "name": "Kanbanq",
+  "tagline": "Plan, move and discuss the cards on your Kanbanq boards",
+  "description": "Connect Cline to your Kanbanq boards over OAuth. List assigned cards and mentions, read checklists and project files, create and move cards across status and backlog boards, comment and @mention teammates, and run time-boxed cycles.",
+  "author": {
+    "name": "Kanbanq Sp. z o.o.",
+    "url": "https://www.kanbanq.app"
+  },
+  "homepage": "https://www.kanbanq.app/docs/ai-connections",
+  "repo": "https://github.com/Kanbanq/kanbanq-cursor-plugin",
+  "icon": "./icon.svg",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "kanbanq",
+      "--transport",
+      "http",
+      "https://mcp.kanbanq.app/mcp"
+    ],
+    "notes": "Sign in to Kanbanq in the browser window that opens on first use."
+  }
+}
