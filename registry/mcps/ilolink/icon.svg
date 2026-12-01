@@ -1,0 +1,5 @@
+<svg width="512" height="512" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Two interlocking square links — same geometry as lib/ui/logo.tsx.
+       Accent on transparent; hex is correct here, a favicon file has no tokens. -->
+  <path fill="#EC3013" fill-rule="evenodd" d="M3 3H22V22H3ZM8 8H17V17H8ZM8 17H17V22H8ZM10 10H29V29H10ZM15 15H24V24H15ZM15 10H24V15H15Z"/>
+</svg>

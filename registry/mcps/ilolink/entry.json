@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ilolink",
+  "type": "mcp",
+  "name": "ilolink",
+  "tagline": "Publish docs to shareable links and share team skills",
+  "description": "Publish Markdown, HTML, PDFs and images from Cline to a shareable link and see who read it: views, read-through and comments. A shared team registry of skills, specs, plans, runbooks and decisions lets every teammate's agent read what the team already knows. Hosted remote server with OAuth sign-in.",
+  "author": { "name": "ilolink", "url": "https://ilolink.com" },
+  "tags": ["productivity", "memory", "research"],
+  "verified": false,
+  "featured": false,
+  "install": { "args": ["ilolink", "--transport", "http", "https://mcp.ilolink.com/mcp"] },
+  "homepage": "https://ilolink.com/mcp"
+}
