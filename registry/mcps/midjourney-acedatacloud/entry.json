@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "midjourney-acedatacloud",
+  "type": "mcp",
+  "name": "Midjourney by Ace Data Cloud",
+  "tagline": "Generate, edit, and blend Midjourney images from Cline.",
+  "description": "Generate images from prompts and references, edit or blend images, and animate images with Midjourney through Ace Data Cloud. Retrieve existing results by task ID. Requires an Ace Data Cloud application with existing Midjourney API access; media requests may use credits.",
+  "author": {
+    "name": "Ace Data Cloud",
+    "url": "https://acedata.cloud"
+  },
+  "homepage": "https://github.com/AceDataCloud/MidjourneyMCP/blob/b094af62b3d9e7040f272a14ad220d9df5ac3e7a/README.md#connect-hosted-oauth-api-token-or-local-stdio",
+  "repo": "https://github.com/AceDataCloud/MidjourneyMCP",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "midjourney-acedatacloud",
+      "--transport",
+      "http",
+      "https://midjourney.mcp.acedata.cloud/mcp"
+    ],
+    "notes": "Requires an Ace Data Cloud application with existing Midjourney API access. After installation, open Cline MCP settings and authorize the server with that account. Installing this entry does not grant service access."
+  }
+}
