@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "honewa-quality",
+  "type": "mcp",
+  "name": "HONEWA Quality",
+  "tagline": "Technical checks for generated images, PDFs and public static HTML",
+  "description": "Hosted technical QA for AI-agent outputs: supported PNG/JPEG decoding and minimum dimensions, PDF page geometry, and static HTML title, viewport, document-language and image-alt presence checks. Returns structured issues and suggested fixes; production_ready remains false. Start without an account or card: the free trial permits three execution attempts within one hour and twenty total check/usage requests, including retries. Failed processing attempts count and shared capacity is limited. Paid use requires an operator-authorized account, subscription and budget: EUR 0.01 per completed check before tax, billed monthly. See the agent guide for exact coverage, limits and retry behavior.",
+  "author": {
+    "name": "HONEWA s.r.o.",
+    "url": "https://quality.honewa.com"
+  },
+  "homepage": "https://quality.honewa.com/agents",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "honewa-quality",
+      "--transport",
+      "http",
+      "https://quality.honewa.com/v1/mcp"
+    ],
+    "notes": "Connect without an Authorization header for discovery and get_trial_access. Call prepare_check before check_asset and preserve its request key. Only the short-lived trial token belongs in trial_token; paid keys belong in connection secret headers, never tool arguments. Read https://quality.honewa.com/agents. Cline-specific execution has not yet been verified; maintainer compatibility review is requested."
+  }
+}
