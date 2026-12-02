@@ -4,7 +4,7 @@
   "type": "skill",
   "name": "PostSyncer",
   "tagline": "Workflow guide for scheduling social posts with the PostSyncer MCP server",
-  "description": "Teaches the agent the full PostSyncer workflow: discovering workspaces and connected accounts, preparing media, posting rules per platform, threads, first comments, scheduling and repeats, campaigns and labels, comment moderation, and analytics.",
+  "description": "Teaches the agent the full PostSyncer workflow: brand voice first, discovering workspaces and connected accounts, preparing media, posting rules for 14 platforms, threads, first comments, scheduling and repeats, approvals and client sign-off, campaigns and labels, comments and Google reviews, webhooks, the team, and analytics.",
   "author": {
     "name": "PostSyncer"
   },
