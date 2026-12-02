@@ -3,8 +3,8 @@
   "id": "postsyncer-mcp",
   "type": "mcp",
   "name": "PostSyncer",
-  "tagline": "Schedule and analyze social media posts across 11 platforms",
-  "description": "Official PostSyncer MCP server. Create, schedule, draft, and repeat posts across X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Bluesky, Mastodon, Pinterest, and Telegram; manage the media library, campaigns, labels, and comment moderation; and pull performance analytics. Authenticates with OAuth or a PostSyncer API token.",
+  "tagline": "Schedule and analyze social media posts across 14 platforms",
+  "description": "Official PostSyncer MCP server. Create, schedule, draft, approve, and repeat posts across X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Threads, Bluesky, Mastodon, Pinterest, Telegram, Google Business Profile, Slack, and Discord; write in a workspace's brand voice; manage the media library, campaigns, labels, comments, Google reviews, webhooks, and the team; and pull performance analytics. Authenticates with OAuth or a PostSyncer API token.",
   "author": {
     "name": "PostSyncer"
   },
@@ -23,5 +23,5 @@
       "https://postsyncer.com/mcp"
     ]
   },
-  "homepage": "https://docs.postsyncer.com"
+  "homepage": "https://postsyncer.com/docs"
 }
