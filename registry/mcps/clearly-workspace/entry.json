@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "clearly-workspace",
+  "type": "mcp",
+  "name": "Clearly Workspace",
+  "tagline": "Remember decisions, track tasks and pick up the last handoff, across all your AI agents.",
+  "description": "A shared workspace that Cline, Claude Code, Codex and ChatGPT all read and write: tickets on boards, documents, decisions, handoffs and editable canvases, versioned and attributed to the agent that made them. Sign in with OAuth and choose the workspace and agent the connection acts as.",
+  "author": {
+    "name": "Clearly",
+    "url": "https://www.clearly.sh"
+  },
+  "tags": [
+    "productivity",
+    "memory",
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "icon": "./icon.svg",
+  "install": {
+    "args": [
+      "clearly",
+      "--transport",
+      "http",
+      "https://relay.clearly.sh/mcp"
+    ]
+  },
+  "homepage": "https://www.clearly.sh/docs/mcp?ref=cline"
+}
