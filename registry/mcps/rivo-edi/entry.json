@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "rivo-edi",
+  "type": "mcp",
+  "name": "Rivo EDI",
+  "tagline": "Simple, self-serve EDI over MCP. Inspect orders, validate maps, and prepare documents in your workspace.",
+  "description": "Rivo (Rivo EDI, rivoedi.com) is simple, self-serve agentic EDI. Set up once for unlimited trading partners — run it yourself, or let AI agents run it all for you. Works with NetSuite and your existing stack.\n\nConnect over MCP at https://rivoedi.com/api/mcp (Streamable HTTP, OAuth). After you approve a workspace, environment, and scopes, an agent can inspect orders, validate EDI maps, and prepare documents with your workspace permissions.\n\nRivo at rivoedi.com is an EDI platform. It is not affiliated with rivo.io (a Shopify loyalty app).\n\nDocs: https://rivoedi.com/mcp",
+  "author": { "name": "Rivo", "url": "https://rivoedi.com" },
+  "homepage": "https://rivoedi.com/mcp",
+  "icon": "https://rivoedi.com/icon-192.png",
+  "tags": ["business"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "rivo-edi",
+      "--transport",
+      "http",
+      "https://rivoedi.com/api/mcp"
+    ],
+    "notes": "Sign in with your Rivo account when the OAuth prompt appears. Approve only the workspace, environment, and scopes you intend to use. Docs: https://rivoedi.com/mcp"
+  }
+}
