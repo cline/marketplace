@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tensorgrid",
+  "type": "mcp",
+  "name": "TensorGrid",
+  "tagline": "Compare GPU cloud prices, rent GPUs and pay per AI output in USDG",
+  "description": "Hosted MCP server with 22 tools over Streamable HTTP. Compare GPU prices across clouds, see live GPU offers, browse the model catalog, check a wallet's token holder status, get exact USDG quotes, and run paid AI outputs with x402 payments on Robinhood Chain or from prepaid credits. A spend cap is checked before any payment, and every paid job gets an on-chain receipt. Read tools need no key. The server never holds a wallet key.",
+  "author": {
+    "name": "TensorGrid",
+    "url": "https://tensorgrid.run"
+  },
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tensorgrid",
+      "--transport",
+      "http",
+      "https://mcp.tensorgrid.run/mcp"
+    ],
+    "env": [
+      {
+        "name": "TENSORGRID_API_KEY",
+        "required": false,
+        "description": "Optional API key (starts with tgk_), sent as a Bearer header, to pay from prepaid credits and read your receipts and rentals.",
+        "url": "https://app.tensorgrid.run"
+      }
+    ]
+  },
+  "homepage": "https://tensorgrid.run",
+  "repo": "https://github.com/runtensorgrid/tensorgrid"
+}
