@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "sandscale",
+  "type": "mcp",
+  "name": "Sandscale",
+  "tagline": "A Firecracker microVM sandbox for every coding agent",
+  "description": "Remote MCP server that lets Cline run code in isolated Firecracker microVM sandboxes and manage workspaces and build hosts, signed in as you, with every call in an audit log. Free plan available.",
+  "author": {
+    "name": "Sandscale",
+    "url": "https://sandscale.dev"
+  },
+  "homepage": "https://sandscale.dev",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "sandscale",
+      "--transport",
+      "http",
+      "https://mcp.sandscale.dev/mcp"
+    ]
+  },
+  "icon": "https://sandscale.dev/apple-touch-icon.png"
+}
