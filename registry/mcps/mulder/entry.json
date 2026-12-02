@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mulder",
+  "type": "mcp",
+  "name": "Mulder",
+  "tagline": "Local digital forensics and incident response over MCP.",
+  "description": "Catalog evidence, verify file integrity, and query forensic timelines with persistent case data and an audit trail. The dedicated Docker image runs locally over stdio. See the [Mulder setup guide](https://github.com/calebevans/mulder/blob/daa3952a71dd96506a381ab099743eba52e42686/llms-install.md) to mount a directory of evidence read-only.",
+  "author": {
+    "name": "Caleb Evans",
+    "url": "https://github.com/calebevans"
+  },
+  "repo": "https://github.com/calebevans/mulder",
+  "icon": "https://raw.githubusercontent.com/calebevans/mulder/daa3952a71dd96506a381ab099743eba52e42686/docs/images/mulder-mcp.png",
+  "tags": [
+    "security"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mulder",
+      "--",
+      "docker",
+      "run",
+      "--rm",
+      "-i",
+      "--network",
+      "none",
+      "--mount",
+      "type=volume,source=mulder-cline-evidence,target=/evidence,readonly",
+      "--mount",
+      "type=volume,source=mulder-cline-cases,target=/home/mulder/.mulder/cases",
+      "ghcr.io/calebevans/mulder-mcp:1.6.4@sha256:bbcc9a72703019e529aa0ce57be1e9579e7ce0112c745d2c88cca05dc9f521f7",
+      "serve"
+    ],
+    "notes": "Requires Docker. Starts with an empty read-only evidence volume. Use the setup guide to bind a host evidence directory read-only."
+  }
+}
