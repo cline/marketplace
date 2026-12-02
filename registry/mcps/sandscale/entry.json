@@ -3,8 +3,8 @@
   "id": "sandscale",
   "type": "mcp",
   "name": "Sandscale",
-  "tagline": "A Firecracker microVM sandbox for every coding agent",
-  "description": "Remote MCP server that lets Cline run code in isolated Firecracker microVM sandboxes and manage workspaces and build hosts, signed in as you, with every call in an audit log. Free plan available.",
+  "tagline": "Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.",
+  "description": "Hosted remote MCP. Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.",
   "author": {
     "name": "Sandscale",
     "url": "https://sandscale.dev"
