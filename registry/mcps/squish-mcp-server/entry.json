@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "squish-mcp-server",
+  "type": "mcp",
+  "name": "Squish MCP Server",
+  "tagline": "AI agents manage your Squish hosting, email, and domains.",
+  "description": "Hosted MCP server for a Squish account: hosting and site files, backups, DNS, domains (via a reseller; Squish is not a registrar), Microsoft 365 email, uptime, AI Visibility, and support tickets. Connect over Streamable HTTP at https://api.squish.co/mcp and sign in with OAuth. Nothing to install. Docs: https://squish.co/developers.",
+  "author": {
+    "name": "Squish"
+  },
+  "tags": [
+    "business",
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "squish",
+      "--transport",
+      "http",
+      "https://api.squish.co/mcp"
+    ]
+  },
+  "homepage": "https://squish.co/developers"
+}
