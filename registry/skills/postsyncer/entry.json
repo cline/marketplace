@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "postsyncer",
+  "type": "skill",
+  "name": "PostSyncer",
+  "tagline": "Workflow guide for scheduling social posts with the PostSyncer MCP server",
+  "description": "Teaches the agent the full PostSyncer workflow: brand voice first, discovering workspaces and connected accounts, preparing media, posting rules for 14 platforms, threads, first comments, scheduling and repeats, approvals and client sign-off, campaigns and labels, comments and Google reviews, webhooks, the team, and analytics.",
+  "author": {
+    "name": "PostSyncer"
+  },
+  "icon": "./icon.svg",
+  "homepage": "https://github.com/PostSyncer/claude-plugin/tree/main/skills/postsyncer",
+  "repo": "https://github.com/PostSyncer/claude-plugin",
+  "tags": [
+    "marketing",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "PostSyncer/claude-plugin",
+      "--skill",
+      "postsyncer"
+    ]
+  }
+}
