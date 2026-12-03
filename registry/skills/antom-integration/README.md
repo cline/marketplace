@@ -5,13 +5,13 @@ A Cline-specific skill package for Antom onboarding, product selection, integrat
 ## Install
 
 ```sh
-cline skill install https://github.com/mo-cha-lauren/marketplace/tree/codex/add-antom-integration-skill/registry/skills/antom-integration/skill/antom-integration
+cline skill install https://github.com/mo-cha-lauren/marketplace/tree/a93041cbf435c3e216d7660357ebe24453f89aaa/registry/skills/antom-integration/skill/antom-integration
 ```
 
 Equivalent project installation with Cline's Skills CLI:
 
 ```sh
-npx skills add https://github.com/mo-cha-lauren/marketplace/tree/codex/add-antom-integration-skill/registry/skills/antom-integration/skill/antom-integration --agent cline
+npx skills add https://github.com/mo-cha-lauren/marketplace/tree/a93041cbf435c3e216d7660357ebe24453f89aaa/registry/skills/antom-integration/skill/antom-integration --agent cline
 ```
 
 Enable the skill in Cline. Try: "Using antom-integration, tell me where a new merchant should register. Only provide the registration link; do not create an account or call payment tools."
@@ -26,4 +26,4 @@ The Cline registration link is maintained only in the wrapper. No changes to the
 
 Installing the skill does not create an Antom OAuth session. Account-specific CLI/MCP actions require the user's own authorization. Generated applications execute payments on their secure backend, which owns credentials, signing, notification verification, and payment state.
 
-Installation is pinned to a reviewed package revision. Updates require updating that revision and reinstalling; a GitHub link does not make installed instructions update automatically. The Antom MCP marketplace entry is separate.
+Installation is pinned to a fixed package revision. Updates require updating that revision and reinstalling; a GitHub link does not make installed instructions update automatically. The Antom MCP marketplace entry is separate.

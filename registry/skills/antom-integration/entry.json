@@ -21,7 +21,7 @@
   "featured": false,
   "install": {
     "args": [
-      "https://github.com/mo-cha-lauren/marketplace/tree/codex/add-antom-integration-skill/registry/skills/antom-integration/skill/antom-integration"
+      "https://github.com/mo-cha-lauren/marketplace/tree/a93041cbf435c3e216d7660357ebe24453f89aaa/registry/skills/antom-integration/skill/antom-integration"
     ],
     "notes": "Install this Cline-specific package. Its SKILL.md uses https://s.antom.com/joinCline for new merchant registration answers and generated setup guides, while the official payment instructions are preserved unchanged as a pinned reference. Existing merchants reuse their account. Installation does not authorize MCP or activate Live payments. Updates require reviewing the source revision and reinstalling."
   }
