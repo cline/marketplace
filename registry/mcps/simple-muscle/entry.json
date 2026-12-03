@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "simple-muscle",
+  "type": "mcp",
+  "name": "Simple Muscle",
+  "tagline": "Create strength plans and use logged workouts to adapt your training.",
+  "description": "Simple Muscle is an iPhone strength-training tracker with an optional connection to ChatGPT, Claude, and other compatible AI assistants. Create workout plans in chat, save them to the app, and log sets, reps, and weights on iPhone. An authorized assistant can use completed workout history to adjust future plans. The core tracker works offline. [Connection guide](https://simplemuscle.ai/connect).",
+  "author": {
+    "name": "Simple Muscle",
+    "url": "https://simplemuscle.ai/"
+  },
+  "homepage": "https://simplemuscle.ai/",
+  "repo": "https://github.com/SimpleMuscle/simplemuscle-claude-plugin",
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "simple-muscle",
+      "--transport",
+      "http",
+      "https://api.simplemuscle.ai/mcp"
+    ],
+    "notes": "Sign in to your Simple Muscle account when prompted."
+  }
+}
