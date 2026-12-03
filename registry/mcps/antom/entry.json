@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "antom",
+  "type": "mcp",
+  "name": "Antom",
+  "tagline": "Query Antom merchant and payment data and troubleshoot integrations",
+  "description": "Connect Cline to Antom's hosted developer MCP server. Query merchant onboarding status and transaction, payment, or refund details; investigate integration issues; and obtain settlement report download links. Available tools depend on the server and your account permissions.\n\n## Before connecting\nYou need an Antom merchant account with MCP access approved under the current allowlist rollout. Authenticate with your own account through OAuth. Test and Live MCP access are managed separately in Antom Dashboard.\n\nNew to Antom? [Create an Antom merchant account](https://s.antom.com/joinCline).\n\nSee the [Antom MCP documentation](https://docs.antom.com/ac/ref/mcp) for current capabilities and access instructions. Review tool calls before approving actions that change data.",
+  "author": {
+    "name": "Antom",
+    "url": "https://www.antom.com"
+  },
+  "homepage": "https://docs.antom.com/ac/ref/mcp",
+  "repo": "https://github.com/ant-intl/antom-ai-tools",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "finance",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "antom",
+      "--transport",
+      "http",
+      "https://mcp.antom.com"
+    ],
+    "notes": "New merchant registration for Cline: https://s.antom.com/joinCline. Registration does not automatically grant MCP access. Complete Antom's current access application, enable MCP access for the intended environment, then authorize your own account through Cline's OAuth flow. Keep tool approval enabled."
+  }
+}
