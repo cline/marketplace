@@ -11,7 +11,7 @@
   },
   "homepage": "https://zetap.shop/",
   "repo": "https://github.com/zetap-shop/zetap-mcp",
-  "icon": "https://raw.githubusercontent.com/zetap-shop/connectors/main/plugins/zetap/assets/logo.png",
+  "icon": "https://raw.githubusercontent.com/zetap-shop/zetap-mcp/main/plugins/zetap/assets/logo.png",
   "tags": [
     "marketing",
     "creative"
