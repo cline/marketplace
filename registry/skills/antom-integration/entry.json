@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "antom-integration",
+  "type": "skill",
+  "name": "Antom Integration",
+  "tagline": "Choose Antom payment products, build integrations, and troubleshoot payment code",
+  "description": "Use Antom's official integration skill for merchant onboarding, payment product selection, integration guidance, code generation, troubleshooting, and sandbox preparation. Supports One-time Payments, Tokenized Payment, Billing, Payment Element, Checkout Page, and API-only integrations. The installed SKILL.md includes the Cline-specific merchant registration link: https://s.antom.com/joinCline. Generated applications keep payment credentials and execution on their own secure backend.",
+  "author": { "name": "Antom", "url": "https://www.antom.com" },
+  "homepage": "https://docs.antom.com/ac/ref/skill",
+  "repo": "https://github.com/ant-intl/antom-ai-tools",
+  "icon": "./icon.svg",
+  "tags": ["software", "finance"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["https://github.com/ant-intl/antom-ai-tools/tree/8ff67348c7bd1fb676deb301f6751a84961b81e6/skills/antom-integration"],
+    "notes": "Install the pinned Antom skill, then ask Cline an Antom onboarding or integration question. New merchants can register at https://s.antom.com/joinCline; this link is also embedded in SKILL.md for Cline answers and generated setup guides. Existing merchants should reuse their account. Installing the skill does not authorize an MCP connection or activate live payments. Update this pinned source when a newer reviewed skill version is available."
+  }
+}
