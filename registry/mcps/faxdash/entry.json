@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "faxdash",
+  "type": "mcp",
+  "name": "FaxDash",
+  "tagline": "Send and track online faxes from Cline.",
+  "description": "Send online faxes, check delivery status, and access incoming faxes with your permission. Connect to the hosted FaxDash server over Streamable HTTP and authorize your FaxDash account with OAuth.",
+  "author": {"name": "The Agentic X Lab LLC", "url": "https://faxdash.io/"},
+  "homepage": "https://faxdash.io/ai/",
+  "tags": ["productivity", "business"],
+  "verified": false,
+  "install": {
+    "args": ["faxdash", "--transport", "http", "https://api.faxdash.io/mcp"],
+    "notes": "Sign in to FaxDash and authorize the permissions you need."
+  }
+}
