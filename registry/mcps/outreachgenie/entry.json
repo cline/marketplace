@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "outreachgenie",
+  "type": "mcp",
+  "name": "OutreachGenie Workspace",
+  "tagline": "Review saved prospects, lists and outreach flows with scoped workspace access.",
+  "description": "Connect Cline to saved OutreachGenie prospects, lists and outreach flows through a hosted OAuth MCP. Start with read access; writes and campaign activation require separate permissions and confirmation. LinkedIn-side actions run through the user’s Chrome companion; this MCP does not provide direct LinkedIn search or a live inbox API. MCP access is included on Free, Pro and Agency plans, subject to individual feature entitlements.",
+  "author": {
+    "name": "OutreachGenie / LeanOrchestr",
+    "url": "https://www.outreachgenie.ai"
+  },
+  "homepage": "https://www.outreachgenie.ai/linkedin-mcp?utm_source=cline&utm_medium=mcp_platform&utm_campaign=mcp_distribution",
+  "repo": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
+  "icon": "./icon.png",
+  "tags": [
+    "sales",
+    "business",
+    "productivity"
+  ],
+  "license": "Proprietary hosted service; MIT documentation",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "outreachgenie",
+      "--transport",
+      "http",
+      "https://api.outreachgenie.ai/mcp"
+    ],
+    "notes": "Authorize through the OAuth browser flow, select the intended workspace and review scopes. Begin with crm.read and a synthetic saved-list review. No credentials are embedded. Revocation is available in OutreachGenie workspace settings. Public OAuth discovery and local MCP contracts pass; a complete authenticated Cline flow has not yet been verified by the vendor."
+  }
+}
