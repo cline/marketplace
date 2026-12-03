@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "simplelisten",
+  "type": "mcp",
+  "name": "SimpleListen",
+  "tagline": "Turn articles, notes, and AI answers into episodes in a personal podcast feed.",
+  "description": "SimpleListen turns finished reading material into narrated audio. Send an article, forwarded newsletter, notes, or a completed response from a connected assistant. Listen in the web player or use a personal podcast feed in a compatible player. It preserves the full content by default and supports an OAuth-protected remote MCP connection. [Connection guide](https://simplelisten.com/listen-to-chatgpt).",
+  "author": {
+    "name": "SimpleListen",
+    "url": "https://simplelisten.com/"
+  },
+  "homepage": "https://simplelisten.com/",
+  "repo": "https://github.com/CreafexLab/simplelisten-mcp-plugin",
+  "tags": [
+    "productivity",
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "simplelisten",
+      "--transport",
+      "http",
+      "https://simplelisten.com/mcp"
+    ],
+    "notes": "Sign in to your SimpleListen account when prompted."
+  }
+}
