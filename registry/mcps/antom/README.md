@@ -18,21 +18,29 @@ An administrator enables MCP access in Antom Dashboard under **Settings → Team
 
 ## Connect in the Cline IDE extension
 
-1. Open the Cline panel and select the **MCP Servers** icon in the top toolbar.
-2. Open **Remote Servers**.
+1. Complete Cline's initial setup and configure a model.
+2. In Cline 4.1.28, open **Customize → MCP → Installed → Add Remote Server**. In versions with a separate **MCP Servers** toolbar icon, open it and select **Remote Servers**.
 3. Set **Server Name** to `antom`.
 4. Set **Server URL** to `https://mcp.antom.com`.
 5. Select **Streamable HTTP** and choose **Add Server**.
 6. Complete the Antom OAuth authorization in your browser with the intended merchant account. If authorization is not offered or fails, check the client version and the account's MCP access, then retry authorization through Cline's MCP management interface.
 7. Confirm that Cline displays the connected service and its available tools.
 
-For manual configuration, open **MCP Servers → Configure → Configure MCP Servers** and merge the `antom` entry from [mcp-settings.example.json](mcp-settings.example.json) into your existing `mcpServers` object. Preserve other configured servers.
+For manual configuration, use **Customize → MCP → Installed → Edit Configuration** (or **MCP Servers → Configure → Configure MCP Servers** in older layouts) and merge the `antom` entry from [mcp-settings.example.json](mcp-settings.example.json) into your existing `mcpServers` object. Preserve other configured servers.
 
 The endpoint is the root URL above; do not append `/mcp`. Do not put merchant private keys, OAuth tokens, or authorization codes in the configuration.
 
 ## Cline CLI installation
 
-The marketplace entry declares the following installation command:
+To add the hosted server directly using the current [Cline CLI instructions](https://docs.cline.bot/mcp/mcp-overview):
+
+```sh
+cline mcp add antom https://mcp.antom.com --transport http --yes
+```
+
+Run `cline mcp` and select **Authorize OAuth** for `antom` to authorize or reauthorize the connection.
+
+The marketplace metadata separately follows the repository's `install.args` convention, which generates:
 
 ```sh
 cline mcp install antom --transport http https://mcp.antom.com
@@ -44,7 +52,7 @@ Complete the OAuth authorization in the client. The marketplace registration and
 
 After authorizing an account with Test access, ask Cline:
 
-> Use the connected Antom MCP to check my test merchant's onboarding status. Use a read-only inquiry and ask before any action that changes data.
+> Use the connected Antom MCP in the authorized Test environment. Call only `get_antom_merchant_profile` once to check onboarding status. Do not call other tools, modify files, run commands, or change merchant data. Summarize the status without displaying identifiers or contact details.
 
 Review and approve the intended inquiry. Confirm that it returns information for the account you authorized. A connected status alone does not demonstrate that a tool call succeeds.
 
@@ -53,6 +61,7 @@ This entry advertises merchant and payment inquiries, integration diagnostics, a
 ## Troubleshooting and session management
 
 - If account authorization is denied, confirm merchant allowlist access and the intended Test/Live permission in Antom Dashboard.
+- If OAuth rejects the callback address, share the exact `redirect_uri` and Cline version with Antom support. Never include authorization codes, OAuth state, or tokens. Callback acceptance and merchant MCP access are separate requirements.
 - If tools do not load, verify the root endpoint and Streamable HTTP transport, then reconnect.
 - If authorization expires, use Cline's MCP management interface to authorize again.
 - To revoke the session, use **Antom Dashboard → Settings → Session management → OAuth Sessions**.
@@ -63,6 +72,7 @@ The remote service is maintained by Antom. This directory provides Cline install
 ## Sources and assets
 
 - [Cline MCP configuration](https://docs.cline.bot/mcp/mcp-overview)
+- [Cline 4.1.28 MCP management interface](https://github.com/cline/cline/blob/cbc7d1419a74464c622117a740fdfe87a5e0a7b2/apps/vscode/webview-ui/src/components/marketplace/MarketplaceView.tsx)
 - [Cline marketplace submission format](https://github.com/cline/marketplace/blob/main/CONTRIBUTING.md)
 - [Antom MCP documentation](https://docs.antom.com/ac/ref/mcp)
 - [Antom AI Tools MCP declaration](https://github.com/ant-intl/antom-ai-tools/blob/main/mcp.json)
