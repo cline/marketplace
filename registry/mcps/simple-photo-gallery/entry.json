@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "simple-photo-gallery",
+  "type": "mcp",
+  "name": "Simple Photo Gallery",
+  "tagline": "Organize photos and videos into galleries and publish reviewed photo stories.",
+  "description": "Simple Photo Gallery is a hosted tool for turning a collection of photos and videos into a shareable gallery. Organize sections, captions, and covers in the editor or from a compatible AI assistant. Review the draft and publish with public, unlisted, or private visibility. The hosted MCP uses OAuth and scopes access to the user's account. [Connection guide](https://simple.photo/connect-ai/).",
+  "author": {
+    "name": "Simple Photo Gallery",
+    "url": "https://simple.photo/"
+  },
+  "homepage": "https://simple.photo/",
+  "repo": "https://github.com/SimplePhotoGallery/mcp-plugin",
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "simple-photo-gallery",
+      "--transport",
+      "http",
+      "https://app.simple.photo/api/mcp"
+    ],
+    "notes": "Sign in to your Simple Photo Gallery account when prompted."
+  }
+}
