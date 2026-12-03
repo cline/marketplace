@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "aient-advisories",
+  "type": "mcp",
+  "name": "Aient Security Advisories",
+  "tagline": "Look up public CVEs and dependency advisories",
+  "description": "Check a package and version for published vulnerability advisories, or retrieve a specific advisory by CVE or another supported ID. The server provides read-only lookup over HTTPS and requires no account or API key.",
+  "author": { "name": "Aient", "url": "https://aient.ai" },
+  "homepage": "https://aient.ai/api/v1/advisories/attribution.html",
+  "icon": "https://aient.ai/favicon-512.png",
+  "tags": ["security", "software"],
+  "verified": false,
+  "install": {
+    "args": ["aient-advisories", "--transport", "http", "https://aient.ai/mcp/advisories"]
+  }
+}
