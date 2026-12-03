@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "simplepost",
+  "type": "mcp",
+  "name": "SimplePost",
+  "tagline": "Preview, draft, and schedule posts across connected social accounts.",
+  "description": "SimplePost is a social publishing scheduler for creators, founders, and developers. Create channel-specific versions, preview them in a supported AI assistant or web composer, and save drafts or schedule posts across connected accounts. The hosted MCP uses OAuth. A web scheduler, CLI, HTTP API, and an open-source TypeScript SDK are available for different workflows. [Connection guide](https://docs.simplepost.social/mcp).",
+  "author": {
+    "name": "SimplePost",
+    "url": "https://simplepost.social/"
+  },
+  "homepage": "https://simplepost.social/",
+  "repo": "https://github.com/simple-post/core",
+  "tags": [
+    "marketing",
+    "productivity"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "simplepost",
+      "--transport",
+      "http",
+      "https://app.simplepost.social/mcp"
+    ],
+    "notes": "Sign in to your SimplePost account when prompted."
+  }
+}
