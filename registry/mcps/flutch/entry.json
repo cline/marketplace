@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "flutch",
+  "type": "mcp",
+  "name": "Flutch",
+  "tagline": "Build and change customer-facing AI agents on Flutch, answer people and test quality from any agent.",
+  "description": "Flutch is the developer platform for customer-facing AI agents: agents that talk to people in Telegram, Instagram, email and on your website. The Flutch MCP server at mcp.flutch.ai lets your agent build and run the agents in your Flutch workspace. Ask it to create an agent from a graph in the catalog, pick a model, edit the system prompt and tools, and activate the new config; the previous config stays as a rollback point. It lists conversations, finds the people waiting for a human and replies in a thread. Quality Control tools create test cases, add evaluation criteria and LLM judges, run tests on one or more configs and turn samples of real dialogs into new tests. For any answer it can open the trace, and usage shows spend per agent. Each tool is marked as read-only or as a change.",
+  "author": {
+    "name": "Flutch",
+    "url": "https://flutch.ai"
+  },
+  "homepage": "https://mcp.flutch.ai/",
+  "repo": "https://github.com/flutchai/connectors",
+  "icon": "https://raw.githubusercontent.com/flutchai/connectors/main/plugins/flutch/assets/logo.png",
+  "tags": [
+    "software",
+    "business"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "flutch",
+      "--transport",
+      "http",
+      "https://mcp.flutch.ai/mcp"
+    ]
+  }
+}
