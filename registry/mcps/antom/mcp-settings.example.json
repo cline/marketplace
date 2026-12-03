@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "antom": {
+      "type": "streamableHttp",
+      "url": "https://mcp.antom.com",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
