@@ -10,7 +10,7 @@
     "url": "https://zetap.shop"
   },
   "homepage": "https://zetap.shop/",
-  "repo": "https://github.com/zetap-shop/connectors",
+  "repo": "https://github.com/zetap-shop/zetap-mcp",
   "icon": "https://raw.githubusercontent.com/zetap-shop/connectors/main/plugins/zetap/assets/logo.png",
   "tags": [
     "marketing",
