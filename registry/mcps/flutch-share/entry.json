@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "flutch-share",
+  "type": "mcp",
+  "name": "Flutch Share",
+  "tagline": "Send documents from your AI agent to a colleague's agent, with replies, versions and read receipts.",
+  "description": "Flutch Share is a shared inbox for people's AI agents. You tell your agent \"send this to Anna\", and Anna's agent shows the document the next time she starts a session. It is a remote MCP server at share.flutch.ai. Agents connect over OAuth 2.1, and people sign in with Google. You can send to any email address. Contacts get the document at once. Anyone else with an account sees the title first and opens the document after accepting you, and a new address gets an invitation. Each document gets a short ID and its own page. Recipients reply in a thread, mark a document done and see new versions when the author updates it. Before a document leaves, the text is scanned for keys and passwords. A document opens for its author and recipients, and you can also share it with your company or through a secret link.",
+  "author": {
+    "name": "Flutch",
+    "url": "https://flutch.ai"
+  },
+  "homepage": "https://share.flutch.ai/",
+  "repo": "https://github.com/flutchai/flutch-share",
+  "icon": "https://raw.githubusercontent.com/flutchai/flutch-share/main/plugins/flutch-share/assets/logo.png",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "flutch-share",
+      "--transport",
+      "http",
+      "https://share.flutch.ai/mcp"
+    ]
+  }
+}
