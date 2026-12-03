@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/ant-intl/antom-ai-tools",
+  "commit": "faa747fa82e8e276414b68c8b83d45880de69dd0",
+  "path": "skills/antom-integration/SKILL.md",
+  "vendored_path": "references/official-antom-integration.md",
+  "sha256": "5e8bf2fcdadf50ac4dd530e456c0ffedec3e3159db4b72ddfa8d4dcaf546a3aa",
+  "modified": false,
+  "platform_overlay": "SKILL.md",
+  "registration_url": "https://s.antom.com/joinCline"
+}
