@@ -10,7 +10,7 @@
     "url": "https://flutch.ai"
   },
   "homepage": "https://share.flutch.ai/",
-  "repo": "https://github.com/flutchai/connectors",
+  "repo": "https://github.com/flutchai/flutch-share",
   "icon": "https://raw.githubusercontent.com/flutchai/connectors/main/plugins/flutch-share/assets/logo.png",
   "tags": [
     "productivity",
