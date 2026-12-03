@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "spatial-compiler",
+  "type": "mcp",
+  "name": "Spatial Compiler",
+  "tagline": "Your agent gets fully simulated, engine-ready 3D in seconds, from one call.",
+  "description": "Spatial Compiler is a hosted MCP server that compiles engine-ready 3D from a .spc.toml spec. One call returns assets that load in Godot, three.js, Unity, and Unreal, for games, robotics, and ecommerce.\n\nPoint Cline at the hosted server and sign in through the browser, or set a key from https://console.appliedmanifold.com. You can also run the local connector with `npx -y @applied-manifold/spatial-compiler`.\n\nWebsite: https://appliedmanifold.com\nDocs: https://appliedmanifold.com/docs/mcp/",
+  "author": {
+    "name": "Applied Manifold",
+    "url": "https://appliedmanifold.com"
+  },
+  "homepage": "https://appliedmanifold.com",
+  "repo": "https://github.com/applied-manifold/mcp-npm",
+  "icon": "https://raw.githubusercontent.com/applied-manifold/mcp-npm/main/assets/logo.png",
+  "tags": ["software", "creative"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "spatial-compiler",
+      "--transport",
+      "http",
+      "https://spatialcompiler.dev/mcp"
+    ],
+    "env": [
+      {
+        "name": "SPATIAL_API_KEY",
+        "required": false,
+        "description": "API key from the console. Optional if you sign in through the browser.",
+        "url": "https://console.appliedmanifold.com"
+      }
+    ],
+    "notes": "Sign in through the browser when Cline connects, or set SPATIAL_API_KEY from the console. Job specs use a .spc.toml file."
+  }
+}
