@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "giky-api",
+  "type": "mcp",
+  "name": "Giky API",
+  "tagline": "Inspect model options and prices for image and video workflows.",
+  "description": "Connect Cline to the [Giky API](https://gikyapi.com/) hosted MCP server. Discover image and video models, exact input schemas, availability, and configuration prices before building product imagery or short-video workflows. Public catalog tools work without an account. Task tools require the caller's OAuth connection or private API key. Generation uses prepaid credits and requires explicit approval and a stable idempotency key. [Setup and authentication](https://gikyapi.com/docs/mcp/).",
+  "author": {
+    "name": "Giky API",
+    "url": "https://gikyapi.com/"
+  },
+  "homepage": "https://gikyapi.com/",
+  "repo": "https://github.com/shisan12323/giky-api-mcp",
+  "icon": "https://gikyapi.com/icon.svg",
+  "tags": ["creative", "software"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["giky-api", "--transport", "http", "https://gikyapi.com/mcp"],
+    "notes": "Start with list_models and get_model for no-cost discovery. Configure your own authorized connection before using task tools."
+  }
+}
