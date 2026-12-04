@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "weeny-cloud",
+  "type": "mcp",
+  "name": "Weeny Cloud",
+  "tagline": "Deploy and host apps from Cline on your own persistent Linux server.",
+  "description": "Deploy apps, share HTTPS links, and check server and app status. Connect your Weeny Cloud account to let Cline run commands and update files on your server.",
+  "author": {
+    "name": "Weeny Cloud",
+    "url": "https://weeny.cloud/"
+  },
+  "homepage": "https://weeny.cloud/connect",
+  "icon": "./icon.svg",
+  "tags": ["software"],
+  "verified": false,
+  "install": {
+    "args": ["weeny-cloud", "--transport", "http", "https://weeny.cloud/mcp"],
+    "notes": "Complete Weeny Cloud sign-in and OAuth authorization in your browser when prompted."
+  }
+}
