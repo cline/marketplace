@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kling-ai-global-plugin",
+  "type": "mcp",
+  "name": "Kling AI Global Plugin",
+  "tagline": "Create Kling AI images and videos from Cline",
+  "description": "Connect Cline to Kling AI's official Global Plugin through its remote MCP endpoint. Sign in with a Global Kling account; image and video generation use that account's Kling credits. China accounts use the separate China Plugin entry.",
+  "author": {
+    "name": "Kling AI",
+    "url": "https://kling.ai/"
+  },
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "kling-ai-global-plugin",
+      "--transport",
+      "http",
+      "https://kling.ai/mcp/plugin"
+    ],
+    "notes": "OAuth sign-in is required. Generation uses credits from the connected Global Kling account. Setup guide: https://kling.ai/app/mcp/guide"
+  },
+  "homepage": "https://kling.ai/app/mcp/guide",
+  "repo": "https://github.com/klingai-tech/claude-plugin"
+}
