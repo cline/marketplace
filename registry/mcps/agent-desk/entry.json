@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-desk",
+  "type": "mcp",
+  "name": "Agent Desk",
+  "tagline": "Look up cited US insurance outreach rules and check local calling windows.",
+  "description": "Agent Desk is a planning aid for teams working with US insurance leads. Its MCP tools surface configured state and federal rules with source links and evaluate calling windows for a supplied time and location. The MIT-licensed engine uses CC BY 4.0 rules data. Lead-level checks use consent and Do Not Call scrub information supplied by the caller, and the rules dataset has documented coverage limits. The hosted MCP endpoint uses Streamable HTTP and requires no API key.",
+  "author": {
+    "name": "Yellow Stake",
+    "url": "https://yellowstake.com"
+  },
+  "homepage": "https://yellowstake.com/tools/agent-desk",
+  "repo": "https://github.com/yellowstake/agent-desk",
+  "tags": [
+    "business",
+    "sales",
+    "research"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": [
+      "agent-desk",
+      "--transport",
+      "http",
+      "https://yellowstake.com/mcp"
+    ]
+  }
+}
