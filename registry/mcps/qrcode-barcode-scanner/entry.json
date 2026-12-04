@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "QR Code & Barcode Scanner",
   "tagline": "Read QR codes and barcodes locally from images with one Rust-backed scanner.",
-  "description": "Use QR Code AI's local scanner to inspect a label, verify a QR design or read QR and Code 128 values from the same image. The pinned MCP adapter 0.3.5 uses scanner engine 0.12.2; both are under the MIT License. scan_image accepts base64 image bytes and returns decoded text, symbology, base64 payload bytes and detection positions in a JSON report. scan_file reads an image file by absolute path and returns the same report; it is off by default and is listed only when the operator sets QRSCAN_MCP_ALLOWED_DIRECTORIES to the directories the server may read. Choose the fast (default), frame or full scanning profile. Image decoding runs locally: the server fetches no image and follows no decoded link. QR Code AI also plans a [QR code image scanner](https://qrcode-ai.com/en-US/qr-code-scanner) and a [barcode image scanner](https://qrcode-ai.com/en-US/barcode-scanner) for browser workflows.",
+  "description": "Use QR Code AI's local scanner to inspect a label, verify a QR design or read QR and Code 128 values from the same image. The pinned MCP adapter 0.3.6 uses scanner engine 0.12.3; both are under the MIT License. scan_image accepts base64 image bytes and returns decoded text, symbology, base64 payload bytes and detection positions in a JSON report. scan_file reads an image file by absolute path and returns the same report; it is off by default and is listed only when the operator sets QRSCAN_MCP_ALLOWED_DIRECTORIES to the directories the server may read. Choose the fast (default), frame or full scanning profile. Image decoding runs locally: the server fetches no image and follows no decoded link. QR Code AI also plans a [QR code image scanner](https://qrcode-ai.com/en-US/qr-code-scanner) and a [barcode image scanner](https://qrcode-ai.com/en-US/barcode-scanner) for browser workflows.",
   "author": {
     "name": "QR Code AI",
     "url": "https://qrcode-ai.com/"
@@ -23,7 +23,7 @@
       "npx",
       "--yes",
       "--ignore-scripts",
-      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.3.5"
+      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.3.6"
     ],
     "env": [
       {
