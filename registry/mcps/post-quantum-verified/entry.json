@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "post-quantum-verified",
+  "type": "mcp",
+  "name": "Post-Quantum Verified",
+  "tagline": "Dated post-quantum TLS key-exchange checks and a registry of vendor post-quantum claims.",
+  "description": "Post-Quantum Verified is an open post-quantum readiness platform. Its remote MCP server lets Cline run one dated TLS key-exchange check of a public hostname you name (one DNS lookup and one TLS 1.3 handshake on port 443), read the latest stored record for any hostname, search a reviewed registry of vendor post-quantum claims with primary sources and review dates, look up migration guides, and draft a vendor post-quantum questionnaire.\n\nResults are dated observations of one connection from one location. They are not a certification, a compliance statement, or a rating of an organization.",
+  "author": {
+    "name": "Post-Quantum Verified",
+    "url": "https://postquantumverified.com"
+  },
+  "homepage": "https://postquantumverified.com",
+  "icon": "https://postquantumverified.com/apple-touch-icon.png",
+  "tags": [
+    "security"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "post-quantum-verified",
+      "--transport",
+      "http",
+      "https://postquantumverified.com/mcp"
+    ],
+    "notes": "No authentication needed. Streamable HTTP endpoint: https://postquantumverified.com/mcp"
+  }
+}
