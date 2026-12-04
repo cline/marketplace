@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "inkvoice",
+  "type": "mcp",
+  "name": "InkVoice",
+  "tagline": "Check Leitweg-IDs and calculate VAT with no account; with a token, build XRechnung and ZUGFeRD invoices and check XML.",
+  "description": "InkVoice's remote MCP server for German e-invoicing. Without an account, any client can check a Leitweg-ID and convert between net, VAT and gross amounts. With a personal access token from an InkVoice account (any plan, the free plan included), the server also builds an XRechnung or a ZUGFeRD / Factur-X invoice (EN 16931), checks an e-invoice's XML, and reads your own InkVoice clients and invoices; a read-write token also creates clients and draft invoices. No tool sends, deletes or cancels anything, and none runs the official KoSIT Prüftool.",
+  "author": {
+    "name": "InkVoice",
+    "url": "https://inkvoice.net"
+  },
+  "homepage": "https://inkvoice.net/mcp?utm_source=cline&utm_medium=directory&utm_campaign=mcp",
+  "icon": "https://inkvoice.net/favicon.svg",
+  "tags": [
+    "finance"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "inkvoice",
+      "--transport",
+      "http",
+      "https://api.inkvoice.net/mcp"
+    ],
+    "notes": "Without a token, only the Leitweg-ID and VAT tools answer. For the other tools, create a personal access token in InkVoice under Settings › Access tokens and add --header \"Authorization: Bearer YOUR_TOKEN\" to the install command."
+  }
+}
