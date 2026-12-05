@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "openqodex",
+  "type": "mcp",
+  "name": "OpenQodex",
+  "tagline": "Open source AI code review before you push, plus a code graph your agent can ask",
+  "description": "OpenQodex is open source code review that runs inside your coding agent before you push. This MCP server answers code graph questions on your machine: who calls a function, what a change could affect, which tests reach it. It reads TypeScript, TSX, JavaScript, Python, Go, Ruby and Java. It has no server of its own.",
+  "author": {
+    "name": "Qodex"
+  },
+  "tags": [
+    "software",
+    "security"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "openqodex",
+      "--",
+      "npx",
+      "-y",
+      "openqodex",
+      "mcp"
+    ],
+    "notes": "Needs Node 22 or newer. Runs on macOS and Linux."
+  },
+  "homepage": "https://openqodex.com",
+  "repo": "https://github.com/openqodex/openqodex",
+  "license": "Apache-2.0"
+}
