@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "fabric-store-map",
+  "type": "mcp",
+  "name": "Fabric Store Map",
+  "tagline": "Find independent fabric stores near you",
+  "description": "A remote MCP server for Fabric Store Map, a directory of fabric stores, quilt shops and sewing shops in the United States and Canada. Tools: find_stores, get_store, list_locations, search, fetch, and export_stores. Connecting needs no key. export_stores and some get_store contact fields need an API key.",
+  "author": {
+    "name": "Fabric Store Map"
+  },
+  "tags": ["data"],
+  "verified": false,
+  "install": {
+    "args": [
+      "fabric-store-map",
+      "--transport",
+      "http",
+      "https://fabricstoremap.com/mcp"
+    ]
+  }
+}
