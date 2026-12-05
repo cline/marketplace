@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tripsy",
+  "type": "mcp",
+  "name": "Tripsy",
+  "tagline": "Plan trips and manage itineraries in Tripsy.",
+  "description": "Connect your Tripsy account to look up upcoming trips and organize activities, lodging, transportation, expenses, and travel documents.",
+  "author": {
+    "name": "Tripsy"
+  },
+  "tags": ["productivity"],
+  "verified": false,
+  "featured": false,
+  "icon": "https://s3.us-east-1.amazonaws.com/tripsy.resources/favicon.png",
+  "install": {
+    "args": ["tripsy", "--transport", "http", "https://mcp.tripsy.app"]
+  },
+  "homepage": "https://tripsy.app/mcp"
+}
