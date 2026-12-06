@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "artifactkit",
+  "type": "mcp",
+  "name": "ArtifactKit",
+  "tagline": "Shared HTML artifacts for agents and people",
+  "description": "Publish, version, and share HTML artifacts across MCP clients. Pick up a page another agent created or share it with a teammate. Use ArtifactKit Cloud with OAuth, or self-host the open-source kit on your own domain.",
+  "author": {
+    "name": "ArtifactKit",
+    "url": "https://artifactkit.dev/"
+  },
+  "homepage": "https://artifactkit.dev/",
+  "repo": "https://github.com/lefthookhq/artifactkit",
+  "icon": "https://artifactkit.dev/assets/favicon.svg",
+  "tags": ["productivity", "creative", "software"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["artifactkit", "--transport", "http", "https://mcp.artifactkit.dev/mcp"]
+  }
+}
