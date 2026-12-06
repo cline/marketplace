@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "wunderlust",
+  "type": "mcp",
+  "name": "Wunderlust",
+  "tagline": "Hand-picked design inspiration for your agent",
+  "description": "Search hand-picked sites, skills, UI components and AI tools, with the idea worth exploring and its caveats. Free, no key.",
+  "author": {
+    "name": "wunderlustxyz"
+  },
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "wunderlust",
+      "--transport",
+      "http",
+      "https://wunderlust.xyz/api/mcp"
+    ]
+  },
+  "homepage": "https://wunderlust.xyz/connect",
+  "repo": "https://github.com/wunderlustxyz/wunderlust",
+  "license": "MIT"
+}
