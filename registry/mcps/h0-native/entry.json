@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "h0-native",
+  "type": "mcp",
+  "name": "H0 Native Tools",
+  "tagline": "Local hashing, Base64 and C ABI layout from a native H0 executable",
+  "description": "H0 is a programming language for AI agents. This optional local stdio MCP server is built with H0 and exposes h0_sha256, h0_base64, h0_base64_decode, h0_merkle_root and h0_cabi_layout. Released executables support Windows x64 and Linux x64 without a server-language package environment or API credentials. Install the native executable separately before registering it with Cline.",
+  "author": {
+    "name": "Project H0",
+    "url": "https://github.com/h0lang"
+  },
+  "homepage": "https://h0lang.com",
+  "repo": "https://github.com/h0lang/h0-mcp",
+  "license": "Apache-2.0",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "h0-native",
+      "--",
+      "h0-mcp"
+    ],
+    "notes": "First follow https://github.com/h0lang/h0-mcp#current-standalone-release to download and checksum-verify the v0.1.11 executable for Windows x64 or Linux x64. Name the installed executable h0-mcp.exe on Windows or h0-mcp on Linux, and make it executable and available on the PATH of the Cline process. This command registers the existing native program; it does not download the program. No API keys are required."
+  }
+}
