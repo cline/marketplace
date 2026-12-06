@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mirai-insights",
+  "type": "mcp",
+  "name": "Mirai Insights Data",
+  "tagline": "Cited South African public data: municipal audits and finances, government tenders, SARB rates",
+  "description": "Hosted MCP server for South African public-sector data. Municipal audit opinions, irregular and wasteful expenditure and balance sheets from National Treasury Municipal Money; tenders and contract awards from the National Treasury eTenders OCDS feed (officials' contact details removed); repo, prime, JIBAR, ZARONIA, CPI and rand exchange rates from the South African Reserve Bank. Every result carries its source, licence and retrieval time. Free tools need no key; history, award scans and joined profiles need an API key.",
+  "author": {
+    "name": "Mirai Insights (Pty) Ltd",
+    "url": "https://data.mirai-insights.com"
+  },
+  "homepage": "https://data.mirai-insights.com",
+  "repo": "https://github.com/mirainsights/sa-public-data",
+  "icon": "./icon.png",
+  "tags": [
+    "data",
+    "finance",
+    "research"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mirai-insights",
+      "--transport",
+      "http",
+      "https://mcp.mirai-insights.com/mcp"
+    ],
+    "env": [
+      {
+        "name": "MIRAI_API_KEY",
+        "required": false,
+        "description": "Optional. For priced tools (history, award scans, joined profiles) reinstall with --header \"X-API-Key: <key>\". Free tools work without it.",
+        "url": "https://data.mirai-insights.com/get-started.html"
+      }
+    ]
+  }
+}
