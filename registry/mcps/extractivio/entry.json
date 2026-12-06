@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "extractivio",
+  "type": "mcp",
+  "name": "Extractivio",
+  "tagline": "Convert PDF bank statements to CSV, QBO, and OFX with a running-balance check.",
+  "description": "Extractivio reads text-based PDF bank and credit card statements and returns structured transactions with signed amounts and a per-row running-balance check. Hosted MCP server at https://www.extractivio.com/api/mcp (Streamable HTTP). Tools: convert_statement, validate_ofx, list_conversions, get_usage. initialize and tools/list are public; tools/call needs an API key starting with ex_. Excel and CSV are free; xero, qbo, ofx, qfx, qif and iif need Pro or Business. Docs: https://www.extractivio.com/docs/mcp. Reviewer access: contact@extractivio.com.",
+  "author": { "name": "Extractivio", "url": "https://www.extractivio.com" },
+  "homepage": "https://www.extractivio.com",
+  "repo": "https://github.com/gjarrosson/extractivio-mcp",
+  "icon": "https://raw.githubusercontent.com/gjarrosson/extractivio-mcp/main/assets/icon.png",
+  "tags": ["finance"],
+  "license": "CC BY 4.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["extractivio", "--transport", "http", "https://www.extractivio.com/api/mcp", "--header", "Authorization: Bearer ${EXTRACTIVIO_API_KEY}"],
+    "env": [{
+      "name": "EXTRACTIVIO_API_KEY",
+      "required": true,
+      "description": "Extractivio API key (starts with ex_). Get one at https://www.extractivio.com. Reviewers can request a key at contact@extractivio.com.",
+      "url": "https://www.extractivio.com"
+    }],
+    "notes": "Text-based PDFs only; scans return scanned_pdf. Docs: https://www.extractivio.com/docs/mcp"
+  }
+}
