@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "plainer",
+  "type": "mcp",
+  "name": "Plainer",
+  "tagline": "Find and read files from your Plainer workspace",
+  "description": "Find and read notes and other workspace files in Cline. Connections are included on Plainer's Free plan. In the install wizard choose OAuth and leave the client ID blank. On the Plainer consent screen choose **Read files** to grant read-only access. You can disconnect Cline from the Plainer Connections page.",
+  "author": {
+    "name": "Plainer",
+    "url": "https://plainer.app"
+  },
+  "tags": [
+    "productivity",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "plainer",
+      "--transport",
+      "http",
+      "https://plainer.app/mcp"
+    ]
+  },
+  "homepage": "https://plainer.app/connections?utm_source=cline-marketplace&utm_medium=directory&utm_campaign=plainer-mcp"
+}
