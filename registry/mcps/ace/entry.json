@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ace",
+  "type": "mcp",
+  "name": "ACE",
+  "tagline": "The agentic stock market search engine, sourced directly from annual reports.",
+  "description": "ACE is the agentic stock market search engine: research any theme, find its niche players and walk the supply chain, all sourced directly from annual reports. Sign in with a Google account.",
+  "author": {
+    "name": "ACE Analytics Ltd",
+    "url": "https://www.acemarketmap.com"
+  },
+  "homepage": "https://www.acemarketmap.com",
+  "repo": "https://github.com/ace-market-map/ace-agent",
+  "icon": "./icon.png",
+  "tags": [
+    "finance",
+    "data",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "ace",
+      "--transport",
+      "http",
+      "https://api.acemarketmap.com/mcp"
+    ]
+  }
+}
