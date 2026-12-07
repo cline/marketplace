@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "querit",
+  "type": "mcp",
+  "name": "Querit",
+  "tagline": "Search the live web and retrieve page content with Querit.",
+  "description": "Find sources with domain, date, language, and country filters. Retrieve Markdown, text, or HTML for selected URLs with the official Querit MCP server.",
+  "author": {
+    "name": "Querit",
+    "url": "https://www.querit.ai"
+  },
+  "tags": ["research", "software"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["querit", "--transport", "http", "https://mcp.querit.ai/mcp"],
+    "notes": "Use querit_search to find sources and querit_contents to read selected pages. Anonymous use has lower limits. See the server documentation to send your own Querit API key as a Bearer header."
+  },
+  "homepage": "https://github.com/querit-ai/querit-mcp#installation",
+  "repo": "https://github.com/querit-ai/querit-mcp",
+  "license": "MIT"
+}
