@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x9",
+  "type": "mcp",
+  "name": "X9",
+  "tagline": "X9 is a GPU marketplace built for AI agents.",
+  "description": "X9 is a GPU marketplace built for AI agents. An agent can estimate GPU memory and search offers. When an offer is bookable, an agent can request a quote, rent a GPU or submit a job, and read the receipt within the spending caps on its key. Renter signup is open during the pilot. Submitted by the X9 team.",
+  "author": {
+    "name": "X9 (Tyvion)",
+    "url": "https://x9si.com"
+  },
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x9",
+      "--transport",
+      "http",
+      "https://prod-mcp.x9si.com/mcp",
+      "--header",
+      "Authorization: Bearer <token>"
+    ],
+    "env": []
+  },
+  "icon": "https://x9si.com/assets/brand/apple-touch-icon.png",
+  "homepage": "https://x9si.com/agents/",
+  "repo": "https://github.com/x9si/x9-examples"
+}
