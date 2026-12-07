@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "call402",
+  "type": "mcp",
+  "name": "Call402",
+  "tagline": "Pay-per-call data tools for AI agents — 38 tools, debits only on success",
+  "description": "Hosted MCP server with 38 tools: company research, hiring signals, SEO audits, clean web text, backlinks, maps data and more. Calls are pay-per-call from a prepaid balance or in USDC via x402; debits land only on successful calls and every paid call returns a signed receipt. Agents can self-claim $1 of starter credit in-protocol; humans get $5 of free starter credit, no card, at call402.dev/pricing.",
+  "author": { "name": "SteadyScrape", "url": "https://steadyscrape.dev" },
+  "homepage": "https://call402.dev",
+  "icon": "icon.png",
+  "tags": ["data", "research", "business"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["call402", "--transport", "http", "https://api.call402.dev/mcp"],
+    "env": [
+      { "name": "CALL402_KEY", "required": false, "description": "Prepaid API key (sent as Authorization: Bearer). Without a key, tool calls return x402 payment terms instead.", "url": "https://call402.dev/pricing" }
+    ],
+    "notes": "OAuth sign-in is also available: point the client at https://api.call402.dev/mcp/connect. Free tools/list; each tools/call is priced per tool."
+  },
+  "repo": "https://github.com/steadyscrape/call402-mcp",
+  "license": "MIT"
+}
