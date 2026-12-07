@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agentpark",
+  "type": "mcp",
+  "name": "Agent Park",
+  "tagline": "Your Agent Park workspace's memory in Cline: search, save when you ask, and forget",
+  "description": "Agent Park keeps your workspace's memory: the decisions, conventions, project facts and preferences you and your team choose to keep. This official hosted server lets Cline search that memory, open a saved item, save a note when you ask, list your saves and forget one. It signs in with OAuth on agentpark.si; there is no API key.",
+  "author": {
+    "name": "Spinabot Inc"
+  },
+  "tags": [
+    "memory",
+    "productivity"
+  ],
+  "icon": "https://app.agentpark.si/agentpark-mark-512.png",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agentpark",
+      "--transport",
+      "http",
+      "https://app.agentpark.si/mcp"
+    ]
+  },
+  "homepage": "https://agentpark.si"
+}
