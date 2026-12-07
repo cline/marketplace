@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "poptin",
+  "type": "mcp",
+  "name": "Poptin - Email Marketing & Pop Ups",
+  "tagline": "Draft email marketing campaigns, analyze popups and forms, and build audience segments.",
+  "description": "Draft email marketing campaigns and preview the audience before sending. Compare conversion performance for signup popups and embedded forms, and build audience segments based on subscriber activity. Connect to the hosted Poptin MCP with OAuth over Streamable HTTP. Review and explicitly approve any campaign send or schedule.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://www.poptin.com/mcp/",
+  "repo": "https://github.com/Poptin-LTD/Poptin-MCP",
+  "tags": [
+    "marketing",
+    "data",
+    "business"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "poptin",
+      "--transport",
+      "http",
+      "https://mcp.popt.in/mcp"
+    ],
+    "notes": "Sign in to Poptin in your browser and authorize your account when prompted. No API key is required. See the [Poptin MCP setup guide](https://developers.poptin.com/docs/mcp)."
+  }
+}
