@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "devart-sqlserver",
+  "type": "mcp",
+  "name": "Devart MCP Server for SQL Server",
+  "tagline": "Explore schema, query, and update SQL Server data through a self-hosted MCP server",
+  "description": "Gives Cline structured access to SQL Server: tables, columns, keys, indexes, routines, SQL queries, and writes. The server runs locally and connects through dotConnect for SQL Server, a commercial component with a free 30-day trial.\n\nRequires Windows x64 and .NET 10 for `dnx`. For .NET 8 and 9, see the [GitHub README](https://github.com/devart-ai-connectivity/devart-mcp-server-sqlserver#quick-start).",
+  "author": {
+    "name": "Devart",
+    "url": "https://www.devart.com"
+  },
+  "homepage": "https://www.devart.com/mcp/sqlserver/?utm_source=cline-marketplace&utm_medium=referral&utm_campaign=mcp-sqlserver",
+  "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-sqlserver",
+  "icon": "./icon.svg",
+  "tags": [
+    "databases",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "devart-sqlserver",
+      "--",
+      "dnx",
+      "Devart.Mcp.SqlServer@1.1.0",
+      "--yes",
+      "--",
+      "run"
+    ],
+    "env": [
+      {
+        "name": "DEVART_MCP_SQLSERVER_CONNECTION",
+        "required": true,
+        "description": "SQL Server connection string with License Key, for example: Data Source=localhost;Initial Catalog=your_database;User ID=your_user;Password=your_password;License Key=your_license_key;",
+        "url": "https://www.nuget.org/packages/Devart.Mcp.SqlServer#readme-body-tab"
+      }
+    ],
+    "notes": "After install, add DEVART_MCP_SQLSERVER_CONNECTION to this server's env in Cline's MCP settings. The License Key goes in the connection string. Get a license key or a free 30-day trial: https://secure.devart.com/licenses?product=dotconnect/sqlserver&source=activation"
+  }
+}

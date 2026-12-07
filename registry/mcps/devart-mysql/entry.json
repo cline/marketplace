@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "devart-mysql",
+  "type": "mcp",
+  "name": "Devart MCP Server for MySQL",
+  "tagline": "Explore schema, query, and update MySQL data through a self-hosted MCP server",
+  "description": "Gives Cline structured access to MySQL: tables, columns, keys, indexes, routines, SQL queries, and writes. The server runs locally and connects through dotConnect for MySQL, a commercial component with a free 30-day trial.\n\nRequires Windows x64 and .NET 10 for `dnx`. For .NET 8 and 9, see the [GitHub README](https://github.com/devart-ai-connectivity/devart-mcp-server-mysql#quick-start).",
+  "author": {
+    "name": "Devart",
+    "url": "https://www.devart.com"
+  },
+  "homepage": "https://www.devart.com/mcp/mysql/?utm_source=cline-marketplace&utm_medium=referral&utm_campaign=mcp-mysql",
+  "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-mysql",
+  "icon": "./icon.svg",
+  "tags": [
+    "databases",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "devart-mysql",
+      "--",
+      "dnx",
+      "Devart.Mcp.MySql@1.1.0",
+      "--yes",
+      "--",
+      "run"
+    ],
+    "env": [
+      {
+        "name": "DEVART_MCP_MYSQL_CONNECTION",
+        "required": true,
+        "description": "MySQL connection string with License Key, for example: Server=localhost;Port=3306;Database=your_database;User Id=your_user;Password=your_password;License Key=your_license_key;",
+        "url": "https://www.nuget.org/packages/Devart.Mcp.MySql#readme-body-tab"
+      }
+    ],
+    "notes": "After install, add DEVART_MCP_MYSQL_CONNECTION to this server's env in Cline's MCP settings. The License Key goes in the connection string. Get a license key or a free 30-day trial: https://secure.devart.com/licenses?product=dotconnect/mysql&source=activation"
+  }
+}
