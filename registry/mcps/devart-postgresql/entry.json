@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "devart-postgresql",
+  "type": "mcp",
+  "name": "Devart MCP Server for PostgreSQL",
+  "tagline": "Explore schema, query, and update PostgreSQL data through a self-hosted MCP server",
+  "description": "Gives Cline structured access to PostgreSQL: tables, columns, keys, indexes, routines, SQL queries, and writes. The server runs locally and connects through dotConnect for PostgreSQL, a commercial component with a free 30-day trial.\n\nRequires Windows x64 and .NET 10 for `dnx`. For .NET 8 and 9, see the [GitHub README](https://github.com/devart-ai-connectivity/devart-mcp-server-postgresql#quick-start).",
+  "author": {
+    "name": "Devart",
+    "url": "https://www.devart.com"
+  },
+  "homepage": "https://www.devart.com/mcp/postgresql/?utm_source=cline-marketplace&utm_medium=referral&utm_campaign=mcp-postgresql",
+  "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-postgresql",
+  "icon": "./icon.svg",
+  "tags": [
+    "databases",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "devart-postgresql",
+      "--",
+      "dnx",
+      "Devart.Mcp.PostgreSql@1.1.0",
+      "--yes",
+      "--",
+      "run"
+    ],
+    "env": [
+      {
+        "name": "DEVART_MCP_POSTGRESQL_CONNECTION",
+        "required": true,
+        "description": "PostgreSQL connection string with License Key, for example: Server=localhost;Port=5432;Database=your_database;User Id=your_user;Password=your_password;Unicode=True;License Key=your_license_key;",
+        "url": "https://www.nuget.org/packages/Devart.Mcp.PostgreSql#readme-body-tab"
+      }
+    ],
+    "notes": "After install, add DEVART_MCP_POSTGRESQL_CONNECTION to this server's env in Cline's MCP settings. The License Key goes in the connection string. Get a license key or a free 30-day trial: https://secure.devart.com/licenses?product=dotconnect/postgresql&source=activation"
+  }
+}

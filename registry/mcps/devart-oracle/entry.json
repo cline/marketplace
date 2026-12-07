@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "devart-oracle",
+  "type": "mcp",
+  "name": "Devart MCP Server for Oracle",
+  "tagline": "Explore schema, query, and update Oracle data through a self-hosted MCP server",
+  "description": "Gives Cline structured access to Oracle: tables, columns, keys, indexes, routines, SQL queries, and writes. The server runs locally and connects through dotConnect for Oracle, a commercial component with a free 30-day trial.\n\nRequires Windows x64 and .NET 10 for `dnx`. For .NET 8 and 9, see the [GitHub README](https://github.com/devart-ai-connectivity/devart-mcp-server-oracle#quick-start).",
+  "author": {
+    "name": "Devart",
+    "url": "https://www.devart.com"
+  },
+  "homepage": "https://www.devart.com/mcp/oracle/?utm_source=cline-marketplace&utm_medium=referral&utm_campaign=mcp-oracle",
+  "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-oracle",
+  "icon": "./icon.svg",
+  "tags": [
+    "databases",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "devart-oracle",
+      "--",
+      "dnx",
+      "Devart.Mcp.Oracle@1.1.0",
+      "--yes",
+      "--",
+      "run"
+    ],
+    "env": [
+      {
+        "name": "DEVART_MCP_ORACLE_CONNECTION",
+        "required": true,
+        "description": "Oracle connection string with License Key, for example: Direct=True;Server=localhost;Port=1521;Service Name=orcl;User Id=your_user;Password=your_password;License Key=your_license_key;",
+        "url": "https://www.nuget.org/packages/Devart.Mcp.Oracle#readme-body-tab"
+      }
+    ],
+    "notes": "After install, add DEVART_MCP_ORACLE_CONNECTION to this server's env in Cline's MCP settings. The License Key goes in the connection string. Get a license key or a free 30-day trial: https://secure.devart.com/licenses?product=dotconnect/oracle&source=activation"
+  }
+}

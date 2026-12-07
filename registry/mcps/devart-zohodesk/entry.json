@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "devart-zohodesk",
+  "type": "mcp",
+  "name": "Devart MCP Server for Zoho Desk",
+  "tagline": "Explore schema, query, and update Zoho Desk data through a self-hosted MCP server",
+  "description": "Gives Cline structured access to Zoho Desk: tables, columns, keys, indexes, SQL queries, and writes. The server runs locally and connects through dotConnect for Zoho Desk, a commercial component with a free 30-day trial.\n\nRequires Windows x64 and .NET 10 for `dnx`. For .NET 8 and 9, see the [GitHub README](https://github.com/devart-ai-connectivity/devart-mcp-server-zoho-desk#quick-start).",
+  "author": {
+    "name": "Devart",
+    "url": "https://www.devart.com"
+  },
+  "homepage": "https://www.devart.com/mcp/zohodesk/?utm_source=cline-marketplace&utm_medium=referral&utm_campaign=mcp-zohodesk",
+  "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-zoho-desk",
+  "icon": "./icon.svg",
+  "tags": [
+    "business",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "devart-zohodesk",
+      "--",
+      "dnx",
+      "Devart.Mcp.ZohoDesk@1.1.0",
+      "--yes",
+      "--",
+      "run"
+    ],
+    "env": [
+      {
+        "name": "DEVART_MCP_ZOHODESK_CONNECTION",
+        "required": true,
+        "description": "Zoho Desk connection string with License Key, for example: DataCenter=US;Authentication Type=OAuthInteractive;License Key=your_license_key;",
+        "url": "https://www.nuget.org/packages/Devart.Mcp.ZohoDesk#readme-body-tab"
+      }
+    ],
+    "notes": "After install, add DEVART_MCP_ZOHODESK_CONNECTION to this server's env in Cline's MCP settings. The License Key goes in the connection string. Get a license key or a free 30-day trial: https://secure.devart.com/licenses?product=dotconnect/zohodesk&source=activation"
+  }
+}

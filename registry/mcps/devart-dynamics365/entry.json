@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "devart-dynamics365",
+  "type": "mcp",
+  "name": "Devart MCP Server for Dynamics 365",
+  "tagline": "Explore schema, query, and update Dynamics 365 data through a self-hosted MCP server",
+  "description": "Gives Cline structured access to Dynamics 365: tables, columns, keys, indexes, SQL queries, and writes. The server runs locally and connects through dotConnect for Dynamics 365, a commercial component with a free 30-day trial.\n\nRequires Windows x64 and .NET 10 for `dnx`. For .NET 8 and 9, see the [GitHub README](https://github.com/devart-ai-connectivity/devart-mcp-server-dynamics365#quick-start).",
+  "author": {
+    "name": "Devart",
+    "url": "https://www.devart.com"
+  },
+  "homepage": "https://www.devart.com/mcp/dynamics/?utm_source=cline-marketplace&utm_medium=referral&utm_campaign=mcp-dynamics365",
+  "repo": "https://github.com/devart-ai-connectivity/devart-mcp-server-dynamics365",
+  "icon": "./icon.svg",
+  "tags": [
+    "sales",
+    "business",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "devart-dynamics365",
+      "--",
+      "dnx",
+      "Devart.Mcp.Dynamics365@1.1.0",
+      "--yes",
+      "--",
+      "run"
+    ],
+    "env": [
+      {
+        "name": "DEVART_MCP_DYNAMICS365_CONNECTION",
+        "required": true,
+        "description": "Dynamics 365 connection string with License Key, for example: Authentication Type=RefreshTokenInteractive;Server=https://your-org.crm.dynamics.com;License Key=your_license_key;",
+        "url": "https://www.nuget.org/packages/Devart.Mcp.Dynamics365#readme-body-tab"
+      }
+    ],
+    "notes": "After install, add DEVART_MCP_DYNAMICS365_CONNECTION to this server's env in Cline's MCP settings. The License Key goes in the connection string. Get a license key or a free 30-day trial: https://secure.devart.com/licenses?product=dotconnect/dynamicscrm&source=activation"
+  }
+}
