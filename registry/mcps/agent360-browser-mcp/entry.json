@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent360-browser-mcp",
+  "type": "mcp",
+  "name": "Agent360 Browser MCP",
+  "tagline": "The browser tool that can stop and ask you: a 2FA code, a CAPTCHA, a choice only you can make.",
+  "description": "Lets Cline work in the Chrome you are already signed into, through a Chrome extension and a local MCP server. When it reaches a 2FA code, a CAPTCHA or a choice only you can make, it asks on your own screen, then carries on in the same signed-in Chrome. Up to 20 agents at once, each in its own colour-coded tab group. The server runs on your machine and talks to the extension over 127.0.0.1. Open source, MIT.",
+  "author": {
+    "name": "Agent360",
+    "url": "https://agent360.dk"
+  },
+  "homepage": "https://browsermcp.dev",
+  "repo": "https://github.com/agent360dev/browser-mcp",
+  "icon": "icon.png",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent360-browser-mcp",
+      "--",
+      "npx",
+      "-y",
+      "@agent360/browser-mcp@latest"
+    ],
+    "notes": "Also install the Agent360 Browser MCP extension from the Chrome Web Store: https://chromewebstore.google.com/detail/agent360-browser-mcp/jdehgalffmffhfhmmhaokfbfnafnmgcl. Needs Node.js 20 or newer."
+  }
+}
