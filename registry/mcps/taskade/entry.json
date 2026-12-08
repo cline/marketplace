@@ -3,17 +3,20 @@
   "id": "taskade",
   "type": "mcp",
   "name": "Taskade",
-  "tagline": "Manage Taskade projects, tasks, AI agents and automations",
-  "description": "Taskade: projects, tasks, AI agents and automations. Remote server with OAuth. This official Taskade MCP integration is installable through Cline and needs a paid Taskade plan.",
+  "tagline": "Work with Taskade projects, tasks, AI agents and automations, and build Taskade Genesis apps",
+  "description": "The official Taskade MCP server. It connects Cline to a Taskade workspace. Read and change projects and tasks, prompt AI agents, and create or run automations. Ask Taskade EVE to build a Taskade Genesis app, copy an App Kit, and edit the files of an app. Example tools: `list_spaces`, `read_project`, `create_task`, `prompt_agent`, `create_automation`, `run_flow`, `build_app`, `get_build`, `search_kits`, `clone_kit`, `search` and `fetch`. Documentation: https://www.taskade.com/docs/mcp",
   "author": {
     "name": "Taskade",
     "url": "https://www.taskade.com"
   },
+  "homepage": "https://www.taskade.com",
+  "repo": "https://github.com/taskade/mcp",
   "icon": "./icon.png",
   "tags": [
     "productivity",
     "business"
   ],
+  "license": "MIT",
   "verified": false,
   "featured": false,
   "install": {
@@ -22,8 +25,7 @@
       "--transport",
       "http",
       "https://www.taskade.com/mcp"
-    ]
-  },
-  "homepage": "https://www.taskade.com/docs/mcp",
-  "repo": "https://github.com/taskade/mcp"
+    ],
+    "notes": "The server uses OAuth. After the install, your client opens a Taskade sign-in page once. A client that runs only local servers can use the package `@taskade/mcp-server` with the environment variable `TASKADE_API_KEY`."
+  }
 }
