@@ -25,7 +25,7 @@
       "--",
       "npx",
       "--yes",
-      "@nexusfox88/iso-topology@0.23.3"
+      "@nexusfox88/iso-topology@0.23.2"
     ],
     "notes": "Requires Node.js 20+ and system tar. The first launch downloads the matching native engine from GitHub Releases and verifies pinned SHA-256 hashes. Later launches reuse the verified local cache. No additional API key is required by the renderer."
   }
