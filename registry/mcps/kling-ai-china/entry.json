@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kling-ai-china",
+  "type": "mcp",
+  "name": "Kling AI China",
+  "tagline": "Generate images and videos with Kling AI China from Cline.",
+  "description": "Kling AI's official first-party remote MCP service for China accounts. Connects Cline to Kling image and video generation tools through OAuth. Available models depend on account eligibility, and generation uses credits from the connected China Kling account.",
+  "author": {
+    "name": "Kling AI",
+    "url": "https://klingai.com"
+  },
+  "homepage": "https://github.com/klingai-tech/claude-plugin-cn",
+  "repo": "https://github.com/klingai-tech/claude-plugin-cn",
+  "tags": ["creative"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "kling-ai-china",
+      "--transport",
+      "http",
+      "https://klingai.com/mcp/plugin"
+    ],
+    "notes": "Authorize with a Kling China account. Generation uses credits from that account."
+  }
+}
