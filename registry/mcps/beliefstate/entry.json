@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "beliefstate",
+  "type": "mcp",
+  "name": "BeliefState",
+  "tagline": "Research stocks by name or ticker with free snapshots and cited investor views.",
+  "description": "Check earnings and SEC filings, investigate price moves and compare stocks. Start with a free company snapshot from your connected BeliefState account. Explore dated investor views, risks, catalysts and revisions with source links and coverage limits. Metered research uses account allowance or prepaid credits. Compatible wallet clients can use the separate x402 endpoint documented in the quickstart.",
+  "author": { "name": "BeliefState", "url": "https://beliefstate.ai" },
+  "homepage": "https://beliefstate.ai",
+  "repo": "https://github.com/Antcolombo/beliefstate-agent-integrations",
+  "tags": ["finance", "research", "data"],
+  "verified": false,
+  "install": {
+    "args": ["beliefstate", "--transport", "http", "https://beliefstate.ai/mcp"],
+    "notes": "Complete BeliefState OAuth in your MCP client. Account setup, pricing and optional wallet access: https://beliefstate.ai/agent-quickstart.md."
+  }
+}
