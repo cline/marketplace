@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "iso-topology",
+  "type": "mcp",
+  "name": "iso-topology",
+  "tagline": "Create architecture diagrams with your agent, then keep editing the same project",
+  "description": "Render architecture diagrams locally, export SVG, and continue editing the saved project through MCP or the local Studio editor. Supports isometric and top-down views, groups, validation and repair. The renderer does not require a model API key.",
+  "author": {
+    "name": "iso-topology contributors",
+    "url": "https://github.com/NexusFox88/iso-topology"
+  },
+  "homepage": "https://iso-topology.mintlify.site/quickstart",
+  "repo": "https://github.com/NexusFox88/iso-topology",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "creative"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "isotopo",
+      "--",
+      "npx",
+      "--yes",
+      "@nexusfox88/iso-topology@0.23.3"
+    ],
+    "notes": "Requires Node.js 20+ and system tar. The first launch downloads the matching native engine from GitHub Releases and verifies pinned SHA-256 hashes. Later launches reuse the verified local cache. No additional API key is required by the renderer."
+  }
+}
