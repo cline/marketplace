@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "careerboom",
+  "type": "mcp",
+  "name": "CareerBoom",
+  "tagline": "AI job search workspace: search jobs, tailor ATS resumes & cover letters, track applications, and Auto Apply",
+  "description": "Connect Cline to your CareerBoom job search workspace over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Includes 93 tools across 10 domains: Career Profile, Job Search & Match Scoring, ATS Resume & Cover Letter Tailoring, Apply Tracker, Interview Calendar, CareerBoom Mailbox, Auto Apply Pipeline, and Subscription & Usage.",
+  "author": {
+    "name": "CareerBoom",
+    "url": "https://careerboom.ai"
+  },
+  "homepage": "https://careerboom.ai/en/us/features/mcp-connect",
+  "repo": "https://github.com/careerboomAI/careerboom-mcp",
+  "icon": "./icon.svg",
+  "tags": [
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "careerboom",
+      "--transport",
+      "http",
+      "https://mcp.careerboom.ai"
+    ],
+    "notes": "Connects via OAuth 2.1 with PKCE and Dynamic Client Registration. Sign in with your CareerBoom account when prompted."
+  }
+}
