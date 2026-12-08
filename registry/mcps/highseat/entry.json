@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "highseat",
+  "type": "mcp",
+  "name": "Highseat",
+  "tagline": "Ask about your site's traffic and revenue",
+  "description": "Ask about your site's visitors, sources, goals, funnels and revenue in Highseat web analytics. The hosted server signs in with OAuth and can also manage notes, goals, funnels, saved reports and site settings.",
+  "author": {
+    "name": "Highseat",
+    "url": "https://highseat.com"
+  },
+  "icon": "./icon.png",
+  "tags": [
+    "data",
+    "marketing"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "highseat",
+      "--transport",
+      "http",
+      "https://mcp.highseat.com/mcp"
+    ]
+  },
+  "homepage": "https://highseat.com/docs/api/mcp",
+  "repo": "https://github.com/highseat/mcp"
+}
