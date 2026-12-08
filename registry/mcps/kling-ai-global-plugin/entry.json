@@ -1,8 +1,8 @@
 {
   "$schema": "../../../schemas/mcp.schema.json",
-  "id": "kling-ai-global",
+  "id": "kling-ai-global-plugin",
   "type": "mcp",
-  "name": "Kling AI Global",
+  "name": "Kling AI Global Plugin",
   "tagline": "Official image and video MCP for Kling Global accounts",
   "description": "Connect Cline directly to Kling AI's official Global MCP service over OAuth for image and video creation, reference workflows, reusable Elements, task status, and account credits. Generation uses paid credits in the linked Global account.",
   "author": {
@@ -16,7 +16,7 @@
   "verified": false,
   "featured": false,
   "install": {
-    "args": ["kling-ai-global", "--transport", "http", "https://kling.ai/mcp/plugin"],
+    "args": ["kling-ai-global-plugin", "--transport", "http", "https://kling.ai/mcp/plugin"],
     "notes": "After installation, authorize with a Kling Global account in Cline. Generation uses paid credits from that account; China-region accounts should use the separate Kling AI China entry."
   }
 }
