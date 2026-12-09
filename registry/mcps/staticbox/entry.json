@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "staticbox",
+  "type": "mcp",
+  "name": "StaticBox",
+  "tagline": "Persistent Chrome for staging checks",
+  "description": "Connect to a hosted Chrome session that keeps tabs and sign-ins between runs. Use it to check staging pages you operate and watch or take over through the live browser. Approve the connection in your browser. The hosted trial is free for seven days, then $5 per month.",
+  "author": {
+    "name": "StaticBox",
+    "url": "https://staticbox.co"
+  },
+  "homepage": "https://staticbox.co/?ref=cline_marketplace",
+  "repo": "https://github.com/staticbox-co/staticbox",
+  "icon": "https://staticbox.co/static/img/icon-512.png",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "staticbox",
+      "--transport",
+      "http",
+      "https://staticbox.co/mcp"
+    ]
+  }
+}
