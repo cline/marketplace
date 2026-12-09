@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "auroraoval",
+  "type": "mcp",
+  "name": "AuroraOval",
+  "tagline": "Live Northern Lights forecasts and space weather data",
+  "description": "Get read-only NOAA solar-wind Bz, Kp and OVATION data alongside hourly cloud cover and darkness for aurora viewing. The hosted MCP server requires no API key.",
+  "author": {
+    "name": "Luli Labs Limited",
+    "url": "https://auroraoval.com/"
+  },
+  "homepage": "https://auroraoval.com/docs",
+  "icon": "https://auroraoval.com/icon.svg",
+  "tags": ["data", "research"],
+  "verified": false,
+  "install": {
+    "args": ["auroraoval", "--transport", "http", "https://auroraoval.com/mcp"]
+  }
+}
