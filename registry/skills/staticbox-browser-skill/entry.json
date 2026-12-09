@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "staticbox-browser-skill",
+  "type": "skill",
+  "name": "StaticBox Browser Skill",
+  "tagline": "Reconnect to the same Chrome browser between runs",
+  "description": "Setup and usage for the StaticBox hosted Chrome browser. Use the skill to connect to an existing browser, open staging pages you operate, and hand off sign-in to a person when needed. The skill is free to install. Hosted Chrome has a seven-day trial and costs $5 per month after the trial.",
+  "author": {
+    "name": "StaticBox",
+    "url": "https://staticbox.co"
+  },
+  "homepage": "https://staticbox.co/docs?ref=cline_skill",
+  "repo": "https://github.com/staticbox-co/staticbox",
+  "icon": "https://staticbox.co/static/img/icon-512.png",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "staticbox-co/staticbox",
+      "--skill",
+      "staticbox"
+    ]
+  },
+  "license": "MIT"
+}
