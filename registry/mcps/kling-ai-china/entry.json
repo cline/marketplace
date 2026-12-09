@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kling-ai-china",
+  "type": "mcp",
+  "name": "Kling AI China",
+  "tagline": "Official Kling image, video, and audio generation for Cline.",
+  "description": "Official remote MCP server for Kling AI China. Connect with OAuth to create and edit images, generate video and supported audio, check task status, and review your account balance. Generation uses China Kling credits. Use with a China Kling account; Global accounts use the separate Global endpoint.",
+  "author": {
+    "name": "Kling AI",
+    "url": "https://github.com/klingai-tech"
+  },
+  "homepage": "https://klingai.com/",
+  "repo": "https://github.com/klingai-tech/claude-plugin-cn",
+  "icon": "https://raw.githubusercontent.com/klingai-tech/cursor-plugin/main/assets/kling-logo.png",
+  "tags": [
+    "creative",
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "kling-ai-china",
+      "--transport",
+      "http",
+      "https://klingai.com/mcp/plugin"
+    ],
+    "notes": "Complete OAuth in Cline with your China Kling account. Confirm before generating images, video, or audio; generation uses Kling credits."
+  }
+}
