@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "h1bvisajobs",
+  "type": "mcp",
+  "name": "H1BVisaJobs",
+  "tagline": "H1B job board built on US Labor Department filings",
+  "description": "A remote MCP server for H1BVisaJobs, a job board for people who need H1B sponsorship. Search jobs from H1B sponsoring employers, look up employers and DOL LCA sponsor records, and read LCA wage statistics for 15 job roles. Tools: search_jobs, get_job, search_employers, get_employer, search_sponsors, get_sponsor, get_sponsor_cases, get_role_wage_stats, and get_usage. No key is required; free use is limited to 15 searches a month.",
+  "author": {
+    "name": "H1BVisaJobs"
+  },
+  "tags": ["data"],
+  "verified": false,
+  "install": {
+    "args": [
+      "h1bvisajobs",
+      "--transport",
+      "http",
+      "https://h1bvisajobs.com/mcp"
+    ]
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
