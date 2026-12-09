@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "dm-faster",
+  "type": "mcp",
+  "name": "DM Faster",
+  "tagline": "Find companies, save private shortlists, and prepare Instagram campaign drafts.",
+  "description": "Search companies by industry and location, inspect a company, and save selected matches to a private shortlist. Preview an audience or prepare an Instagram campaign draft with sending disabled. Connect your DM Faster workspace through browser OAuth. Workspace permissions and plan limits apply.",
+  "author": {
+    "name": "DM Faster",
+    "url": "https://dmfaster.com"
+  },
+  "homepage": "https://dmfaster.com/docs/agents",
+  "repo": "https://github.com/dmfaster/agents",
+  "icon": "https://app.dmfaster.com/dmfaster-directory-icon.png",
+  "tags": [
+    "sales",
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "dm-faster",
+      "--transport",
+      "http",
+      "https://app.dmfaster.com/mcp/directory"
+    ],
+    "notes": "Authorize your DM Faster workspace in the browser. Try asking Cline to find eligible companies in Espoo, inspect one match, and prepare a disabled campaign draft from a private shortlist."
+  }
+}
