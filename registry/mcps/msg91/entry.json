@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "msg91",
+  "type": "mcp",
+  "name": "MSG91",
+  "tagline": "MSG91 is a cloud communication platform that helps businesses improve customer engagement",
+  "description": "MSG91 is a cloud communication platform that helps businesses improve customer engagement, streamline communication workflows, and increase operational efficiency through reliable, multi-channel communication solutions.\nOur platform provides APIs and tools for SMS, WhatsApp, email, voice calls, and OTP verification, enabling businesses to integrate communication directly into their websites, mobile applications, and products. Businesses can automate notifications, verify users, send transactional messages, run targeted campaigns, and deliver personalized customer interactions across their preferred channels.\n\nMSG91 also offers contact management, campaign automation, customer support tools, and delivery tracking to help businesses manage communications more effectively and build stronger customer relationships.\nWith developer-friendly APIs, integration guides, and automation capabilities, MSG91 helps businesses simplify communication, reduce manual effort, and create better experiences for their users.\nThis MCP connector enables compatible AI assistants to access the MSG91 API operations supported by the integration, making communication workflows easier to manage through natural-language requests. Available capabilities depend on the connector's configured tools and the permissions of the connected account.",
+  "author": {
+    "name": "Walkover",
+    "url": "https://walkover.in/"
+  },
+  "homepage": "https://msg91.com/",
+  "repo": "https://github.com/walkover-mcp/msg91",
+  "icon": "./icon.svg",
+  "tags": [
+    "business",
+    "marketing"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "msg91",
+      "--transport",
+      "http",
+      "https://mcp.msg91.com/mcp"
+    ]
+  }
+}
