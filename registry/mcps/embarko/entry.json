@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "embarko",
+  "type": "mcp",
+  "name": "Embarko",
+  "tagline": "A shared workspace to publish, use and improve anything built with AI.",
+  "description": "Built something with AI? Put it online with Embarko, whether it’s an HTML page, website, report, presentation, dashboard or full application. Get a live URL, share it with anyone, and let your team use and improve it with their preferred AI. Embarko handles the hosting and deployment.",
+  "author": {
+    "name": "Walkover",
+    "url": "https://walkover.in/"
+  },
+  "homepage": "https://embarko.ai",
+  "repo": "https://github.com/walkover-mcp/embarko",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "embarko",
+      "--transport",
+      "http",
+      "https://mcp.embarko.ai/mcp"
+    ]
+  }
+}
