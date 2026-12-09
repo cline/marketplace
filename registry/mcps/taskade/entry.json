@@ -26,6 +26,6 @@
       "http",
       "https://www.taskade.com/mcp"
     ],
-    "notes": "The server uses OAuth. After the install, your client opens a Taskade sign-in page once. The tools need a workspace on a paid Taskade plan (Starter and up). A Free account can sign in, but `list_spaces` does not show a Free workspace. A client that runs only local servers can use the package `@taskade/mcp-server` with the environment variable `TASKADE_API_KEY`."
+    "notes": "The server uses OAuth. After the install, your client opens a Taskade sign-in page once. A client that runs only local servers can use the package `@taskade/mcp-server` with the environment variable `TASKADE_API_KEY`."
   }
 }
