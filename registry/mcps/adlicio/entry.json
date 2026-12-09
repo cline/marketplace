@@ -3,15 +3,15 @@
   "id": "adlicio",
   "type": "mcp",
   "name": "Adlicio",
-  "tagline": "Real customer language from Reddit, YouTube, TikTok, Amazon reviews and 20+ more sources",
-  "description": "Adlicio gives agents real customer language. Scrape comments and reviews from Reddit, YouTube, Amazon, TikTok, Instagram, Trustpilot, app stores and 20+ other sources, search Reddit and YouTube, pull top-performing TikTok and Instagram videos with their on-screen hooks, find competitor ads from the Meta Ad Library, and build brand and voice-of-customer reports.\n\nAbout 27 tools. The server is hosted, speaks streamable HTTP, and authenticates with OAuth 2.1 and dynamic client registration, so there is no API key to paste. The first call opens a browser sign-in for your Adlicio account.\n\nThe server needs an Adlicio All Access plan. A free account can connect and see the tools, but most tools spend research credits. `search_reddit` and `search_youtube` cost no credits.",
+  "tagline": "Customer comments and reviews from Reddit, Amazon, TikTok, YouTube and 30+ platforms",
+  "description": "Adlicio gives agents real customer language. Scrape comments and reviews from Reddit, YouTube, Amazon, TikTok, Instagram, Trustpilot, G2, Google Maps, app stores and 30+ platforms as quoted text with source links. Also finds competitor ads (Meta, Google, LinkedIn), pulls video transcripts and hooks, and fetches SEO keywords and backlinks.\n\n58 tools over a hosted Streamable HTTP MCP server with OAuth 2.1 and dynamic client registration, so there is no API key to paste. The first call opens a browser sign-in for your Adlicio account.\n\nWorks with Starter ($49/mo), Growth ($99/mo), and Scale ($199/mo) plans. A free account gets a Reddit preview, one free run of most paid tools, and 0-credit tools (whoami, history, search_youtube, search_hackernews, and scrape_url on YouTube, App Store, Google Play, Steam and Hacker News).",
   "author": {
     "name": "Adlicio",
     "url": "https://tryadlicio.com"
   },
-  "homepage": "https://tryadlicio.com/mcp",
-  "repo": "https://github.com/daniel-ddtech/commentscraper-cli",
-  "icon": "https://raw.githubusercontent.com/daniel-ddtech/commentscraper-cli/main/assets/logo-400.png",
+  "homepage": "https://tryadlicio.com/",
+  "repo": "https://github.com/daniel-ddtech/adlicio-plugin",
+  "icon": "https://raw.githubusercontent.com/daniel-ddtech/adlicio-plugin/main/assets/icon.png",
   "tags": [
     "research",
     "marketing",
