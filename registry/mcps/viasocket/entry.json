@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "viasocket",
+  "type": "mcp",
+  "name": "viaSocket",
+  "tagline": "Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities.",
+  "description": "viaSocket brings developer infrastructure into one place. Instead of signing up for, integrating, paying for and maintaining multiple developer platforms, use viaSocket. Build your product your way. Host it anywhere.\n\nCapabilities include app and API integrations, embedded integrations, authenticated actions across 2,300+ apps, workflow automation, triggers, webhooks, scheduling, AI agent tools, LLM APIs, persistent memory, user authentication, embedded UI, MCP servers and more.\n\nviaSocket manages OAuth, credentials, token refresh, permissions, data mapping, multi-tenancy, rate limits, retries, error recovery, logs, monitoring, usage tracking, audits, automatic updates and centralized billing.\n\nUse this MCP server to discover available capabilities, explore documentation, APIs and SDKs, and implement and verify functionality directly within your product.\n\nBuild the product, not the infrastructure.",
+  "author": {
+    "name": "Walkover",
+    "url": "https://walkover.in/"
+  },
+  "homepage": "https://viasocket.com/",
+  "repo": "https://github.com/walkover-mcp/viasocket",
+  "icon": "./icon.png",
+  "tags": [
+    "productivity",
+    "business"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "viasocket",
+      "--transport",
+      "http",
+      "https://connect.viasocket.com/mcp"
+    ]
+  }
+}
