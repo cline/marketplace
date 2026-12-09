@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kling-ai-global",
+  "type": "mcp",
+  "name": "Kling AI Global",
+  "tagline": "Official Kling image and video generation for Cline.",
+  "description": "Official remote MCP server for Kling AI Global. Connect with OAuth to create images and videos, check task status, and review your account balance. Image and video generation uses Global Kling credits. Use with a Global Kling account.",
+  "author": {
+    "name": "Kling AI",
+    "url": "https://github.com/klingai-tech"
+  },
+  "homepage": "https://kling.ai/",
+  "repo": "https://github.com/klingai-tech/claude-plugin",
+  "icon": "https://raw.githubusercontent.com/klingai-tech/cursor-plugin/main/assets/kling-logo.png",
+  "tags": [
+    "creative",
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "kling-ai-global",
+      "--transport",
+      "http",
+      "https://kling.ai/mcp/plugin"
+    ],
+    "notes": "Complete OAuth in Cline with your Global Kling account. Confirm before creating images or videos; generation uses Kling credits."
+  }
+}
