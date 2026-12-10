@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "SLF Guardian",
   "tagline": "Security checks for packages, commands, prompts and code before your agent acts.",
-  "description": "Remote MCP server with 15 tools: npm and PyPI package safety, domain trust, shell command risk, prompt-injection checks, source-code audit and website scans. Pay per call with x402 (USDC on Base); free trial calls are included.",
+  "description": "Remote MCP server with six tools: npm and PyPI package safety, domain trust, shell command risk, prompt-injection checks, source-code audit and website scans. A free API key gives 50 calls, then pay per call with x402 (USDC on Base) at 0.005-0.05 USDC.",
   "author": {
     "name": "SLF Guardian"
   },
