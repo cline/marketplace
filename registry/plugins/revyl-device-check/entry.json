@@ -20,7 +20,7 @@
   "featured": false,
   "install": {
     "args": [
-      "https://github.com/RevylAI/revyl-cli/blob/82df41609175719b9f21e540c98262c7b9cd699e/plugins/revyl-cline/revyl-device-check.ts"
+      "https://github.com/RevylAI/revyl-cli/blob/fe539319bc5efc0d7af6da4f0c17b4da01654c5f/plugins/revyl-cline/revyl-device-check.ts"
     ],
     "notes": "Install the Revyl MCP server and sign in, so Cline has the tools the offer names. Start a new task after installing."
   }
