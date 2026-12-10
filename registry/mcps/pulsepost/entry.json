@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "pulsepost",
+  "type": "mcp",
+  "name": "PulsePost",
+  "tagline": "Draft, schedule and publish social media posts",
+  "description": "PulsePost is a social media scheduler with a hosted remote MCP server. List your connected channels, read each network's posting rules, create drafts, schedule or publish posts, manage your queue and upload media from a URL. Sign in with OAuth; no key to paste.",
+  "author": { "name": "Lil' Surprise" },
+  "tags": ["marketing", "productivity"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["pulsepost", "--transport", "http", "https://nindzia.com/mcp"]
+  },
+  "homepage": "https://nindzia.com/ai-agents"
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
