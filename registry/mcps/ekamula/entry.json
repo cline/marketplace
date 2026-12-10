@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ekamula",
+  "type": "mcp",
+  "name": "Ekamula",
+  "tagline": "Long-term memory for your AI",
+  "description": "Say it once. Every AI remembers.\n\nEkamula is one long-term memory for you and your organization. ChatGPT saves what matters as you work and recalls it in later chats, so you stop explaining the same thing twice.\n\n- Personal memory: your preferences, decisions and rules. Only you can see it.\n- Organization memory: your team's work, filed by product, team and project, so everyone's AI works from the same notes.\n- Locked to the right people: every note is for everyone on it, admins only, or only you. The check runs on every request.\n- It updates, it doesn't pile up: when a decision changes, the new one replaces the old.\n- Forget on request: say \"forget this\" and the note is removed.\n- Ask, then approve: need more access? Your AI asks, and an admin approves it.\n\nPasswords, keys, tokens and card numbers are never saved.",
+  "author": {
+    "name": "Walkover",
+    "url": "https://walkover.in/"
+  },
+  "homepage": "https://ekamula.com/",
+  "repo": "https://github.com/walkover-mcp/ekamula",
+  "icon": "./icon.svg",
+  "tags": [
+    "productivity",
+    "memory"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "ekamula",
+      "--transport",
+      "http",
+      "https://mcp.ekamula.com/mcp"
+    ]
+  }
+}
