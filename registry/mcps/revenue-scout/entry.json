@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "revenue-scout",
+  "type": "mcp",
+  "name": "Revenue Scout",
+  "tagline": "Find public posts from people looking for what you sell.",
+  "description": "Search public social posts for relevant buying conversations. Review qualified leads and draft replies in Cline through your Revenue Scout account. This hosted MCP server uses OAuth and respects the account’s granted permissions.",
+  "author": {
+    "name": "Akii Technologies, Ltd"
+  },
+  "tags": [
+    "sales",
+    "research",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "icon": "https://revenuescout.ai/icon.png",
+  "install": {
+    "args": [
+      "revenue-scout",
+      "--transport",
+      "http",
+      "https://revenuescout.ai/api/mcp"
+    ]
+  },
+  "homepage": "https://revenuescout.ai/product/agents"
+}
