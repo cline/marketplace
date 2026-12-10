@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "morsekit",
+  "type": "mcp",
+  "name": "MorseKit",
+  "tagline": "Translate, play and look up Morse code in nine alphabets",
+  "description": "A hosted, read-only MCP server for Morse code. It translates text to Morse and back in nine alphabets (ITU with Turkish letters, Russian Cyrillic, Greek, Japanese Wabun, Arabic, Hebrew, Korean, Thai and Chinese telegraph code), renders Morse as a WAV clip at 5 to 40 WPM, returns the code table for an alphabet, explains Q codes, prosigns and CW abbreviations, and lists Morse messages found in video games with their sources and a confidence level. No account or API key; 60 requests a minute per IP address.",
+  "author": { "name": "First Point", "url": "https://firstpoint.com.tr" },
+  "homepage": "https://morsekit.com/mcp",
+  "repo": "https://github.com/First-Point/morsekit-mcp",
+  "icon": "https://raw.githubusercontent.com/First-Point/morsekit-mcp/main/assets/logo.png",
+  "tags": ["research"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["morsekit", "--transport", "http", "https://morsekit.com/mcp"]
+  }
+}
