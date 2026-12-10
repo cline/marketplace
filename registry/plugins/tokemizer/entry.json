@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "id": "tokemizer",
+  "type": "plugin",
+  "name": "Tokemizer",
+  "tagline": "Prepare compact context from approved workspace files.",
+  "description": "Tokemizer helps Cline work with long logs, diffs, and code. Use its workspace context tools to prepare compact views of approved files and recover exact source lines when needed.",
+  "author": {
+    "name": "Tokemizer",
+    "url": "https://www.tokemizer.com"
+  },
+  "homepage": "https://www.tokemizer.com/install",
+  "repo": "https://github.com/nowusman/tokemizer-plugins",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "install": {
+    "args": [
+      "--git",
+      "https://github.com/nowusman/tokemizer-plugins.git@cline"
+    ],
+    "notes": "Start a new Cline session and use /tokemizer-login to connect your Tokemizer account."
+  }
+}
