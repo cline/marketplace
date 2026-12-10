@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "hk-money",
+  "type": "mcp",
+  "name": "HK Money",
+  "tagline": "View reports and update permitted workspace records in your HK Money account.",
+  "description": "Connect your HK website account to open financial reports, review company metrics and manage assigned tasks within your existing permissions. Sign in through HK and choose read access or the available editing permissions.",
+  "author": {
+    "name": "HK Money",
+    "url": "https://hak.co.il"
+  },
+  "homepage": "https://admin.hak.co.il/ai-connections/help",
+  "icon": "./icon.png",
+  "tags": [
+    "finance",
+    "business"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "hk-money",
+      "--",
+      "npx",
+      "-y",
+      "mcp-remote@0.18.1",
+      "https://api.hak.co.il/mcp",
+      "8769",
+      "--host",
+      "127.0.0.1",
+      "--transport",
+      "http-only",
+      "--static-oauth-client-info",
+      "{\"client_id\":\"hk-desktop-mcp\"}",
+      "--static-oauth-client-metadata",
+      "{\"scope\":\"hk.read hk.write\",\"token_endpoint_auth_method\":\"none\"}"
+    ],
+    "notes": "Requires Node.js with npx. When HK opens in your browser, sign in with your existing HK account and review the access requested."
+  }
+}
