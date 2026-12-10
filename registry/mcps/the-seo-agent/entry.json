@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "the-seo-agent",
+  "type": "mcp",
+  "name": "The SEO Agent",
+  "tagline": "Live Search Console quick wins, technical SEO audits, keyword volume, AI visibility, and CMS publishing.",
+  "description": "Connect Cline to your The SEO Agent workspace over OAuth 2.1 remote MCP (23 split read/write tools, zero delete tools) to inspect live Google Search Console rankings and striking-distance wins, run technical SEO and AI search (AEO) audits, look up real monthly keyword search volume and difficulty, pull brand-aligned article briefs with verified internal links, save workspace drafts, and publish to WordPress, Webflow, Shopify, Ghost, Wix, or a custom webhook after confirmation.",
+  "author": {
+    "name": "The SEO Agent",
+    "url": "https://www.theseoagent.ai"
+  },
+  "homepage": "https://www.theseoagent.ai/connect/mcp",
+  "repo": "https://github.com/jeremy665/theseoagent-mcp",
+  "icon": "./icon.svg",
+  "tags": [
+    "marketing",
+    "research",
+    "data",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "the-seo-agent",
+      "--transport",
+      "http",
+      "https://www.theseoagent.ai/mcp"
+    ],
+    "notes": "Uses OAuth 2.1 (PKCE S256 + Dynamic Client Registration) with no manual API key setup required. Requires a paid The SEO Agent workspace (US$1 for a 3-day trial, then US$99/mo; cancel anytime in one click)."
+  }
+}
