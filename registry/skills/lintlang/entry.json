@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "lintlang",
+  "type": "skill",
+  "name": "LintLang",
+  "tagline": "Audit agent instructions and tool definitions with the offline LintLang scanner",
+  "description": "Audit named AGENTS.md, SKILL.md, agent configs, and tool definitions. LintLang reports ambiguous descriptions, missing stopping conditions, and schema mismatches with rule codes and locations.",
+  "author": {
+    "name": "Hermes Labs",
+    "url": "https://hermes-labs.ai/"
+  },
+  "homepage": "https://github.com/hermes-labs-ai/lintlang/tree/v0.9.0/skills/lintlang",
+  "repo": "https://github.com/hermes-labs-ai/lintlang",
+  "tags": [
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "https://github.com/hermes-labs-ai/lintlang/tree/v0.9.0/skills/lintlang",
+      "--skill",
+      "lintlang"
+    ],
+    "notes": "Requires Python 3.10 or newer and LintLang 0.9.0 on PATH, or uvx for the pinned fallback."
+  }
+}
