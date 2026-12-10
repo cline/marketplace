@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "biznamechecker",
+  "type": "mcp",
+  "name": "BizNameChecker",
+  "tagline": "Check LLC names, trademarks, domains, and social handles.",
+  "description": "A public read-only MCP server for dated LLC, federal trademark, domain, social-handle, and state naming-rule checks.",
+  "author": { "name": "One Six LLC", "url": "https://biznamechecker.com" },
+  "homepage": "https://biznamechecker.com/mcp-server",
+  "repo": "https://github.com/onesixbrands/biznamechecker-mcp",
+  "icon": "https://biznamechecker.com/icon.svg",
+  "tags": ["productivity", "research"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["biznamechecker", "--transport", "http", "https://biznamechecker.com/mcp"]
+  }
+}
