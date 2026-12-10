@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "podhoc",
+  "type": "mcp",
+  "name": "Podhoc",
+  "tagline": "Turn source material into a private, personalized podcast",
+  "description": "Choose a language, a voice and a duration, get a credit estimate, then generate and download the audio. The hosted service requires an active or trialing Podhoc Pro account. Create a scoped key with an expiry and credit limit at https://app.podhoc.com/account/api-access and replace <delegated-key> in the X-Api-Key header in Cline’s MCP settings.",
+  "author": {
+    "name": "Nexo Apex",
+    "url": "https://podhoc.com/"
+  },
+  "homepage": "https://podhoc.com/integrations/ai-agents/",
+  "icon": "https://podhoc.com/images/favicon.svg",
+  "tags": [
+    "research",
+    "creative"
+  ],
+  "license": "Proprietary (hosted service)",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "podhoc",
+      "--transport",
+      "http",
+      "https://api-ext.podhoc.com/v1/mcp",
+      "--header",
+      "X-Api-Key: <delegated-key>"
+    ]
+  }
+}
