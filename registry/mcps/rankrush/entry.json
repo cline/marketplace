@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "rankrush",
+  "type": "mcp",
+  "name": "RankRush",
+  "tagline": "See how AI search engines answer about your brand, and fix it",
+  "description": "Track how ChatGPT, Gemini and Google AI Overviews answer about your brand, audit your site for SEO and AI visibility, manage tracked keywords, and plan and publish content. Sign in with your RankRush account (OAuth).",
+  "author": {
+    "name": "RankRush",
+    "url": "https://rankrush.ai"
+  },
+  "homepage": "https://rankrush.ai/docs/mcp",
+  "tags": [
+    "marketing",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "rankrush",
+      "--transport",
+      "http",
+      "https://mcp.rankrush.ai"
+    ]
+  }
+}
