@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "vin-mcp",
+  "type": "mcp",
+  "name": "MCP.vin",
+  "tagline": "Read a VIN from a photo, check model-year recalls and compare local dealer asking prices.",
+  "description": "Send a cropped photo of a printed VIN label to read_vin_image, confirm the VIN, then decode the vehicle and look up recalls and prices. MCP.vin runs OCR on its own server and decodes against its local NHTSA vPIC database with 26 documented rule corrections. The market_price tool searches its own index of dealer asking prices, with ZIP and mileage filters when coverage allows. Research tools also cover NHTSA safety ratings and complaints, EPA fuel economy, vehicle comparisons and ownership costs. Recall campaigns apply to the model year. Check the official lookup links for an individual vehicle’s repair status. Public lookups require no API key. Rate limits apply. Saved vehicles and preferences require a website login token.",
+  "author": { "name": "keptlive", "url": "https://github.com/keptlive" },
+  "homepage": "https://mcp.vin",
+  "repo": "https://github.com/keptlive/vin-mcp",
+  "icon": "https://mcp.vin/icon-512.png",
+  "tags": ["data", "research"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["vin-mcp", "--transport", "http", "https://mcp.vin/mcp"],
+    "env": [],
+    "notes": "Public vehicle lookup tools work without authentication. Website account tools require the user's login token."
+  }
+}
