@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "barowatch",
+  "type": "mcp",
+  "name": "BaroWatch",
+  "tagline": "Live 6-hour barometric pressure drops and migraine forecasts",
+  "description": "Read-only barometric pressure drop forecasts, 72-hour migraine weather risk windows, fishing pressure bite outlook, and calendar alert URLs over Streamable HTTP with no API key required.",
+  "author": {
+    "name": "Luli Labs Limited",
+    "url": "https://barowatch.com/"
+  },
+  "homepage": "https://barowatch.com/docs",
+  "icon": "https://barowatch.com/icon.svg",
+  "tags": [
+    "data",
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "barowatch",
+      "--transport",
+      "http",
+      "https://barowatch.com/mcp"
+    ]
+  }
+}
