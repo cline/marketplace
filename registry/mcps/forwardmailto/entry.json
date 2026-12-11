@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "ForwardMailTo",
   "tagline": "Domain email you or your team can answer from your inbox, Slack, or Telegram.",
-  "description": "Let customers reach you by email at your own domain. Reply from your inbox, Slack, or Telegram. Handle customer email yourself or have your team reply in a connected chat. In Cline, check whether a domain is ready to receive mail, see where an alias forwards, and troubleshoot recent delivery outcomes. You can also prepare a routing change for the workspace owner to review and approve in ForwardMailTo.",
+  "description": "Let customers reach you by email at your own domain. Reply from your inbox, Slack, or Telegram. Handle customer email yourself or have your team reply in a connected chat. Use Cline to check DNS for domain email forwarding, see where an address forwards, and troubleshoot email delivery. You can also prepare a routing change for the workspace owner to review and approve in ForwardMailTo.",
   "author": { "name": "SALLULU TECHNOLOGIES INC.", "url": "https://forwardmail.to" },
   "homepage": "https://forwardmail.to",
   "icon": "./icon.png",
