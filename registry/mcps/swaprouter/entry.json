@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "swaprouter",
+  "type": "mcp",
+  "name": "SwapRouter",
+  "tagline": "Compare crypto swap routes across providers",
+  "description": "Compare live quotes for Monero and other assets, book a swap, and track its status. Funding is a separate step from the user's own wallet.",
+  "author": {
+    "name": "SwapRouter",
+    "url": "https://swaprouter.app"
+  },
+  "tags": ["finance"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["swaprouter", "--transport", "http", "https://swaprouter.app/mcp"]
+  },
+  "homepage": "https://swaprouter.app/mcp"
+}
