@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "MCP.vin",
   "tagline": "Free VIN decoding, recall campaigns, safety ratings and vehicle research from public data",
-  "description": "Connect to MCP.vin for 22 tools covering VIN decoding and validation, model-year recall campaigns, NHTSA safety ratings and complaints, EPA fuel economy, vehicle comparisons and ownership scenarios. Public lookups require no API key; rate limits apply. Results retain source dates, coverage and unknown values. Recall campaigns are not VIN-specific repair status, and test-vehicle photos are not photos of the decoded vehicle. Saved vehicles and preferences require a website login token.",
+  "description": "Connect to MCP.vin for 23 tools covering VIN decoding and validation, model-year recall campaigns, NHTSA safety ratings and complaints, EPA fuel economy, vehicle comparisons and ownership scenarios. Public lookups require no API key; rate limits apply. Results retain source dates, coverage and unknown values. Recall campaigns are not VIN-specific repair status, and test-vehicle photos are not photos of the decoded vehicle. Saved vehicles and preferences require a website login token.",
   "author": { "name": "keptlive", "url": "https://github.com/keptlive" },
   "homepage": "https://mcp.vin",
   "repo": "https://github.com/keptlive/vin-mcp",
