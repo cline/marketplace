@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "copperdispatch",
+  "type": "mcp",
+  "name": "CopperDispatch",
+  "tagline": "24/7 bilingual AI answering and dispatch specs for HVAC and plumbing",
+  "description": "Read-only MCP server exposing live CopperDispatch call-handling rules, ServiceTitan/Housecall Pro/Jobber integration specs, and after-hours dispatch routing details over Streamable HTTP with no API key required.",
+  "author": {
+    "name": "Luli Labs Limited",
+    "url": "https://copperdispatch.com/"
+  },
+  "homepage": "https://copperdispatch.com/docs/mcp",
+  "icon": "https://copperdispatch.com/icon.svg",
+  "tags": [
+    "data",
+    "productivity"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "copperdispatch",
+      "--transport",
+      "http",
+      "https://copperdispatch.com/mcp"
+    ]
+  }
+}
