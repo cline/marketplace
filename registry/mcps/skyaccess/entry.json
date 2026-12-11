@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "skyaccess",
+  "type": "mcp",
+  "name": "SkyAccess",
+  "tagline": "Search live empty leg flights, get charter price estimates, and submit booking requests. Free, no API key.",
+  "description": "SkyAccess is the empty-leg flight marketplace for private jet charter. Travelers can compare and book repositioning flights at 25 to 75% below a comparable full charter; listed prices cover the entire aircraft, with taxes and fees shown at checkout. The free hosted server searches empty legs, estimates charter prices, returns booking links and sends charter requests, with no account or API key. The request_booking tool sends the traveler's name, email and trip details to SkyAccess; it takes no payment.",
+  "author": {
+    "name": "SkyAccess",
+    "url": "https://skyaccess.com"
+  },
+  "homepage": "https://skyaccess.com",
+  "repo": "https://github.com/sky-access/skyaccess-mcp",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "skyaccess",
+      "--transport",
+      "http",
+      "https://mcp.skyaccess.com/mcp"
+    ]
+  }
+}
