@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "safetocall",
+  "type": "mcp",
+  "name": "SafeToCall",
+  "tagline": "Pre-transaction EVM contract check: recent upgrades, queued timelock changes, who can change it.",
+  "description": "Token safety and contract risk check before a swap, approval or deposit on EVM chains. Tokens: honeypot test (simulated buy/sell, taxes) and rug pull signals (owner can mint, pause, blacklist; liquidity). Any contract: recent proxy upgrades, queued timelock changes with ETA, and who can change it. Read-only. Not an audit. Verdict no_flags_found / caution / stop with not_checked[]. Ethereum, Base, Arbitrum, Optimism, Polygon, BSC.\n\nOne tool, `check_contract_before_send(chain_id, address)`, annotated readOnlyHint=true, destructiveHint=false. It does not sign, send or approve transactions and never asks for a private key or seed phrase.\n\nThe remote server is free and limited (no account; 10 checks per minute and 30 per day per IP, 500 per day in total).",
+  "author": {
+    "name": "The Seam Sage",
+    "url": "https://safetocall.xyz"
+  },
+  "homepage": "https://safetocall.xyz/docs",
+  "repo": "https://github.com/AvrahamAdvisory/safetocall-mcp",
+  "icon": "https://safetocall.xyz/logo.png",
+  "tags": [
+    "security",
+    "finance"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "safetocall",
+      "--transport",
+      "http",
+      "https://safetocall.xyz/mcp"
+    ],
+    "notes": "Free, no account and no API key. Ask: check 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 on chain 8453 (USDC on Base). no_flags_found means none of the checks that ran raised a flag, nothing more; not_checked[] lists what was not checked."
+  }
+}
