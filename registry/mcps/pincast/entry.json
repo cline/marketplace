@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "pincast",
+  "type": "mcp",
+  "name": "Pincast",
+  "tagline": "Build and test scavenger hunts and walking tours where players collect a card at each place they find.",
+  "description": "Pincast keeps the card sets, the sign-in and each person's cards for apps where people collect a card at each place they find: scavenger hunts, walking tours, park and mural trails. The server lets a coding agent search the Pincast docs, look up an error code, and write and read a test app's card sets and collects.",
+  "author": { "name": "Pincast", "url": "https://pincast.fm" },
+  "homepage": "https://docs.pincast.fm/guides/mcp-server",
+  "repo": "https://github.com/pincastFM/pincast-mcp",
+  "icon": "./icon.svg",
+  "tags": ["software"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["pincast", "--transport", "http", "https://mcp.pincast.fm/mcp"],
+    "notes": "It connects with no credentials. Tools that write take a test key, and list_my_apps signs the person in through OAuth on first use."
+  }
+}
