@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "dotverdict",
+  "type": "mcp",
+  "name": "DOT Verdict",
+  "tagline": "Instant FMCSA, OSHA and USCG carrier compliance checks",
+  "description": "Read-only FMCSA USDOT and MC authority status, active BMC-91X insurance filings, OSHA inspection citations, and USCG vessel checks over Streamable HTTP with no API key required.",
+  "author": {
+    "name": "Luli Labs Limited",
+    "url": "https://dotverdict.com/"
+  },
+  "homepage": "https://dotverdict.com/docs",
+  "icon": "https://dotverdict.com/icon.svg",
+  "tags": [
+    "data",
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "dotverdict",
+      "--transport",
+      "http",
+      "https://dotverdict.com/mcp"
+    ]
+  }
+}
