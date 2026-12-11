@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "parcelpermit",
+  "type": "mcp",
+  "name": "ParcelPermit",
+  "tagline": "US municipal building permits and zoning lookups across 20 metros",
+  "description": "Read-only US municipal building permit lookups, contractor filing history, and zoning summaries across 20 major US metros over Streamable HTTP with no API key required.",
+  "author": {
+    "name": "Luli Labs Limited",
+    "url": "https://parcelpermit.com/"
+  },
+  "homepage": "https://parcelpermit.com/SKILL.md",
+  "icon": "https://parcelpermit.com/icon.svg",
+  "tags": [
+    "data",
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "parcelpermit",
+      "--transport",
+      "http",
+      "https://parcelpermit.com/mcp"
+    ]
+  }
+}
