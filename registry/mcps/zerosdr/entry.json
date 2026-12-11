@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "zerosdr",
+  "type": "mcp",
+  "name": "ZeroSDR",
+  "tagline": "Research buyers and manage outbound offers in your ZeroSDR workspace",
+  "description": "Connect with OAuth to research companies and buying signals, review saved offers, and prepare campaign drafts. Read-only access is available. The public README explains business contact data sources, lawful basis, and opt-outs.",
+  "author": { "name": "New Odyssey Ltd", "url": "https://zerosdr.ai" },
+  "homepage": "https://zerosdr.ai",
+  "repo": "https://github.com/NewOdysseyConsulting/zerosdr-mcp",
+  "icon": "./icon.png",
+  "tags": ["sales", "research"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["zerosdr", "--transport", "http", "https://mcp.zerosdr.ai/"]
+  }
+}
