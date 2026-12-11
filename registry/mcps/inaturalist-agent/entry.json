@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "inaturalist-agent",
+  "type": "mcp",
+  "name": "iNaturalist Agent",
+  "tagline": "Explore wildlife observations and find out who recorded that frog.",
+  "description": "Search public iNaturalist observations, compare seasonal reports, read identification threads, and check the license on each photo or field recording. Prepare an observation or comment for the account holder to review. The MCP tools work without an iNaturalist account. [Icon: cropped photo by Nell Cant, CC BY 4.0](https://github.com/Shane-Neeley/inaturalist-agent/blob/main/docs/credits.md).",
+  "author": { "name": "Shane Neeley", "url": "https://github.com/Shane-Neeley" },
+  "homepage": "https://shane-neeley.github.io/inaturalist-agent/",
+  "repo": "https://github.com/Shane-Neeley/inaturalist-agent",
+  "icon": "https://raw.githubusercontent.com/Shane-Neeley/inaturalist-agent/v0.2.2/docs/assets/bullfrog-icon.png",
+  "tags": ["research", "data", "creative"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["inaturalist-agent", "--", "npx", "--yes", "--ignore-scripts", "--package=https://github.com/Shane-Neeley/inaturalist-agent/releases/download/v0.2.2/inaturalist-agent-0.2.2.tgz", "inat-agent", "mcp"],
+    "notes": "Requires Node.js 22 or newer. Ask for three local wildlife observations with source links."
+  }
+}
