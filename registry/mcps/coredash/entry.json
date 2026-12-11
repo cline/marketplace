@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "coredash",
+  "type": "mcp",
+  "name": "CoreDash",
+  "tagline": "Core Web Vitals from real users: check any site in CrUX, add yours, find what to fix first",
+  "description": "Check any site in Google's CrUX before you install anything, add your own site from the chat, then ask which page, LCP element or script to fix first. CoreDash measures LCP, INP, CLS, FCP and TTFB from real users, and the same server reads issues, releases, Lighthouse runs, Chrome traces and uptime.",
+  "author": {
+    "name": "CoreDash",
+    "url": "https://www.coredash.app"
+  },
+  "homepage": "https://www.coredash.app/core-web-vitals-mcp-server",
+  "repo": "https://github.com/corewebvitals/coredash-mcp",
+  "icon": "./icon.svg",
+  "tags": ["software", "data"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["coredash", "--transport", "http", "https://app.coredash.app/api/mcp"]
+  }
+}
