@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "conqueror",
+  "type": "mcp",
+  "name": "Conqueror",
+  "tagline": "SEO agent: keyword research, SERPs, audits and rewrites you approve",
+  "description": "Conqueror gives Cline live SEO data and actions: keyword research and metrics, live Google results, domain and backlink data, rank tracking, site audits, Google Search Console (including AI Overviews and AI Mode), and AI-citation tracking. It can also propose page rewrites that you review before they are published. Hosted remote server with OAuth sign-in.",
+  "author": {
+    "name": "Conqueror",
+    "url": "https://conquerorapp.com"
+  },
+  "tags": [
+    "marketing",
+    "research",
+    "data"
+  ],
+  "icon": "./icon.png",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "conqueror",
+      "--transport",
+      "http",
+      "https://winwith.conquerorapp.com/mcp"
+    ]
+  },
+  "homepage": "https://conquerorapp.com/docs/mcp",
+  "repo": "https://github.com/Shipper-dot-now/conqueror-seo",
+  "license": "FSL-1.1-ALv2"
+}
