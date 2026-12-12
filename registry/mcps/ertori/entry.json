@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ertori",
+  "type": "mcp",
+  "name": "Ertori",
+  "tagline": "Downloads, revenue, traffic and reviews for all your apps and sites",
+  "description": "One hosted, read-only MCP server for all of a developer's apps and sites: downloads, store page views, conversion, revenue and MRR, site visitors, search clicks, App Store and Google Play reviews and sharp changes, from App Store Connect, Google Play Console, GA4, Search Console, RevenueCat, Stripe, Plausible, Umami, PostHog and more. OAuth sign-in; sources are connected on ertori.com. The connector is part of Ertori Pro.",
+  "author": {
+    "name": "Ertori"
+  },
+  "tags": [
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "ertori",
+      "--transport",
+      "http",
+      "https://ertori.com/mcp"
+    ]
+  },
+  "homepage": "https://ertori.com/mcp-server",
+  "icon": "./icon.png"
+}
