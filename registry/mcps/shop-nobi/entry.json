@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "shop-nobi",
+  "type": "mcp",
+  "name": "Shop Nobi",
+  "tagline": "Search product catalogs from US online stores",
+  "description": "Shop Nobi offers read-only product discovery and catalog details for US shoppers. The hosted server requires no Shop Nobi account or API key and does not place orders. Some retailer links may earn Shop Nobi a commission.",
+  "author": {
+    "name": "Locusive",
+    "url": "https://locusive.com"
+  },
+  "homepage": "https://nobi.ai",
+  "repo": "https://github.com/Locusive/shop-nobi-claude-plugin",
+  "icon": "https://raw.githubusercontent.com/Locusive/shop-nobi-claude-plugin/c979cf0963327aff92b6c475434f619375f1df77/marketplace/shop-nobi-400.png",
+  "tags": [
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "shop-nobi",
+      "--transport",
+      "http",
+      "https://api.nobi.ai/v1/shop/mcp"
+    ]
+  }
+}
