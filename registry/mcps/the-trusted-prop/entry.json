@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "the-trusted-prop",
+  "type": "mcp",
+  "name": "The Trusted Prop",
+  "tagline": "Check prop firm rules, dated trader reports and consistency limits",
+  "description": "Compare prop firm challenges, trace rule changes to dated evidence and look up public trader reports. Calculate best-day consistency, drawdown and profit splits without connecting a trading account.",
+  "author": {
+    "name": "The Trusted Prop",
+    "url": "https://thetrustedprop.com"
+  },
+  "homepage": "https://thetrustedprop.com/ai",
+  "repo": "https://github.com/TheTrustedProp/prop-firm-research-mcp",
+  "icon": "https://thetrustedprop.com/icons/icon-512.png",
+  "tags": [
+    "finance",
+    "research"
+  ],
+  "license": "Proprietary",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "the-trusted-prop",
+      "--transport",
+      "http",
+      "https://thetrustedprop.com/mcp"
+    ]
+  }
+}
