@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "prysm-note",
+  "type": "mcp",
+  "name": "Prysm Note",
+  "tagline": "Tasks, notes, habits and focus for your AI assistant.",
+  "description": "Prysm Note is an AI task manager with a timeline, day planner and AI chat. This remote server lets your assistant read and update tasks, subtasks and linked notes, plan the day, and work with habits, watchlists and focus sessions. The hosted edition adds finance, countdown and team tools.",
+  "author": { "name": "MaxV16", "url": "https://github.com/MaxV16" },
+  "homepage": "https://prysmnote.com",
+  "repo": "https://github.com/MaxV16/PrysmNoteCommunity",
+  "icon": "https://prysmnote.com/icons/icon-512.png",
+  "tags": ["productivity"],
+  "license": "AGPL-3.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["prysm-note", "--transport", "http", "https://prysmnote.com/api/mcp"],
+    "notes": "Sign in with your Prysm Note account when prompted. For token auth, add an Authorization: Bearer <token> header using a personal access token from Settings > AI Connect."
+  }
+}
