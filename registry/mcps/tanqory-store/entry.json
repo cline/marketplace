@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tanqory-store",
+  "type": "mcp",
+  "name": "Tanqory Store",
+  "tagline": "Manage one merchant-selected Tanqory store through OAuth",
+  "description": "Connect to Tanqory’s hosted MCP server for products, inventory, content and themes in one merchant-selected store. OAuth permissions bound each connection. Changes use Tanqory approval previews; generation tools can incur charges under the merchant’s plan. A Tanqory account and store membership are required.",
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
+  "tags": [
+    "business",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tanqory-store",
+      "--transport",
+      "http",
+      "https://mcp.tanqory.com"
+    ],
+    "notes": "Complete browser OAuth, review the selected store and requested permissions, then verify get_shop and a small product search. Credentials are not bundled. Support: https://support.tanqory.com . Privacy: https://tanqory.com/legal/privacy ."
+  },
+  "homepage": "https://docs.tanqory.com/connectors/",
+  "repo": "https://github.com/tanqory/mcp-connectors",
+  "icon": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-store/assets/composer-icon.png"
+}
