@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "forwardmailto",
+  "type": "mcp",
+  "name": "ForwardMailTo",
+  "tagline": "Send and receive email using your own domain.",
+  "description": "Send and receive email using your own domain. Give customers an address like hello@yourdomain.com. Their messages arrive in your inbox, Slack, or Telegram, where you or your team can reply from your business address. Use Cline to check DNS for domain email forwarding, see where an address forwards, and troubleshoot email delivery. You can also prepare a routing change for the workspace owner to review and approve in ForwardMailTo.",
+  "author": { "name": "SALLULU TECHNOLOGIES INC.", "url": "https://forwardmail.to" },
+  "homepage": "https://forwardmail.to",
+  "icon": "./icon.png",
+  "tags": ["business", "productivity", "software"],
+  "verified": false,
+  "install": {
+    "args": ["forwardmailto", "--transport", "http", "https://forwardmail.to/mcp"],
+    "notes": "Sign in as a ForwardMailTo workspace admin. Choose read access for DNS and delivery checks or include setup access for routing changes. Forwarding to Slack, Telegram, or multiple destinations requires ForwardMailTo Pro."
+  }
+}
