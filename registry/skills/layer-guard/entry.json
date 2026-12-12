@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "layer-guard",
+  "type": "skill",
+  "name": "Layer Guard Setup",
+  "tagline": "Set up file placement rules for tests, source code, and documentation",
+  "description": "Guides you through configuring Layer Guard's MCP server and testing file placement rules. For example, a rule can suggest tests/test_cart.py when a test is proposed under src/. Installing the skill adds instructions only. Blocking writes in Cline requires a separate adapter that forwards write requests and honors denials.",
+  "author": { "name": "ztxtech" },
+  "repo": "https://github.com/ztxtech/layer-guard",
+  "tags": ["software"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["ztxtech/layer-guard", "--skill", "layer-guard"],
+    "notes": "Running Layer Guard requires Python 3.13 or later."
+  }
+}
