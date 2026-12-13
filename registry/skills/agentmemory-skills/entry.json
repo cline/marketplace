@@ -22,7 +22,7 @@
   "featured": false,
   "install": {
     "args": [
-      "https://github.com/rohitg00/agentmemory/tree/a466ad84def4b8831fdfed9c3f69ffd2fd6f8459/plugin/skills",
+      "https://github.com/rohitg00/agentmemory/tree/d82d75da76a93c84a9be7044c8b8a4b18aa5168a/plugin/skills",
       "--skill",
       "*",
       "--global"
