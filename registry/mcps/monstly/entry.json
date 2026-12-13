@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "monstly",
+  "type": "mcp",
+  "name": "Monstly",
+  "tagline": "Live Google Search Console, 4-engine AI visibility, and Rank-Guard SEO fixes",
+  "description": "Connect Cline to Monstly to pull live Google Search Console rankings and opportunities, 4-engine AI visibility scorecards (ChatGPT, Gemini, AI Mode, AI Overviews), wrong-fact alerts, 100-page technical SEO crawls, competitor sitemap gaps, and Rank-Guard protected pages, then record shipped fixes for instant IndexNow pings and rolling 28-day impact tracking.",
+  "author": {
+    "name": "Monstly",
+    "url": "https://monstly.com"
+  },
+  "homepage": "https://monstly.com/mcp",
+  "repo": "https://github.com/SaschaHeyer/monstly-skills",
+  "icon": "./icon.png",
+  "tags": [
+    "marketing",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "monstly",
+      "--transport",
+      "http",
+      "https://api.monstly.com/mcp"
+    ],
+    "notes": "Authenticates via OAuth 2.1 when first used in Cline. Free 7-day trial available at https://monstly.com."
+  }
+}
