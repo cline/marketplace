@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "jampa",
+  "type": "mcp",
+  "name": "Jampa",
+  "tagline": "Review your shared meeting summaries, goals and saved Jampa conversations.",
+  "description": "Connect your Jampa account to review the meetings shared with you, follow up on tasks and goals, and find your saved conversations. You can also rename, archive or delete eligible conversations that you own. Access follows your permissions on the Jampa website.",
+  "author": {
+    "name": "Jampa",
+    "url": "https://jampa.ai"
+  },
+  "homepage": "https://admin.jampa.ai/ai-connections/help",
+  "icon": "https://raw.githubusercontent.com/eyal-hk/jampa-mcp/main/logo.png",
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "jampa",
+      "--",
+      "npx",
+      "-y",
+      "mcp-remote@0.18.1",
+      "https://jampa-api.jampa.ai/mcp",
+      "8769",
+      "--host",
+      "127.0.0.1",
+      "--transport",
+      "http-only",
+      "--static-oauth-client-info",
+      "{\"client_id\":\"jampa-desktop-mcp\"}",
+      "--static-oauth-client-metadata",
+      "{\"scope\":\"jampa.read jampa.write\",\"token_endpoint_auth_method\":\"none\"}"
+    ],
+    "notes": "Requires Node.js with npx and a Jampa customer account. Sign in through Jampa in the browser."
+  }
+}
