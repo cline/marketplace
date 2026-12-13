@@ -9,7 +9,7 @@
     "name": "Hermes Labs",
     "url": "https://hermes-labs.ai/"
   },
-  "homepage": "https://github.com/hermes-labs-ai/lintlang/tree/v0.9.0/skills/lintlang",
+  "homepage": "https://github.com/hermes-labs-ai/lintlang/tree/cdc8a88c1fb212a5384728ab0a2f5e4ca74107c9/skills/lintlang",
   "repo": "https://github.com/hermes-labs-ai/lintlang",
   "tags": [
     "software"
@@ -19,10 +19,10 @@
   "featured": false,
   "install": {
     "args": [
-      "https://github.com/hermes-labs-ai/lintlang/tree/v0.9.0/skills/lintlang",
+      "https://github.com/hermes-labs-ai/lintlang/tree/cdc8a88c1fb212a5384728ab0a2f5e4ca74107c9/skills/lintlang",
       "--skill",
       "lintlang"
     ],
-    "notes": "Requires Python 3.10 or newer and LintLang 0.9.0 on PATH, or uvx for the pinned fallback."
+    "notes": "Requires Python 3.10 or newer and LintLang 0.10.0 on PATH, or uvx for the pinned fallback."
   }
 }
