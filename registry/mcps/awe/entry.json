@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "awe",
+  "type": "mcp",
+  "name": "awe",
+  "tagline": "Your computer, usable in any AI — memory, calendar, mail, files, and browser errands",
+  "description": "Remote MCP for awe: connect Claude, Cursor, Cline, and other clients to memory, notes, calendar, mail, files, reminders, and browser errands that run on the member's own computer. OAuth sign-in. Side effects that send, book, buy, cancel, or delete wait for the member's yes. Docs: https://awe.run/mcp/. Official registry: run.awe/awe.",
+  "author": {
+    "name": "Awe Labs Inc.",
+    "url": "https://awe.run"
+  },
+  "tags": [
+    "memory",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "awe",
+      "--transport",
+      "http",
+      "https://mcp.awe.run/mcp"
+    ],
+    "notes": "Requires an awe account. Full tools need awe running on the member's computer; when the computer is asleep only limited cloud notebook answers are available. Connect at https://awe.run/mcp/"
+  },
+  "homepage": "https://awe.run/mcp/",
+  "repo": "https://github.com/awehq/download",
+  "icon": "./icon.png",
+  "license": "Proprietary"
+}
