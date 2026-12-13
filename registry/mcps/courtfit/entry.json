@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "courtfit",
+  "type": "mcp",
+  "name": "CourtFit",
+  "tagline": "Find localized tennis strength exercises and check an adult session against available equipment",
+  "description": "Search 200 anatomical exercise references, read instructions in English, Portuguese or Spanish and check proposed exercises against confirmed equipment and match timing. The read-only remote service runs without a CourtFit login. It does not connect to iPhone records.",
+  "author": {
+    "name": "David Batista",
+    "url": "https://courtfit.app"
+  },
+  "homepage": "https://courtfit.app",
+  "repo": "https://github.com/davidmosiah/courtfit-plugin",
+  "icon": "./icon.png",
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "courtfit",
+      "--transport",
+      "http",
+      "https://plugin.courtfit.app/mcp"
+    ]
+  }
+}
