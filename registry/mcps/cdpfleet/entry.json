@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "cdpfleet",
+  "type": "mcp",
+  "name": "cdpfleet",
+  "tagline": "Real remote browsers for Cline: open, test, read and screenshot web pages",
+  "description": "Hosted MCP server for real remote browsers: Chrome, Edge, Brave, Firefox, WebKit and more. Drive pages, take screenshots, compare countries and check links, errors and SEO. Sign in with OAuth; nothing to install.",
+  "author": {
+    "name": "cdpfleet",
+    "url": "https://cdpfleet.com"
+  },
+  "homepage": "https://cdpfleet.com/docs/mcp",
+  "repo": "https://github.com/cdpfleet/cdpfleet",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cdpfleet",
+      "--transport",
+      "http",
+      "https://cdpfleet.com/mcp"
+    ]
+  }
+}
