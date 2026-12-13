@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "opus-growth",
+  "type": "mcp",
+  "name": "Opus Growth",
+  "tagline": "Compare ad spend and manage campaigns across nine networks",
+  "description": "Compare spend and conversions across Google Ads, Meta Ads, Microsoft Advertising, LinkedIn Ads, TikTok Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads. Review search terms and adjust campaign budgets from Cline. Requires an Opus Growth account. A seven-day trial is available.",
+  "author": {
+    "name": "Opus Growth",
+    "url": "https://opus-growth.com"
+  },
+  "homepage": "https://opus-growth.com",
+  "repo": "https://github.com/opusgrowth/Opus-Growth-The-MCP-Connector-for-Ad-Platforms",
+  "icon": "./icon.png",
+  "tags": [
+    "marketing",
+    "data",
+    "business"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "opus-growth",
+      "--transport",
+      "http",
+      "https://mcp.opus-growth.com/mcp"
+    ],
+    "notes": "Sign in with Opus Growth via OAuth, then connect the ad accounts you want to use."
+  }
+}
