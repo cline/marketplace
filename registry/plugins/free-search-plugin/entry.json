@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "id": "free-search-plugin",
+  "type": "plugin",
+  "name": "Free Search",
+  "tagline": "Keyless multi-engine web search plugin for Cline",
+  "description": "Cline plugin bundling the free-search MCP server — 25 keyless engines with failure-aware fallback, consensus fan-out, page fetch and live health probes — plus a consensus-search skill for verification-heavy tasks. No API key, no account. Install registers the MCP server automatically.",
+  "author": {
+    "name": "terry2010",
+    "url": "https://github.com/terry2010"
+  },
+  "repo": "https://github.com/terry2010/cline-free-search",
+  "homepage": "https://github.com/terry2010/cline-free-search",
+  "icon": "./icon.svg",
+  "tags": ["research", "software"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["https://github.com/terry2010/cline-free-search"],
+    "notes": "Git-URL plugin install: `cline plugin install https://github.com/terry2010/cline-free-search`. Registers the @free-search/mcp stdio server (free_search/free_fetch/free_search_test tools) and the consensus-search skill. No API keys required."
+  }
+}
