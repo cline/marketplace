@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "justrank",
+  "type": "mcp",
+  "name": "JustRank",
+  "tagline": "SEO for your website from Cline",
+  "description": "Hosted MCP server for site health, keywords, article planning and publishing, and Google Search Console data. Requires a JustRank account and an agent key from the JustRank panel.",
+  "author": {
+    "name": "JustRank"
+  },
+  "homepage": "https://justrank.it/mcp",
+  "tags": [
+    "marketing"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "justrank",
+      "--transport",
+      "http",
+      "https://justrank.it/api/mcp",
+      "--header",
+      "Authorization: Bearer ${JUSTRANK_AGENT_KEY}"
+    ],
+    "env": [
+      {
+        "name": "JUSTRANK_AGENT_KEY",
+        "required": true,
+        "description": "Agent key from the JustRank panel.",
+        "url": "https://justrank.it/mcp"
+      }
+    ]
+  }
+}
