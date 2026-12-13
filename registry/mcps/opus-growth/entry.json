@@ -3,8 +3,8 @@
   "id": "opus-growth",
   "type": "mcp",
   "name": "Opus Growth",
-  "tagline": "Manage paid ads from Cline with approval-gated actions",
-  "description": "Connect Cline to Google, Meta, Microsoft, TikTok, and LinkedIn Ads through one hosted MCP server. Analyze performance, audit accounts, and prepare or execute changes with explicit user approval.",
+  "tagline": "Compare ad spend and manage campaigns across nine networks",
+  "description": "Compare spend and conversions across Google Ads, Meta Ads, Microsoft Advertising, LinkedIn Ads, TikTok Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads. Review search terms and adjust campaign budgets from Cline. Requires an Opus Growth account. A seven-day trial is available.",
   "author": {
     "name": "Opus Growth",
     "url": "https://opus-growth.com"
@@ -27,6 +27,6 @@
       "http",
       "https://mcp.opus-growth.com/mcp"
     ],
-    "notes": "Sign in with Opus Growth when Cline opens the OAuth authorization flow. Ad account changes require explicit user approval."
+    "notes": "Sign in with Opus Growth via OAuth, then connect the ad accounts you want to use."
   }
 }
