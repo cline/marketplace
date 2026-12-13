@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "seo-geo-rankmaxxing",
+  "type": "skill",
+  "name": "SEO and GEO Rankmaxxing",
+  "tagline": "SEO and GEO skills: get your business listed, cited and found",
+  "description": "Six skills from the JustRank team: a router, a site audit with a 0-100 score, code fixes on a separate branch, free business directory submissions with your consent, content review and monitoring from your own data. Python 3 standard library only, works without an account.",
+  "author": {
+    "name": "JustRank"
+  },
+  "homepage": "https://justrank.it/rankmaxxing",
+  "repo": "https://github.com/justrank/seo-geo-rankmaxxing",
+  "tags": [
+    "marketing",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "justrank/seo-geo-rankmaxxing"
+    ]
+  }
+}
