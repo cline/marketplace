@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "light-rsi",
+  "type": "skill",
+  "name": "Light RSI",
+  "tagline": "Have a fresh reviewer reproduce a coding task from its acceptance checks",
+  "description": "Write a goal and reproducible checks in the project. A second agent gets the goal, files and commands without the implementer's explanation. For a duplicate import bug, for example, the reviewer can run the same import twice and compare the saved rows. The bundled helper initializes project files and flags local edits during updates.",
+  "author": { "name": "ztxtech" },
+  "repo": "https://github.com/ztxtech/light-rsi",
+  "tags": ["software", "productivity"],
+  "verified": false,
+  "install": {
+    "args": ["ztxtech/light-rsi", "--skill", "light-rsi"],
+    "notes": "Ask the agent to initialize Light RSI in the target project. The helper uses Python 3.8+ on macOS or Linux. The full review loop needs independent sessions, command execution and web access."
+  }
+}
