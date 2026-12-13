@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "osmo-phone-calls",
+  "type": "mcp",
+  "name": "OsmO AI Phone Calls",
+  "tagline": "Place and follow up on phone calls from Cline.",
+  "description": "Ask OsmO to call a business, customer service, or an eligible personal number. Find business numbers, check call progress, and view summaries and transcripts when available. OsmO hosts the remote MCP server and uses OAuth sign-in. Phone access and available actions depend on the connected account.",
+  "author": { "name": "OsmO AI", "url": "https://getosmo.app" },
+  "homepage": "https://getosmo.app/ai-calls/",
+  "repo": "https://github.com/getosmo/osmo-ai-plugins",
+  "icon": "https://getosmo.app/images/apple-touch-icon-180.png",
+  "tags": ["productivity", "business"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["osmo", "--transport", "http", "https://api.getosmo.app/mcp"]
+  }
+}
