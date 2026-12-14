@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "norman-finance",
+  "type": "mcp",
+  "name": "Norman Finance",
+  "tagline": "Find missing receipts, reconcile payments and draft invoices for German and Polish businesses.",
+  "description": "Review expenses in the selected Norman company. Start by asking which payments lack a receipt and whether the documents are already in the archive. You can also review German VAT figures or inspect a Polish JPK register. Connect a Norman account through OAuth. The server includes write tools, so review proposed changes before approving them.",
+  "author": {
+    "name": "Norman Finance",
+    "url": "https://norman.finance"
+  },
+  "homepage": "https://norman.finance/de/en/mcp?utm_source=cline&utm_medium=referral&utm_campaign=mcp_setup",
+  "repo": "https://github.com/norman-finance/norman-mcp-server",
+  "icon": "./icon.png",
+  "tags": ["finance", "business"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["norman-finance", "--transport", "http", "https://mcp.norman.finance/mcp"]
+  }
+}
