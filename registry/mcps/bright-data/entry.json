@@ -13,6 +13,7 @@
     "research",
     "data"
   ],
+  "license": "MIT",
   "verified": false,
   "featured": false,
   "icon": "./icon.png",
