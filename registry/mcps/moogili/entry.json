@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "moogili",
+  "type": "mcp",
+  "name": "Moogili",
+  "tagline": "Query US healthcare facilities, county populations, FDIC banks and EIA electricity data.",
+  "description": "Search versioned datasets, inspect fields and trace records back to their source editions. For example, find Texas dialysis facilities that report home hemodialysis training. Discovery is public. Record, entity and relationship queries require an API key. Verified accounts receive 1,000 free trial requests.",
+  "author": {
+    "name": "Moogili",
+    "url": "https://moogili.com"
+  },
+  "homepage": "https://moogili.com/developers/mcp/",
+  "tags": [
+    "data",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "moogili",
+      "--transport",
+      "http",
+      "https://moogili.com/graph/v1/mcp"
+    ],
+    "notes": "The default connection supports public discovery. Try graph_datasets_search with the text dialysis. For record access, configure the Authorization header as Bearer <your API key> in the private client settings. See https://moogili.com/developers/mcp/ for key setup. Keep keys out of prompts and source control."
+  }
+}
