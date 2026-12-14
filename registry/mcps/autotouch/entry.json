@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "autotouch",
+  "type": "mcp",
+  "name": "Autotouch AI",
+  "tagline": "AI-first sales engagement: research accounts, find verified emails and mobiles, and run sequences via MCP.",
+  "description": "Official remote MCP server for Autotouch AI, the AI-first sales engagement platform for growing sales teams. Research accounts, find verified work emails and mobile numbers, build lists in Research Tables, draft and review multichannel sequences across email, calls and LinkedIn, and manage leads, companies, tasks and intent-driven Actions from Cline. Reps approve every email and message before it goes out. Hosted Streamable HTTP endpoint with OAuth 2.1 and Dynamic Client Registration — no local install or API key required.",
+  "author": {
+    "name": "Autotouch AI",
+    "url": "https://www.autotouch.ai"
+  },
+  "homepage": "https://www.autotouch.ai",
+  "repo": "https://github.com/Autotouch-AI/autotouch-mcp",
+  "icon": "./icon.png",
+  "tags": [
+    "sales",
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "autotouch",
+      "--transport",
+      "http",
+      "https://app.autotouch.ai/api/connected-apps/mcp"
+    ],
+    "notes": "Hosted Streamable HTTP server with OAuth 2.1 (Dynamic Client Registration). Sign in with your Autotouch account when prompted — no API key required. Setup docs: https://www.autotouch.ai/docs/api/connect-chatgpt-claude"
+  }
+}
