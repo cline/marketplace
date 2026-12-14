@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "roam",
+  "type": "mcp",
+  "name": "Roam Virtual Office",
+  "tagline": "Meetings, chat, and follow-ups",
+  "description": "Roam is a virtual office for teams. Its official, hosted MCP server lets Cline search meetings and chats, read Magic Minutes summaries and transcripts, post messages, create calendar events, and create or update meeting links. You sign in with your own Roam account, so Cline sees only the meetings, chats and groups you can see.",
+  "author": {
+    "name": "Roam",
+    "url": "https://ro.am"
+  },
+  "homepage": "https://developer.ro.am/docs/integrations/mcp",
+  "icon": "./icon.svg",
+  "tags": [
+    "productivity",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "roam",
+      "--transport",
+      "http",
+      "https://api.ro.am/mcp"
+    ],
+    "notes": "Select Connect to sign in with your Roam account. By default a Roam admin approves each new AI assistant connection in the AInbox under AI Assistants; until then, tool calls return an error saying approval is needed."
+  }
+}
