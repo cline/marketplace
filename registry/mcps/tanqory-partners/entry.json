@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tanqory-partners",
+  "type": "mcp",
+  "name": "Tanqory Partners",
+  "tagline": "Review theme versions, validation results and development stores in Tanqory",
+  "description": "Connect to Tanqory Partners over Streamable HTTP with OAuth. Inspect your partner organizations, development stores, themes and version checks. Creating a development store, installing a theme, submitting a version for review or withdrawing it requires confirmation. Access depends on your partner account and organization role.",
+  "author": {
+    "name": "Tanqory",
+    "url": "https://tanqory.com"
+  },
+  "tags": [
+    "software",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tanqory-partners",
+      "--transport",
+      "http",
+      "https://mcp.tanqory.com/partners"
+    ],
+    "notes": "Sign in with your Tanqory partner account, review the partners permission and authorize the connection. Run partner_organizations to check access. Merchant stores use a separate connection. Get help at https://tanqory.com/contact and review the privacy policy at https://tanqory.com/legal/privacy"
+  },
+  "homepage": "https://docs.tanqory.com/connectors/tools/",
+  "repo": "https://github.com/tanqory/mcp-partners-connector",
+  "icon": "https://raw.githubusercontent.com/tanqory/mcp-connectors/cdfb5494a4c673d6215d4054a69f328d622307e0/plugins/tanqory-partners/assets/composer-icon.png"
+}
