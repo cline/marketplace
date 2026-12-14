@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "xns-relayer",
+  "type": "mcp",
+  "name": "XNS Cloud Storage",
+  "tagline": "Set up and manage S3-compatible XNS cloud storage from Cline",
+  "description": "XNS Storage is S3-compatible cloud object storage from [xns.tech](https://xns.tech). This MCP server sets up the XNS Relayer, the small gateway that serves S3 on your machine, in Docker: it checks the machine, starts the Relayer, walks you through creating the account and claiming the Relayer in your own browser, checks that a bucket works, and makes S3 keys for the `xns` command line in `~/.xns/credentials`. It then manages the Relayer's settings, restarts and configuration backups. Any S3 tool works with the result: the `xns` command line, the AWS CLI, rclone and boto3.\n\nThe $12 plan: $12.00 per TB per month (1 TB = 1024 GB). Unlimited downloads. No request fees. 30-day minimum retention, no early-delete fee. Downloads are unlimited for ordinary use. If one account's traffic ever puts service to other customers at risk, we'll contact you and may limit it.\n\nRequires Node.js 24 or newer and Docker. Skills for moving data and managing the Relayer: https://github.com/xns-cloud/xns-agent-plugin",
+  "author": {
+    "name": "SCP Corp",
+    "url": "https://xns.tech"
+  },
+  "homepage": "https://xns.tech/ai-agent-storage",
+  "repo": "https://github.com/xns-cloud/relayer-mcp",
+  "icon": "./icon.png",
+  "tags": [
+    "data",
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "xns-relayer",
+      "--",
+      "npx",
+      "-y",
+      "@xns-cloud/relayer-mcp@0.17.0"
+    ],
+    "notes": "Needs Node.js 24 or newer and Docker. Then ask Cline: \"Set up XNS Storage on this machine.\" You create the account, confirm the claim and sign in to the Relayer dashboard in your own browser; the server never asks for a password or a secret key."
+  }
+}
