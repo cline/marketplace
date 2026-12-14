@@ -3,8 +3,8 @@
   "id": "tokemizer",
   "type": "plugin",
   "name": "Tokemizer",
-  "tagline": "Prepare compact context from approved workspace files.",
-  "description": "Tokemizer helps Cline work with long logs, diffs, and code. Use its workspace context tools to prepare compact views of approved files and recover exact source lines when needed.",
+  "tagline": "Reduce tokens in coding context.",
+  "description": "Tokemizer reduces the tokens in long logs, diffs, and code before Cline uses them as context.",
   "author": {
     "name": "Tokemizer",
     "url": "https://www.tokemizer.com"
