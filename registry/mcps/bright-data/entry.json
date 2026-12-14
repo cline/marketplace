@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "bright-data",
+  "type": "mcp",
+  "name": "Bright Data",
+  "tagline": "Search the web and read any public page, without getting blocked",
+  "description": "Official Bright Data Web MCP. Gives Cline live Google and Bing search, clean markdown from any public URL, a remote browser it can click and type in, and ready-made scrapers that return structured data from popular sites. Bright Data handles proxies, CAPTCHAs and bot detection. Hosted remote server with OAuth sign-in, so there is no API key to paste and nothing to install locally. Includes 5,000 free requests per month.",
+  "author": {
+    "name": "Bright Data",
+    "url": "https://brightdata.com"
+  },
+  "tags": [
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "icon": "./icon.png",
+  "install": {
+    "args": [
+      "bright-data",
+      "--transport",
+      "http",
+      "https://mcp.brightdata.com/mcp"
+    ]
+  },
+  "homepage": "https://docs.brightdata.com/products/mcp-server/overview",
+  "repo": "https://github.com/brightdata/brightdata-mcp"
+}
