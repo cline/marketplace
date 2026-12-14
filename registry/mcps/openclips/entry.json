@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "openclips",
+  "type": "mcp",
+  "name": "OpenClips MCP",
+  "tagline": "Generate AI videos, images and ads inside ChatGPT, Claude and Cursor",
+  "description": "Connects Cline to OpenClips, an AI video, image and ad studio. From a product link or photo, make product ads, UGC clips, cinematic spots, how-to videos, Reels with captions and sound, product images and static ads, using 107 live models. Shows the exact credit cost before each render. Hosted Streamable HTTP endpoint https://mcp.openclips.ai with OAuth sign-in, no API key. Connecting is free; new accounts get 30 signup credits; paid plans from $9/month.",
+  "author": {
+    "name": "OpenClips (Coinis)",
+    "url": "https://openclips.ai"
+  },
+  "homepage": "https://openclips.ai/mcp/",
+  "repo": "https://github.com/openclips/skills",
+  "icon": "https://openclips.ai/apple-touch-icon.png",
+  "tags": [
+    "creative",
+    "marketing"
+  ],
+  "license": "Proprietary",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "openclips",
+      "--transport",
+      "http",
+      "https://mcp.openclips.ai"
+    ],
+    "notes": "Sign in to your OpenClips account over OAuth when prompted. No API key is needed."
+  }
+}
