@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ion7",
+  "type": "mcp",
+  "name": "ion7",
+  "tagline": "Build, preview, and deploy Object Pascal and PHP web apps",
+  "description": "Official remote MCP server for ion7. Build, preview, and deploy full-stack Object Pascal (Free Pascal + HTMX) and PHP web apps through your AI assistant. Inspect available runtimes and projects, create or duplicate apps, steer builds, approve plans, ask read-only codebase questions, check live previews, and publish live URLs. Docs: https://ion7.com/connect",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://ion7.com",
+  "icon": "./icon.svg",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "ion7",
+      "--transport",
+      "http",
+      "https://ion7.com/mcp"
+    ],
+    "notes": "Uses Streamable HTTP with OAuth 2.1 (Dynamic Client Registration + PKCE). Sign in with your ion7 account when prompted. Docs: https://ion7.com/connect and https://ion7.com/docs/agent-integrations"
+  }
+}
