@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "rpg-ai-selfie",
+  "type": "mcp",
+  "name": "RPG AI Selfie",
+  "tagline": "Create face-locked fantasy RPG portraits from selfies in chat",
+  "description": "Official remote MCP server for RPG AI Selfie. Create face-locked fantasy RPG portraits from selfies directly in chat. Browse 39+ character races, 30 classes and scenes, and 8 poses, manage selfie pools and uploaded photos, generate custom portrait orders, and check job statuses and signed output links. Docs: https://rpgaiselfie.com/connect",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://rpgaiselfie.com",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "rpg-ai-selfie",
+      "--transport",
+      "http",
+      "https://rpgaiselfie.com/mcp"
+    ],
+    "notes": "Uses Streamable HTTP with OAuth 2.1 (Dynamic Client Registration + PKCE). Sign in with your RPG AI Selfie account when prompted. Setup guide: https://rpgaiselfie.com/connect"
+  }
+}
