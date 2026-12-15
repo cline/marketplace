@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "supatype",
+  "type": "mcp",
+  "name": "Supatype",
+  "tagline": "Build and manage Supatype Cloud projects from your AI agent",
+  "description": "Connect an AI agent to your Supatype Cloud projects. Inspect projects, models and data; change schema, hooks, functions and static sites; stage Cloud site builds; and update config-only environment settings, with each person's Studio permissions enforced.",
+  "author": {
+    "name": "Supatype",
+    "url": "https://www.supatype.com"
+  },
+  "tags": [
+    "software",
+    "databases"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "supatype",
+      "--transport",
+      "http",
+      "https://mcp.supatype.com/mcp"
+    ]
+  },
+  "homepage": "https://www.supatype.com/docs/mcp.html",
+  "repo": "https://github.com/supatype/supatype",
+  "icon": "https://www.supatype.com/favicon.svg"
+}
