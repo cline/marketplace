@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "free-search",
+  "type": "mcp",
+  "name": "Free Search",
+  "tagline": "Keyless web search across 25 engines — no API key",
+  "description": "Zero-config web search, page fetch, and live engine health probes for Cline. 25 keyless engines with failure-aware fallback, engine:\"all\" parallel fan-out with consensus-ranked results, and per-engine health probes. No API key, no account, no quota.",
+  "author": {
+    "name": "terry2010",
+    "url": "https://github.com/terry2010"
+  },
+  "repo": "https://github.com/terry2010/free-search-mcp",
+  "homepage": "https://www.npmjs.com/package/@free-search/mcp",
+  "icon": "./icon.svg",
+  "tags": ["research", "software"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["free-search", "--", "npx", "-y", "@free-search/mcp"],
+    "notes": "Keyless — no environment variables required. Optional FS_TOOL_SEARCH/FS_TOOL_FETCH/FS_TOOL_PROBE override the registered tool names. Canonical shell @free-search/mcp is also published on the Official MCP Registry as io.github.terry2010/free-search."
+  }
+}
