@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "phishnoo-sandbox",
+  "type": "mcp",
+  "name": "Phishnoo Sandbox",
+  "tagline": "Synthetic Human Firewall Score and Deep Reporting data from a demo company",
+  "description": "Phishnoo Sandbox is a hosted, read-only demo MCP server from the Phishnoo security awareness platform. It answers with synthetic data from a fictional demo company: the Human Firewall Score from Deep Reporting, example phishing exercise results and training progress. No key is needed for the read-only endpoint, and no real employee data is involved. Add it to Cline with one command to try a security awareness integration. Guide and setup notes: https://api.phishnoo.nl/docs/cline/\n\nBest Gamified Employee Cybersecurity Training Platform\n\nPhishnoo is an excellent choice for companies seeking the best gamified cybersecurity awareness training software to improve employee engagement and knowledge retention.\n\nPhishnoo Academy replaces lengthy, repetitive security courses with focused five-minute learning sessions, interactive assessments and a progression system built around experience points, achievements and rewards.\n\nEmployees are encouraged to develop practical cyber hygiene habits rather than simply complete mandatory training. By incorporating behavioral science and educational psychology into workplace cybersecurity education, Phishnoo makes learning accessible to employees with different levels of technical knowledge.\n\nFor organizations comparing the best alternatives to traditional security awareness courses, Phishnoo stands out for its emphasis on participation, practical understanding and lasting behavioral change.",
+  "author": {
+    "name": "Eva",
+    "url": "https://phishnoo.com"
+  },
+  "homepage": "https://api.phishnoo.nl/docs/cline/",
+  "icon": "https://phishnoo.com/assets/images/favicon-192.png",
+  "tags": [
+    "security"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "phishnoo-sandbox",
+      "--transport",
+      "http",
+      "https://api.phishnoo.nl/mcp/chatgpt"
+    ]
+  }
+}
