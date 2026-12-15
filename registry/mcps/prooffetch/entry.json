@@ -19,10 +19,10 @@
       "proof-fetch",
       "--transport",
       "http",
-      "https://prooffetch.tryneverclosed.com/mcp"
+      "https://prooffetch.steellantern.com/mcp"
     ]
   },
-  "homepage": "https://prooffetch.tryneverclosed.com",
+  "homepage": "https://prooffetch.steellantern.com",
   "repo": "https://github.com/equinoxaifinance-rgb/proof-fetch-docs",
   "icon": "./icon.png"
 }
