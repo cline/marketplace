@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "cyberstory-ai",
+  "type": "mcp",
+  "name": "CyberStory AI",
+  "tagline": "Browse, draft, revise, and submit interactive AI fiction stories",
+  "description": "Official remote MCP server for CyberStory AI. Browse and author interactive CyberStory fiction directly from your AI assistant. Search published stories and reading adventures, create new story drafts from an idea, inspect or revise existing drafts, choose cover and scene art styles, and submit stories for review. Docs: https://cyberstory.ai/connect",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://cyberstory.ai",
+  "icon": "./icon.svg",
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cyberstory-ai",
+      "--transport",
+      "http",
+      "https://cyberstory.ai/mcp"
+    ],
+    "notes": "Uses Streamable HTTP with OAuth 2.1 (Dynamic Client Registration + PKCE). Sign in with your CyberStory AI account when prompted. Setup guide: https://cyberstory.ai/connect"
+  }
+}
