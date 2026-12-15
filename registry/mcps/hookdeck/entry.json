@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "hookdeck",
+  "type": "mcp",
+  "name": "Hookdeck",
+  "tagline": "Debug and manage webhooks in Hookdeck Event Gateway and Outpost",
+  "description": "Official hosted Hookdeck MCP server for inspecting webhook events and delivery attempts, retrying failed deliveries, and managing sources, destinations, connections, and managed Outpost projects.",
+  "author": {
+    "name": "Hookdeck",
+    "url": "https://hookdeck.com"
+  },
+  "homepage": "https://hookdeck.com/docs/mcp",
+  "icon": "https://hookdeck.com/android-chrome-512x512.png",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "hookdeck",
+      "--transport",
+      "http",
+      "https://mcp.hookdeck.com"
+    ],
+    "notes": "Authenticates via OAuth when you connect—no static API key required. See https://hookdeck.com/docs/mcp for API key auth if needed."
+  }
+}
