@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "gridrocket-relay",
+  "type": "mcp",
+  "name": "GridRocket Relay",
+  "tagline": "Connect AI assistants to local Windows Delphi or Free Pascal compilers",
+  "description": "Official remote MCP server for GridRocket Relay. Connect AI coding assistants to local Windows Delphi or Free Pascal compilers over a remote relay. List paired relays, check online compiler versions and target platforms, upload project source zips, trigger builds, inspect compiler diagnostics, and retrieve compiled build artifacts. Docs: https://gridrocket.dev/relay",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://gridrocket.dev/relay",
+  "icon": "./icon.png",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "gridrocket-relay",
+      "--transport",
+      "http",
+      "https://gridrocket.dev/mcp/relay"
+    ],
+    "notes": "Connect via OAuth 2.1 (Dynamic Client Registration + PKCE) when prompted, or configure an `Authorization: Bearer <tool token>` header. Compiling requires a paired local connector (https://gridrocket.dev/docs/relay-connector)."
+  }
+}
