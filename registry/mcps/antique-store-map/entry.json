@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "antique-store-map",
+  "type": "mcp",
+  "name": "Antique Store Map",
+  "tagline": "Antique stores, malls and flea markets by location",
+  "description": "A remote MCP server for Antique Store Map, a directory of antique stores, antique malls and flea markets, organized by state and city. Tools: search_listings, find_nearby, get_listing, list_cities, and export_listings. All five tools only search or fetch data. Connecting needs no key. Without a key, results are capped at 5 per call with summary fields. export_listings needs a Pro or Business API key.",
+  "author": {
+    "name": "Antique Store Map"
+  },
+  "tags": ["data"],
+  "verified": false,
+  "install": {
+    "args": [
+      "antique-store-map",
+      "--transport",
+      "http",
+      "https://antiquestoremap.com/mcp"
+    ]
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
