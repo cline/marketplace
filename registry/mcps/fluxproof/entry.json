@@ -19,10 +19,10 @@
       "fluxproof",
       "--transport",
       "http",
-      "https://fluxproof.tryneverclosed.com/mcp"
+      "https://fluxproof.steellantern.com/mcp"
     ]
   },
-  "homepage": "https://fluxproof.tryneverclosed.com",
+  "homepage": "https://fluxproof.steellantern.com",
   "repo": "https://github.com/equinoxaifinance-rgb/fluxproof-agent-card",
   "icon": "./icon.png"
 }
