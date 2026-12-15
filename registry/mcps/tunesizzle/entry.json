@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tunesizzle",
+  "type": "mcp",
+  "name": "TuneSizzle",
+  "tagline": "Generate AI-produced songs and music videos, and browse your music library",
+  "description": "Official remote MCP server for TuneSizzle. Turn text prompts into AI-produced songs and complete music videos with TuneSizzle. Search the public song catalog, read full lyrics and style tags, browse your library, toggle track visibility, check generation jobs, and retrieve release packages. Docs: https://tunesizzle.com/connect",
+  "author": {
+    "name": "Peacekeeper Enterprises, LLC",
+    "url": "https://www.peacekeeper.com/"
+  },
+  "homepage": "https://tunesizzle.com",
+  "icon": "./icon.svg",
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tunesizzle",
+      "--transport",
+      "http",
+      "https://tunesizzle.com/mcp"
+    ],
+    "notes": "Uses Streamable HTTP with OAuth 2.1 (Dynamic Client Registration + PKCE). Sign in with your TuneSizzle account when prompted. Setup guide: https://tunesizzle.com/connect"
+  }
+}
