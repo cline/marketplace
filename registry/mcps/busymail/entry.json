@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "busymail",
+  "type": "mcp",
+  "name": "Busymail",
+  "tagline": "Read, organise and send your IMAP mail. Free trial; nothing sends without your approval.",
+  "description": "Busymail connects the mailbox you already have and gives an AI agent a scoped way to work it. It supports Gmail, Yahoo, Fastmail and any IMAP provider that offers an app password and IMAP on port 993; Microsoft 365 and Outlook cannot connect yet because Microsoft has turned off the password-based sign-in that app passwords use.\n\nThe hosted server exposes 18 tools: eight read (the categorised feed, clusters, conversations, search, older mail, categories, sent mail, and the approval queue) and ten change state (queue a reply, cancel a queued send, and archive, unarchive, pin or unpin a conversation or a cluster).\n\nEvery message it writes waits for you in the approval queue; approving needs a signed-in Busymail session, so the token that wrote the message cannot approve it. Archiving and pinning take effect directly and are reversible from the app or any other IMAP client.\n\nFree for 14 days, no card; then $15 a month plus tax, with a 14-day refund on your first payment. The trial covers one connected mailbox; the paid plan covers every mailbox you connect.",
+  "author": {
+    "name": "Busymail",
+    "url": "https://busymail.app"
+  },
+  "homepage": "https://busymail.app",
+  "repo": "https://github.com/busytools/busymail-mcp",
+  "icon": "./icon.png",
+  "tags": ["productivity", "software"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["busymail", "--transport", "http", "https://busymail.app/mcp"],
+    "notes": "Connecting opens Busymail's sign-in and consent screen. You need a Busymail account and one connected mailbox; each connection can be revoked from Settings, MCP."
+  }
+}
