@@ -19,7 +19,7 @@
       "civicdataforge",
       "--transport",
       "http",
-      "https://civicdataforge.pages.dev/mcp",
+      "https://civicdataforge.steellantern.com/mcp",
       "--header",
       "X-Apify-Token: <your-apify-token>"
     ]
