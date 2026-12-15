@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "landscapioai",
+  "type": "mcp",
+  "name": "LandscapioAI",
+  "tagline": "Lawn, garden and yard planning tools with to-scale drawings",
+  "description": "Get 12-month lawn care plans, monthly garden jobs, planting borders and vegetable beds drawn to scale, and mulch, gravel, sod and paver calculators for USDA zones, US states and UK regions. 12 of the 15 read-only tools need no sign-in or API key.",
+  "author": {
+    "name": "Luli Labs Limited",
+    "url": "https://www.landscapioai.com/"
+  },
+  "homepage": "https://github.com/StoicEnso/landscapioai-mcp",
+  "icon": "https://www.landscapioai.com/branding/android-chrome-512x512.png",
+  "tags": ["productivity", "data"],
+  "verified": false,
+  "install": {
+    "args": ["landscapioai", "--transport", "http", "https://www.landscapioai.com/api/chatgpt/mcp"]
+  }
+}
