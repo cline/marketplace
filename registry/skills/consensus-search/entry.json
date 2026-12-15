@@ -3,8 +3,8 @@
   "id": "consensus-search",
   "type": "skill",
   "name": "Consensus Search",
-  "tagline": "Multi-engine verification for API signatures and version facts",
-  "description": "Teaches the agent when cross-engine consensus search matters — API signatures, version facts, library details where a single source can be stale — and when it's the wrong tool, like breaking news where consensus structurally favors established pages. Pairs with the free-search MCP server (25 keyless engines, engine:\"all\" fan-out) but works with any multi-source search setup.",
+  "tagline": "Multi-engine corroboration for API signatures and version facts",
+  "description": "Teaches the agent when the cross-engine consensus workflow matters — API signatures, version facts, library details where a single source can be stale — and when it's the wrong tool, like breaking news where consensus structurally favors established pages. Pairs with the free-search MCP server (25 keyless engines, engine:\"all\" fan-out) but works with any multi-source search setup.",
   "author": {
     "name": "terry2010",
     "url": "https://github.com/terry2010"
@@ -12,11 +12,17 @@
   "repo": "https://github.com/terry2010/cline-free-search",
   "homepage": "https://github.com/terry2010/cline-free-search/tree/master/skills/consensus-search",
   "icon": "./icon.svg",
-  "tags": ["research"],
+  "tags": [
+    "research"
+  ],
   "license": "MIT",
   "verified": false,
   "install": {
-    "args": ["terry2010/cline-free-search", "--skill", "consensus-search"],
-    "notes": "Skill-only install via `npx skills add`. For the full search tooling, install the free-search MCP entry instead — this skill teaches verification strategy on top of any multi-engine search."
+    "args": [
+      "terry2010/cline-free-search",
+      "--skill",
+      "consensus-search"
+    ],
+    "notes": "Skill-only install via `npx skills add`. For the full search tooling, install the free-search MCP entry instead — this skill teaches the consensus-and-cite workflow on top of any multi-engine search."
   }
 }
