@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "searswilliam-healthcare-costs",
+  "type": "mcp",
+  "name": "Sears William: U.S. Healthcare Costs",
+  "tagline": "Read-only U.S. healthcare cost data: drug, hospital and Medicare prices, plan networks, denial rates.",
+  "description": "Free, public, read-only MCP server (Streamable HTTP, no sign-in) with 13 tools over data published on searswilliam.com: medication prices (CMS NADAC, Cost Plus Drugs, Medicare), weekly generic drug price changes, Medicare negotiated drug prices, Medicare procedure costs, hospital profiles, hospital bill checks and price-file status, 2027 HealthCare.gov plan networks, state healthcare facts, Medicare Advantage prior-authorization denial rates, an AI Answer Check, and full-site search. Every answer names its source and links to the full page. Not medical, legal or financial advice.",
+  "author": { "name": "Sears William", "url": "https://searswilliam.com/" },
+  "homepage": "https://searswilliam.com/",
+  "repo": "https://github.com/searswilliam/healthcare-costs-mcp",
+  "icon": "https://searswilliam.com/icons/searswilliam-logo-512.png",
+  "tags": ["data", "research"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["searswilliam-healthcare-costs", "--transport", "http", "https://searswilliam.com/mcp"],
+    "notes": "No API key or sign-in needed."
+  }
+}
