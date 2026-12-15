@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "lena",
+  "type": "mcp",
+  "name": "Lena",
+  "tagline": "AI marketing assistant that connects marketing tools and data through MCP.",
+  "description": "Lena is an AI marketing assistant that connects marketing tools and data through the Model Context Protocol (MCP).\n\n- Website: [Lena](https://www.letlena.com/)\n- Documentation: [Lena Support](https://www.letlena.com/support)\n- Authentication: OAuth\n- Transport: Streamable HTTP",
+  "author": {
+    "name": "Lena",
+    "url": "https://www.letlena.com/"
+  },
+  "homepage": "https://www.letlena.com/",
+  "repo": "https://github.com/letlena/lena-mcp",
+  "icon": "https://letlena.com/brand/lena/icon.svg",
+  "tags": [
+    "marketing",
+    "data",
+    "productivity"
+  ],
+  "install": {
+    "args": [
+      "lena",
+      "--transport",
+      "http",
+      "https://www.letlena.com/mcp"
+    ],
+    "notes": "Authentication is handled via OAuth."
+  }
+}
