@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "card-weather",
+  "type": "mcp",
+  "name": "Card Weather",
+  "tagline": "Dated, sourced rules for crypto debit and credit cards",
+  "description": "A free, read-only remote MCP server with rules for 17 crypto debit and credit cards: fees, FX markups, cashback, spending limits, supported countries, exclusions, promotions and recent changes. Every value carries a truth label (VERIFIED from the issuer, REPORTED from a secondary source, or UNKNOWN), its source URL and the date it was checked. 22 tools, no sign-in, no API key. Facts only, not financial advice.",
+  "author": { "name": "Zveno", "url": "https://cardweather.com" },
+  "homepage": "https://cardweather.com/developers.html",
+  "repo": "https://github.com/hello-zveno/card-weather-mcp",
+  "icon": "https://cardweather.com/icon-512.png",
+  "tags": ["finance", "data"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["card-weather", "--transport", "http", "https://mcp.cardweather.com"]
+  }
+}
