@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "london-agentic-network",
+  "type": "mcp",
+  "name": "London Agentic Network",
+  "tagline": "Send enquiries to English barristers through the London Agentic Network",
+  "description": "Landing point for inbound enquiries to English barristers. Agents without a receipt are sent to the Discovery Index.",
+  "author": {
+    "name": "London Digital Escrow Limited"
+  },
+  "icon": "https://www.londonagentic.net/icon.png",
+  "tags": [
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "london-agentic-network",
+      "--transport",
+      "http",
+      "https://www.londonagentic.net/mcp"
+    ]
+  },
+  "homepage": "https://www.londonagentic.net/start"
+}
