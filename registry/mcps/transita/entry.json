@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "transita",
+  "type": "mcp",
+  "name": "Transita",
+  "tagline": "Compare visa routes and relocation requirements.",
+  "description": "Read-only visa and relocation guidance. Compare public routes and fees, and use official source links to verify requirements. No sign-in is needed. It does not submit applications.",
+  "author": {
+    "name": "Okapi Works",
+    "url": "https://transita.app"
+  },
+  "homepage": "https://transita.app/mcp",
+  "repo": "https://github.com/snenenenenenene/transita-mcp-server",
+  "icon": "https://transita.app/icon.png",
+  "tags": [
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "transita",
+      "--transport",
+      "http",
+      "https://transita.app/api/mcp"
+    ]
+  }
+}
