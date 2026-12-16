@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "sendaro",
+  "type": "mcp",
+  "name": "Sendaro",
+  "tagline": "Send transactional email with a person approving every message",
+  "description": "Sendaro's official MCP server for transactional email. Send email and read message status and delivery events; every send is shown in full for approval first. Hosted Streamable HTTP with OAuth or a Bearer API key, or local via npx -y sendaro-mcp. Pro plan required.",
+  "author": { "name": "Sendaro", "url": "https://sendaro.email" },
+  "tags": ["business"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["sendaro", "--transport", "http", "https://sendaro.email/api/mcp", "--header", "Authorization: Bearer <token>"],
+    "notes": "Clients that support OAuth can sign in instead of passing a key. Pro plan required."
+  },
+  "homepage": "https://sendaro.email/agents",
+  "license": "MIT"
+}
