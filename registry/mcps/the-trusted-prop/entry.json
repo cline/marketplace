@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "The Trusted Prop",
   "tagline": "Check prop firm rules, dated trader reports and consistency limits",
-  "description": "Compare prop firm challenges, trace rule changes to dated evidence and look up public trader reports. Calculate best-day consistency, drawdown and profit splits without connecting a trading account.",
+  "description": "Compare prop firm challenges, track verified before and after rule changes by public firm slug and look up public trader reports. Calculate best-day consistency, drawdown and profit splits without connecting a trading account.",
   "author": {
     "name": "The Trusted Prop",
     "url": "https://thetrustedprop.com"
