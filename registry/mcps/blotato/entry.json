@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "blotato",
+  "type": "mcp",
+  "name": "Blotato",
+  "tagline": "Schedule social posts and check their performance from Cline.",
+  "description": "Turn release notes into social posts, schedule them across connected accounts, and review post analytics. Publishing requires a connected social account. MCP access requires an active paid Blotato plan.",
+  "author": { "name": "Blotato Inc.", "url": "https://www.blotato.com" },
+  "homepage": "https://www.blotato.com/mcp",
+  "repo": "https://github.com/blotato/blotato-mcp",
+  "icon": "https://database.blotato.io/storage/v1/object/public/public_media/blotato-logo.svg",
+  "tags": ["marketing"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["blotato", "--transport", "http", "https://mcp.blotato.com/mcp"],
+    "notes": "Sign in to Blotato with OAuth. For API key access, configure the blotato-api-key header privately in your MCP settings. Generating a key during a free trial starts billing."
+  }
+}
