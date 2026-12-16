@@ -1,0 +1,33 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ascent-project-review",
+  "type": "mcp",
+  "name": "Ascent Project Review",
+  "tagline": "Replay saved requests against API changes and catch regressions before merging.",
+  "description": "Review up to 25 OpenAPI or AI tool definitions per comparison. Six local tools replay synthetic requests, flag missing tests, prepare optional migration test drafts and verify existing test packs. The server accepts inline JSON over stdio. It needs Node.js 20+ and npm to download the versioned GitHub package. It makes no network calls and needs no credentials. The optional paid test generator on Apify is separate and cannot be started by this server. Use public or synthetic examples because your model provider may receive client inputs.",
+  "author": {
+    "name": "Ascent Terminal",
+    "url": "https://ascentterminal.com"
+  },
+  "homepage": "https://ascentterminal.com/workflows/install",
+  "repo": "https://github.com/mrpacstar2-oss/ascent-terminal",
+  "icon": "https://ascentterminal.com/favicon.svg",
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "ascent-project-review",
+      "--",
+      "npm",
+      "exec",
+      "--yes",
+      "--ignore-scripts",
+      "--package=https://github.com/mrpacstar2-oss/ascent-terminal/releases/download/v1.4.0/ascent-terminal-1.4.0.tgz",
+      "--",
+      "ascent-terminal"
+    ]
+  }
+}
