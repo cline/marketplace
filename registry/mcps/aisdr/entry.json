@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "aisdr",
+  "type": "mcp",
+  "name": "AiSDR",
+  "tagline": "Full-stack B2B GTM & outbound MCP server with 2-step approval guardrails",
+  "description": "Connect Cline to AiSDR's official remote OAuth MCP server (25 production GTM tools) for B2B lead discovery, LinkedIn social signals, waterfall enrichment, CRM buying-signal monitors, multi-channel campaign drafting, copy forensics, suppression guards, and sending mailbox health. Every paid or mutating tool enforces a 2-step confirmationToken dry-run plan before spending credits or modifying campaigns.",
+  "author": {
+    "name": "AiSDR",
+    "url": "https://aisdr.com"
+  },
+  "homepage": "https://aisdr.com",
+  "repo": "https://github.com/yz-aisdr/gtm-mcp-recipes",
+  "tags": [
+    "sales",
+    "marketing",
+    "business",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "aisdr",
+      "--transport",
+      "http",
+      "https://api.aisdr.com/mcp"
+    ]
+  }
+}
