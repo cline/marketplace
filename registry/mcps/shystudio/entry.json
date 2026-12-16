@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "shystudio",
+  "type": "mcp",
+  "name": "ShyStudio",
+  "tagline": "Cut pauses and retakes, add captions and export edited videos.",
+  "description": "Edit videos through ShyStudio’s hosted MCP server. Sign in with ShyStudio, add a video, clean up speech, generate word-level captions and export an MP4. Background noise removal requires a connected ElevenLabs account.",
+  "homepage": "https://shystudio.ai",
+  "author": {
+    "name": "ShyStudio",
+    "url": "https://shystudio.ai"
+  },
+  "tags": [
+    "creative",
+    "productivity"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "shystudio",
+      "--transport",
+      "http",
+      "https://shystudio.ai/app/mcp"
+    ]
+  }
+}
