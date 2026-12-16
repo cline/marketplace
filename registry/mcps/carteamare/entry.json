@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "carteamare",
+  "type": "mcp",
+  "name": "CarteaMare",
+  "tagline": "Free Romanian company data: CUI lookup, VAT, e-Factura, debts, financials",
+  "description": "CarteaMare gives Cline read-only access to public data on Romanian companies from the ONRC trade register, the Ministry of Finance and ANAF. Look up a firm by name or CUI, check before invoicing whether it is VAT registered, applies VAT on cash, is an inactive taxpayer or is in the RO e-Factura register, read ANAF tax debts and a 0 to 100 risk score, pull annual financial statements 2008 to 2025, and list newly registered firms by county and CAEN code. Hosted remote server (streamable HTTP). Free: 50 calls a day with no key, or 10,000 calls a month with a free key sent by email. Amounts are in lei (RON).",
+  "author": {
+    "name": "CarteaMare",
+    "url": "https://carteamare.ro"
+  },
+  "tags": [
+    "data",
+    "business",
+    "finance"
+  ],
+  "icon": "./icon.png",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "carteamare",
+      "--transport",
+      "http",
+      "https://carteamare.ro/mcp"
+    ],
+    "env": [
+      {
+        "name": "CARTEAMARE_API_KEY",
+        "required": false,
+        "description": "Optional free API key for 10,000 calls a month instead of 50 a day. Send it as the X-API-Key header.",
+        "url": "https://carteamare.ro/api/cheie"
+      }
+    ],
+    "notes": "Works with no key. With a free key: cline mcp install carteamare --transport http https://carteamare.ro/mcp --header \"X-API-Key: YOUR_KEY\". Watchlist tools need a key."
+  },
+  "homepage": "https://carteamare.ro/en/api",
+  "repo": "https://github.com/chddaniel/carteamare-api"
+}
