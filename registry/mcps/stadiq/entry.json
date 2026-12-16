@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "stadiq",
+  "type": "mcp",
+  "name": "StadIQ",
+  "tagline": "Check nearby roadworks and travel disruption in Flanders.",
+  "description": "Read-only roadworks, disruption, parking, air quality and low-emission zone lookups for Flanders. No sign-in is needed for the hosted public tools. Coverage gaps are reported.",
+  "author": {
+    "name": "Okapi Works",
+    "url": "https://stadiq.app"
+  },
+  "homepage": "https://stadiq.app/developers/mcp",
+  "repo": "https://github.com/snenenenenenene/stadiq-mcp-server",
+  "icon": "https://stadiq.app/icon.png",
+  "tags": [
+    "data"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "stadiq",
+      "--transport",
+      "http",
+      "https://stadiq.app/api/mcp"
+    ]
+  }
+}
