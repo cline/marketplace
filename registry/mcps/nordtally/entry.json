@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "nordtally",
+  "type": "mcp",
+  "name": "Nordtally",
+  "tagline": "Ask your AI assistant about your website traffic",
+  "description": "Nordtally's official hosted MCP server for cookieless web analytics. Read-only tools list your sites and return totals, time series and breakdowns. Connect with OAuth sign-in or a Nordtally API key. Available on all plans.",
+  "author": { "name": "Nordtally", "url": "https://nordtally.com" },
+  "tags": ["data"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["nordtally", "--transport", "http", "https://app.nordtally.com/api/mcp"]
+  },
+  "homepage": "https://nordtally.com/docs/mcp"
+}
