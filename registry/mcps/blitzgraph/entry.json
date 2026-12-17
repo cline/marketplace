@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "blitzgraph",
+  "type": "mcp",
+  "name": "BlitzGraph",
+  "tagline": "Build and host full-stack apps from your coding agent.",
+  "description": "Connect one BlitzGraph Space to Cline. Ask it to inspect a schema, query linked records or build an app with screens, sign-in rules and workflows. BlitzGraph hosts the app and its graph database.",
+  "author": {
+    "name": "Blitz",
+    "url": "https://blitzgraph.com"
+  },
+  "tags": [
+    "software",
+    "data"
+  ],
+  "homepage": "https://blitzgraph.com/docs",
+  "repo": "https://github.com/Blitzapps/agent-plugins",
+  "icon": "https://blitzgraph.com/brand/mark.png",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "blitzgraph",
+      "--transport",
+      "http",
+      "https://blitzgraph.com/mcp"
+    ],
+    "notes": "Sign in with OAuth and choose a Space. Ask Cline to show your permissions before changing data."
+  }
+}
