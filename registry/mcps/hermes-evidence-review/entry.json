@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "hermes-evidence-review",
+  "type": "mcp",
+  "name": "Hermes Labs Evidence Review",
+  "tagline": "Check what an agent evaluation actually covered.",
+  "description": "For equally weighted pass/fail cases, compare planned, scored, and passing counts to check coverage and calculate possible overall pass rates. Check brief readiness from flags and an evidence category. The hosted tools are read-only and need no API key. Try the [public example](https://hermes-labs.ai/agentic/hermes-evidence-review/README.md) with synthetic counts.",
+  "author": { "name": "Hermes Labs", "url": "https://hermes-labs.ai/" },
+  "homepage": "https://hermes-labs.ai/services?utm_source=cline-marketplace&utm_medium=directory&utm_campaign=evidence-review#evidence-review-mcp",
+  "tags": ["software", "data"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["hermes-evidence-review", "--transport", "http", "https://hermes-labs.ai/api/mcp"]
+  }
+}
