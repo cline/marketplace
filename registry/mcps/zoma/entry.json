@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "zoma",
+  "type": "mcp",
+  "name": "Zoma",
+  "tagline": "Manage ads with AI assistants",
+  "description": "Plan, launch and report on Meta, Google and X ads with ZomaMCP in your AI assistant.",
+  "author": {
+    "name": "AgentWeb",
+    "url": "https://www.zomamcp.com"
+  },
+  "homepage": "https://www.zomamcp.com",
+  "repo": "https://github.com/AgentWebPro/zomamcp",
+  "tags": ["marketing"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["zoma", "--transport", "http", "https://api.agentweb.pro/api/meta-toolkit/mcp"]
+  }
+}
