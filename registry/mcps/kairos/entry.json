@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kairos",
+  "type": "mcp",
+  "name": "Kairos",
+  "tagline": "Search Kairos components, tokens and rules from your coding agent",
+  "description": "Local MCP server for the Kairos design system (400+ accessible React, Next.js and Tailwind components). Tools: search_components, get_component, list_components, get_tokens and validate_code. Runs locally with npx, no API key, no model calls.",
+  "author": {
+    "name": "Miquel Gomis",
+    "url": "https://www.miquelgomis.es"
+  },
+  "homepage": "https://kairos.miquelgomis.es",
+  "repo": "https://github.com/miquelgomis/kairos-ds",
+  "icon": "https://kairos.miquelgomis.es/brand/kairos-app-icon.svg",
+  "tags": ["software", "creative"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["kairos", "--", "npx", "-y", "kairos-ds", "mcp"]
+  }
+}
