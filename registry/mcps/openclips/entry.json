@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "openclips",
+  "type": "mcp",
+  "name": "OpenClips.ai",
+  "tagline": "Multi-model AI video, image, voice, and ad studio with upfront Credit quotes",
+  "description": "OpenClips connects Cline to multi-model AI video, image, voice, music, and launch-ready ad generation under one Credit wallet.\n\nCall leading video, image, and audio models through the hosted OAuth MCP server (`https://mcp.openclips.ai`) with exact upfront Credit quotes before every paid render (`free to try` with ⚡30 on signup). Companion MIT open-source 9-tool local engine and 14 Style Packs live at [github.com/openclips/skills](https://github.com/openclips/skills).",
+  "author": {
+    "name": "OpenClips",
+    "url": "https://openclips.ai"
+  },
+  "homepage": "https://openclips.ai/mcp/",
+  "repo": "https://github.com/openclips/skills",
+  "icon": "./icon.png",
+  "tags": ["creative", "marketing"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["openclips", "--transport", "http", "https://mcp.openclips.ai"],
+    "notes": "OpenClips uses standard MCP OAuth 2.1 in the browser (no API key needed for hosted MCP). After installing, run `cline mcp`, choose Authorize OAuth for openclips, and complete sign-in. Setup docs: https://openclips.ai/mcp/ and https://openclips.ai/agent-setup/prompt.md"
+  }
+}
