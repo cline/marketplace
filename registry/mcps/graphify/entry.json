@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "graphify",
+  "type": "mcp",
+  "name": "Graphify",
+  "tagline": "Search indexed code, trace dependencies, assess change impact, and recall repository memory",
+  "description": "Graphify's hosted MCP server gives Cline shared context for your codebase from a code knowledge graph. Find where a symbol is defined, follow its callers and dependencies, see what a change could affect and which tests are linked to it, and save or recall repository notes for your team. Answers cite file and line.\n\nThe server answers from repositories indexed in your Graphify workspace, so connect a repository at [app.graphify.com](https://app.graphify.com) first. Sign-in is OAuth in the browser; there is no API key.",
+  "author": { "name": "Graphify", "url": "https://graphify.com" },
+  "homepage": "https://graphify.com/mcp",
+  "repo": "https://github.com/Graphify-Labs/graphify-mcp",
+  "icon": "./icon.png",
+  "tags": ["software", "memory"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["graphify", "--transport", "http", "https://api.graphify.com/mcp"],
+    "notes": "Graphify signs you in with OAuth, so leave headers empty. After installing, run `cline mcp`, choose Authorize OAuth for graphify, and finish the sign-in in your browser. Then ask Cline to list your Graphify workspaces and repositories. Setup guide: https://docs.graphify.com/integrations/other-agents#how-do-i-use-graphify-with-cline"
+  }
+}
