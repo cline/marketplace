@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "darkgen-studio",
+  "type": "mcp",
+  "name": "DarkGen Studio",
+  "tagline": "Compare media models and get a price estimate before rendering.",
+  "description": "Use a read-only Studio key to compare models and request a USD quote. A separate key with generation permission can create images, video, audio and 3D assets. Generation is billed.",
+  "author": {
+    "name": "DarkGen"
+  },
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "darkgen-studio",
+      "--",
+      "npx",
+      "--yes",
+      "--ignore-scripts",
+      "--package=https://codeload.github.com/agent-n41/darkgen-mcp/tar.gz/d8c598583c84534c118b26fec1ef3695765f45f7",
+      "darkgen-mcp",
+      "--profile",
+      "core"
+    ],
+    "env": [
+      {
+        "name": "DARKGEN_API_KEY",
+        "required": true,
+        "description": "A Studio API key. Start with read scope only.",
+        "url": "https://darkgen.ai/studio/keys"
+      }
+    ],
+    "notes": "Requires Node.js 18.18+ and npx. Leave the wizard’s environment field blank. Set DARKGEN_API_KEY privately in the environment that starts Cline. Use a trusted workspace and read-only access. Ask for one image quote and stop before rendering."
+  },
+  "homepage": "https://darkgen.ai",
+  "repo": "https://github.com/agent-n41/darkgen-mcp"
+}
