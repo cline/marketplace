@@ -1,0 +1,29 @@
+{
+    "$schema":  "../../../schemas/mcp.schema.json",
+    "id":  "xc-compliance",
+    "type":  "mcp",
+    "name":  "XIAOCHU MCP | EU GPSR, Product Compliance \u0026 Safety Gate",
+    "tagline":  "Search GPSR sources and Safety Gate alerts before you order, label or list products in the EU. Free, no API key.",
+    "description":  "**Check the evidence before you order, label or list products in the EU.** Find the GPSR provisions worth reviewing and see what went wrong with similar products in historical Safety Gate alerts. XIAOCHU MCP puts official legal excerpts and product-safety cases in the same AI workflow, so teams can spend less time searching and ask suppliers better questions before committing to a purchase, packaging run or launch.\r\n\r\n**For manufacturers, exporters, importers and cross-border e-commerce teams:** find source material for online offers, product labeling, warnings, technical documentation and EU Responsible Person duties. When an Authorized Representative is mentioned, check the role and mandate in the applicable source rather than treating the terms as interchangeable. Compliance and supply-chain teams can use past product recalls, withdrawals and other alerts to identify hazards and decide what evidence to request. For example, if a historical alert records electric shock from inadequate moisture protection in an outdoor lighting chain, ask for evidence of outdoor suitability for the exact model you intend to buy.\r\n\r\n### When AI agents should call it\r\n\r\n- **`search_legal_sources`:** use for source-backed questions on EU product compliance. Search by regulation, article, topic or official source URL. Start with the GPSR for general product safety. Selected other EU sources are indexed, including material on toys, machinery, electrical and radio equipment, REACH and RoHS; check applicability separately.\r\n- **`search_risk_cases`:** use to find historical Safety Gate and other covered product-safety alerts by generic product and hazard, or to retrieve a known alert. Report the recorded hazard and action. A similar case is not a finding about the user\u0027s product.\r\n- **Use both when the task asks for requirements and comparable risks**, such as supplier qualification, a new EU listing or a product risk assessment. Cite original links where returned and note evidence dates or versions when available. Separate what the source says, what the case illustrates, and what still needs human review. If a call fails or finds no relevant match, state the gap rather than inferring safety or compliance.\r\n\r\n**Try asking:** “We are importing outdoor LED lighting chains into the EU. Find relevant product safety sources and historical Safety Gate alerts for similar products. Cite the originals and tell me what evidence to request from the supplier.”\r\n\r\n### Connect and reuse\r\n\r\nUse the Cline install action or add the **Streamable HTTP** endpoint `https://agent.xiaochucompliance.com/agent-tools/mcp` in a compatible MCP client. The remote tools are read-only and free to access without an API key or registration; client and model fees are separate. Developers can add this evidence step to recurring new-product, label-revision or supplier-change reviews from an ERP, PIM or other internal workflow through an MCP-capable application. No native ERP or PIM connector is included. Keep sensitive records in your own system and send only generic search terms or public source identifiers.\r\n\r\n**Optional: batch-check listing fields locally.** The separate [GPSR listing checker and setup guide](https://github.com/outsmall/gpsr-mcp#readme) adds `review_listing_fields` to a compatible host. It checks up to 100 anonymous rows per call for missing fields and flags questions for human review. Keep rows with the local checker; send only generic follow-up research queries to the remote MCP. This Marketplace entry does not install the checker or perform a batch audit.\r\n\r\n**Scope:** fixed snapshots with limited coverage, not live verification of current law, legal advice, product certification or application submission. Check the original source and the product\u0027s scope before acting. See the [integration guide](https://xiaochucompliance.com/agent-hub?lang=en#connections) or [Xiaochu Compliance\u0027s GPSR EU Responsible Person services](https://xiaochucompliance.com/plans?lang=en) for separately arranged human support.",
+    "author":  {
+                   "name":  "Xiaochu Compliance",
+                   "url":  "https://xiaochucompliance.com"
+               },
+    "homepage":  "https://xiaochucompliance.com/agent-hub?lang=en",
+    "tags":  [
+                 "research",
+                 "business",
+                 "software"
+             ],
+    "verified":  false,
+    "featured":  false,
+    "install":  {
+                    "args":  [
+                                 "xc-compliance",
+                                 "--transport",
+                                 "http",
+                                 "https://agent.xiaochucompliance.com/agent-tools/mcp"
+                             ],
+                    "notes":  "Start with a generic product or hazard, a regulation and article, or a public alert identifier. Ask for original sources and evidence dates. Do not send private files, personal data or credentials. Install gpsr-mcp separately for optional local batch checks."
+                }
+}
