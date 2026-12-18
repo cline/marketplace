@@ -1,0 +1,66 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "finedata",
+  "type": "mcp",
+  "name": "FineData MCP Server",
+  "tagline": "Web scraping, JS rendering, proxies, and Google Search",
+  "description": "Web scraping, anti-bot bypass, TLS fingerprinting, JS rendering, residential proxies, batch/async scraping, and structured Google Search via MCP.",
+  "author": {
+    "name": "Quality Networks",
+    "url": "https://finedata.ai"
+  },
+  "homepage": "https://finedata.ai/mcp/",
+  "repo": "https://github.com/quality-network/finedata-mcp",
+  "icon": "https://finedata.ai/logo-light.svg",
+  "tags": [
+    "research",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "finedata",
+      "--transport",
+      "http",
+      "https://mcp.finedata.ai/mcp",
+      "--header",
+      "Authorization: Bearer <token>"
+    ],
+    "notes": "Supports a Bearer API key (fd_...) or OAuth 2.1."
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
