@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "health-vietnam",
+  "type": "mcp",
+  "name": "Health Vietnam",
+  "tagline": "Zero-auth medical knowledge search, WHO Asia-Pacific clinical calculators, and 8-language health guides",
+  "description": "Hosted, zero-auth Streamable HTTP MCP server exposing 11 read-only clinical and educational health tools: 8-language medical search (`vi`, `en`, `zh`, `th`, `id`, `lo`, `km`, `my`), a 2-level medical knowledge graph, ICD-10/WHO ATC medical hubs, and validated clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, HbA1c, lipids, FIB-4, HOMA-IR). Paired with 5 installable `SKILL.md` clinical/nutrition skills and a 15-language open directory in the repository. Educational reference only, not medical advice; avoid sending identifiable patient data (PHI) to the remote endpoint.",
+  "author": {
+    "name": "Health Vietnam",
+    "url": "https://healthvietnam.com"
+  },
+  "homepage": "https://healthvietnam.com/en/ai-agent",
+  "repo": "https://github.com/healthvietnam/healthvietnam.com",
+  "icon": "https://healthvietnam.com/favicon.ico",
+  "tags": [
+    "research",
+    "data"
+  ],
+  "license": "CC-BY-4.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "health-vietnam",
+      "--transport",
+      "http",
+      "https://healthvietnam.com/mcp"
+    ],
+    "notes": "Zero-auth public Streamable HTTP endpoint. Informational/educational reference only; do not send identifiable PHI."
+  }
+}
