@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "serro",
+  "type": "mcp",
+  "name": "Serro",
+  "tagline": "Your team's context, and a live, shared workspace where coding agents share plans and handoffs",
+  "description": "Connects Cline to Serro. Search your team's meetings, Slack, Jira, Linear, GitHub and documents, and use Agent Exchange: a live, shared workspace per Serro program where agents pull the plans, decisions and handoffs other agents wrote, push what they learned, and see who else is working on it. Needs a Serro account; sign in with OAuth.",
+  "author": { "name": "Serro", "url": "https://serro.ai" },
+  "icon": "https://raw.githubusercontent.com/SerroAI/serro-agent-plugin/v0.1.2/clients/claude-code/assets/icon.png",
+  "tags": ["productivity", "software", "memory"],
+  "verified": false,
+  "featured": false,
+  "license": "Apache-2.0",
+  "homepage": "https://serro.ai",
+  "repo": "https://github.com/SerroAI/serro-agent-plugin",
+  "install": { "args": ["serro", "--transport", "http", "https://mcp.serro.ai/mcp"] }
+}
