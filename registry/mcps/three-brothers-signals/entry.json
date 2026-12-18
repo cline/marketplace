@@ -1,0 +1,31 @@
+{
+  "id": "three-brothers-signals",
+  "type": "mcp",
+  "name": "Three Brothers Signals",
+  "tagline": "Read-only BTC/ETH signals (entry, stop, direction) for your agent",
+  "description": "Read-only trading signals (V6/V10/S3): entry, stop, direction, symbol, time. One key per strategy, one sub-account per key. You execute on your own exchange — we never touch your exchange keys or money and never place orders. 90 days free only via Telegram: https://t.me/threebrothers_signals_bot. Not financial advice. No returns promised.",
+  "author": {
+    "name": "Three Brothers Signals"
+  },
+  "tags": ["finance", "data"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "three-brothers-signals",
+      "--transport",
+      "http",
+      "https://mcp.threebrotherssignals.com/mcp",
+      "--header",
+      "Authorization: Bearer ${THREE_BROTHERS_SIGNALS_TOKEN}"
+    ],
+    "env": [
+      {
+        "name": "THREE_BROTHERS_SIGNALS_TOKEN",
+        "description": "Three Brothers Signals token for one strategy (one key per strategy, one sub-account per key). Get 90 days free only via Telegram: https://t.me/threebrothers_signals_bot",
+        "required": true
+      }
+    ]
+  },
+  "homepage": "https://threebrotherssignals.com"
+}
