@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "xc-compliance",
+  "type": "mcp",
+  "name": "XC Compliance | EU Product Compliance (GPSR & Safety Gate)",
+  "tagline": "Find EU product safety rules and historical Safety Gate alerts, with official source links where available.",
+  "description": "Use XC Compliance for EU product compliance evidence in cross-border e-commerce, supplier review, and product launch workflows. Search GPSR and other covered EU legal and guidance excerpts with search_legal_sources, or look for comparable historical Safety Gate alerts by product and hazard with search_risk_cases. Two read-only tools search fixed snapshots; coverage is limited. A missing result does not prove a product is safe. This is not live verification of current law, certification, or application submission. Send generic keywords only, not private documents or personal data.",
+  "author": { "name": "Xiaochu Compliance", "url": "https://xiaochucompliance.com" },
+  "homepage": "https://xiaochucompliance.com/agent-hub?lang=en",
+  "tags": ["research", "business"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["xc-compliance", "--transport", "http", "https://agent.xiaochucompliance.com/agent-tools/mcp"],
+    "notes": "Try one generic legal-source query and one historical alert query. Include an official document URL when requesting an exact article. Check the official source, evidence date and coverage before relying on the result. Host model terms are separate."
+  }
+}
