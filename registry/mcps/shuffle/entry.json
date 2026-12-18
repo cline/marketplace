@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "shuffle",
+  "type": "mcp",
+  "name": "Shuffle",
+  "tagline": "Create videos from photos and cross-post them to Instagram, TikTok, YouTube and more.",
+  "description": "Ask Shuffle to turn project photos into a short video and draft the caption. Review the result, then ask it to publish across connected social accounts immediately or on a schedule. Publishing your own media is free. AI generation uses Shuffle credits.",
+  "author": {
+    "name": "DNFT, Inc.",
+    "url": "https://www.textshuffle.com"
+  },
+  "homepage": "https://www.textshuffle.com/mcp",
+  "icon": "https://www.textshuffle.com/shuffle-brand/2026/cards/icon-512.png",
+  "tags": [
+    "marketing",
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "shuffle",
+      "--transport",
+      "http",
+      "https://app.addshuffle.com/api/v1/mcp"
+    ],
+    "notes": "Sign in to Shuffle and approve the OAuth connection. Start with “Show my connected social accounts.” Connect accounts in Shuffle before publishing."
+  }
+}
