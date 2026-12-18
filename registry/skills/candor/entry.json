@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "candor",
+  "type": "skill",
+  "name": "Candor",
+  "tagline": "Run AI-moderated user studies and human evaluations with vetted real participants from your agent",
+  "description": "Run AI-moderated user studies, usability tests, and human evaluations with vetted real human participants via the Candor CLI. Draft a study from your agent, review cost and approve, recruit from a verified participant panel or share direct links, monitor sessions live, and read prioritized P0–P3 findings and rankings.",
+  "author": {
+    "name": "Candor",
+    "url": "https://candor.sh"
+  },
+  "homepage": "https://candor.sh",
+  "repo": "https://github.com/candor-sh/plugin",
+  "icon": "./icon.png",
+  "tags": [
+    "research",
+    "software",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "candor-sh/plugin",
+      "--skill",
+      "candor"
+    ],
+    "env": [
+      {
+        "name": "CANDOR_API_KEY",
+        "required": false,
+        "description": "API key for headless/remote environments (or authenticate interactively with `candor init`)",
+        "url": "https://candor.sh/dashboard/api-keys"
+      }
+    ],
+    "notes": "Requires Node 20+ for the Candor CLI (`npm install -g @candor.sh/cli` or `npx -y @candor.sh/cli`). Authenticate locally via `candor init` or set `CANDOR_API_KEY`."
+  }
+}
