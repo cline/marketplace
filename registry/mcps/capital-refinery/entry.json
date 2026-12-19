@@ -1,0 +1,82 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "capital-refinery",
+  "type": "mcp",
+  "name": "Capital Refinery — Verified Deal Memory MCP",
+  "tagline": "Read-only, cell-cited private-markets deal data with explicit missing-data refusals.",
+  "description": "Read-only MCP server giving Claude, ChatGPT, Cline, and institutional AI agents cell-cited financial statements, QoE add-back bridges, covenant headroom, Stress Lab outputs, and explicit missing-data refusals from Capital Refinery's private-markets Deal Spine.\n\nTools: `list_accessible_deals`, `get_verified_financials`, `get_addback_and_qoe_bridge`, `get_covenant_headroom_and_stress`, `get_readiness_blockers_and_gaps`, and `get_metric_provenance`. Every returned figure is document-located (exact Excel sheet/cell or PDF page), formula-derived deterministically in Python, or explicitly refused with a typed `refusal_code`; missing inputs never silently default to zero.\n\nAccess is strictly read-only via a tenant-scoped `mcp:read` API key (Bearer token). Capital Refinery is flat-fee underwriting and readiness software; it does not provide valuation opinions or brokerage services.",
+  "author": {
+    "name": "Capital Refinery",
+    "url": "https://capitalrefinery.com"
+  },
+  "homepage": "https://capitalrefinery.com/integrations/claude",
+  "repo": "https://github.com/duainemcdonald/capitalrefinery-mcp",
+  "tags": [
+    "finance",
+    "business",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "capital-refinery",
+      "--transport",
+      "http",
+      "https://capitalrefinery.com/api/mcp/v1",
+      "--header",
+      "Authorization: Bearer ${CAPITAL_REFINERY_MCP_READ_KEY}"
+    ],
+    "env": [
+      {
+        "name": "CAPITAL_REFINERY_MCP_READ_KEY",
+        "required": true,
+        "description": "Tenant-scoped mcp:read API key issued in your Capital Refinery workspace (Admin & Governance → API Keys).",
+        "url": "https://capitalrefinery.com/integrations/claude"
+      }
+    ],
+    "notes": "Remote Streamable HTTP endpoint. Requests without a valid mcp:read key receive HTTP 401."
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
