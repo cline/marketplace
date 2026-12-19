@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "Palimpsest Memory",
   "tagline": "Connect Cline to your local Palimpsest memory",
-  "description": "Save and search project decisions on request over local MCP stdio. Requires uv, Git and Python 3.10+. Starts Palimpsest 0.17.2 from a pinned commit. Uses ~/.local/share/palimpsest/memory.sqlite3 with namespace cline/local and workspace cline shared across projects. Review tool permissions before use. No automatic capture or injection. Removing the server keeps the database. https://github.com/starhound/palimpsest-memory/tree/v0.17.2",
+  "description": "Save and search project decisions on request over local MCP stdio. Requires uv, Git and Python 3.10+. Starts Palimpsest 0.20.1 from a pinned commit. Uses ~/.local/share/palimpsest/memory.sqlite3 with namespace cline/local and workspace cline shared across projects. Review tool permissions before use. No automatic capture or injection. Removing the server keeps the database. https://github.com/starhound/palimpsest-memory/tree/v0.20.1",
   "author": {
     "name": "Starhound"
   },
@@ -20,7 +20,7 @@
       "--",
       "uvx",
       "--from",
-      "palimpsest-memory[mcp] @ git+https://github.com/starhound/palimpsest-memory@71bcd00165504acd5575cbd6892906f4fb24b808",
+      "palimpsest-memory[mcp] @ git+https://github.com/starhound/palimpsest-memory@22b96b6975d15e07159399c02ef1faff728a1b60",
       "palimpsest-mcp",
       "--namespace",
       "cline/local",
