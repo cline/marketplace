@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "syro",
+  "type": "mcp",
+  "name": "Syro",
+  "tagline": "Inspect Syro products and propose website edits on Draft Branches for owner review",
+  "description": "Connect Cline to your Syro workspace over hosted Streamable HTTP MCP (OAuth 2.1 + PKCE) to inspect products, pages, orders, coupons, and bookings, or propose website and catalog edits on a Draft Branch for explicit owner review before Deploy.",
+  "author": {
+    "name": "Syro",
+    "url": "https://syro.ai"
+  },
+  "icon": "https://syro.ai/brand/logo/syro-app-icon-512.png",
+  "tags": [
+    "business",
+    "productivity",
+    "marketing"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "syro",
+      "--transport",
+      "http",
+      "https://api.syro.ai/api/v1/mcp"
+    ]
+  },
+  "homepage": "https://syro.ai/mcp",
+  "repo": "https://github.com/syro-ai/syro-mcp-server"
+}
