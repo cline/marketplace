@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "type": "skill",
+  "id": "triage-windows-workflows",
+  "name": "Agent Brokerage Windows Triage",
+  "tagline": "Check three Windows troubleshooting hypotheses against evidence before changing settings.",
+  "description": "Triage three specific Codex on Windows symptoms: ShellExecuteExW 1223, sidebar freezes and desktop stutter. Each local case card pairs a candidate cause with counterevidence and a verification step. The skill is advisory. No system changes, device scans or remote service are required. An existing Agent Brokerage Explorer MCP connection is optional.",
+  "author": {"name": "Junan Li", "url": "https://github.com/junanxx9527-rgb"},
+  "repo": "https://github.com/junanxx9527-rgb/Agent-Browser",
+  "homepage": "https://junanxx9527-rgb.github.io/Agent-Browser/",
+  "tags": ["software", "productivity"],
+  "license": "MIT",
+  "install": {
+    "args": ["junanxx9527-rgb/Agent-Browser", "--skill", "triage-windows-workflows"],
+    "notes": "Try a synthetic case first. Ask which observations would distinguish a proxy mismatch from a cancelled launch. Avoid sharing private logs."
+  }
+}
