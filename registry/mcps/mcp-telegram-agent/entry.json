@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mcp-telegram-agent",
+  "type": "mcp",
+  "name": "Telegram Agent",
+  "tagline": "Send files, reports and interactive messages to Telegram from Cline",
+  "description": "Telegram Bot MCP server for Cline. Send text messages, local files, photos, videos, audio/voice notes, media albums, polls and quizzes, locations, contacts and dice, with inline keyboards and reply keyboards; edit or delete messages, and receive user replies (text messages, inline button clicks, poll answers) with `get_updates` / `wait_for_reply` and `answer_callback_query`.\n\nBuilt purely on the Telegram Bot API: it only needs a Bot Token from @BotFather — no personal Telegram account login, no SMS verification codes, and no session files. Runs locally through `uvx` (Python 3.10+), so your messages and files go straight to Telegram without any third-party relay. `TELEGRAM_BOT_TOKEN` is required for sending; `TELEGRAM_DEFAULT_CHAT_ID` sets the default recipient, and `TELEGRAM_ALLOWED_CHAT_IDS` / `TELEGRAM_ALLOWED_USER_IDS` are allowlists that control whose replies the agent may read.",
+  "author": {
+    "name": "PCKuo",
+    "url": "https://github.com/a19901201"
+  },
+  "homepage": "https://github.com/a19901201/mcp-telegram-agent",
+  "repo": "https://github.com/a19901201/mcp-telegram-agent",
+  "icon": "./icon.svg",
+  "tags": [
+    "productivity",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mcp-telegram-agent",
+      "--",
+      "uvx",
+      "mcp-telegram-agent@latest"
+    ],
+    "env": [
+      {
+        "name": "TELEGRAM_BOT_TOKEN",
+        "required": true,
+        "description": "Bot Token from @BotFather; required by all sending tools.",
+        "url": "https://t.me/BotFather"
+      },
+      {
+        "name": "TELEGRAM_DEFAULT_CHAT_ID",
+        "required": false,
+        "description": "Default recipient chat ID used when a tool call omits chat_id."
+      },
+      {
+        "name": "TELEGRAM_ALLOWED_CHAT_IDS",
+        "required": false,
+        "description": "Comma-separated chat allowlist for receive tools (get_updates / wait_for_reply)."
+      },
+      {
+        "name": "TELEGRAM_ALLOWED_USER_IDS",
+        "required": false,
+        "description": "Comma-separated user allowlist for receive tools (get_updates / wait_for_reply)."
+      }
+    ],
+    "notes": "Create a bot with @BotFather and paste its token into TELEGRAM_BOT_TOKEN. Start a chat with your bot and press Start so it can message you. Set TELEGRAM_DEFAULT_CHAT_ID to send without passing chat_id, and set at least one allowlist to enable interactive receive (get_updates / wait_for_reply)."
+  }
+}
