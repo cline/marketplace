@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "type": "skill",
+  "id": "tt-docx-audit",
+  "name": "T-T Agent DOCX Audit",
+  "tagline": "Check an academic DOCX against a local rule pack and review formatting differences in a bilingual report.",
+  "description": "Use a generated example to learn the workflow, or inspect a trusted DOCX against your own approved T-T Agent JSON rules. Review findings in HTML, then explicitly opt into repairing a separate copy. The local Python runner checks the source hash and reruns the rules. Review final pagination in an editor. This skill provides instructions and requires the separate DOCX kit.",
+  "author": {"name": "Junan Li", "url": "https://github.com/junanxx9527-rgb"},
+  "repo": "https://github.com/junanxx9527-rgb/T-T-Agent",
+  "homepage": "https://github.com/junanxx9527-rgb/T-T-Agent/blob/main/QUICKSTART.md",
+  "tags": ["research", "productivity"],
+  "install": {
+    "args": ["junanxx9527-rgb/T-T-Agent", "--skill", "tt-docx-audit"],
+    "notes": "Python 3.11+ and the separate DOCX kit from the repository's Releases page are required. Run the generated example first. Keep manuscripts and reports local."
+  }
+}
