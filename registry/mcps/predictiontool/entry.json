@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "predictiontool",
+  "type": "mcp",
+  "name": "PredictionTool",
+  "tagline": "Live Polymarket and Kalshi odds with dated AI probability estimates",
+  "description": "Search live Polymarket and Kalshi prediction markets, get one market's Yes price, volume, closing date and PredictionTool's dated AI estimate with reasons, or list the busiest markets by category with the gap between the AI and the price. Free, read-only, no key. Not financial advice.",
+  "author": {
+    "name": "PredictionTool",
+    "url": "https://predictiontool.ai"
+  },
+  "tags": [
+    "finance",
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "predictiontool",
+      "--transport",
+      "http",
+      "https://predictiontool.ai/mcp"
+    ]
+  },
+  "repo": "https://github.com/nikgemini9-lab/predictiontool-mcp",
+  "license": "MIT"
+}
