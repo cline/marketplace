@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "orkas-video-studio",
+  "type": "mcp",
+  "name": "OrkasVideoStudio",
+  "tagline": "Edit footage and render video from an editable timeline with a local MCP server.",
+  "description": "OrkasVideoStudio gives Cline tools to trim and join footage, add captions, render motion graphics, and assemble the result as an MP4. The editable plan lets users inspect the timeline and re-render individual segments. The server runs locally over stdio and writes media files.",
+  "author": {
+    "name": "Orkas AI",
+    "url": "https://github.com/Orkas-AI"
+  },
+  "repo": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+  "license": "MIT",
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "orkas-video-studio",
+      "--",
+      "npx",
+      "--yes",
+      "--package=@orkas-ai/video-studio@2026.12.10",
+      "ovs-mcp"
+    ],
+    "notes": "Requires Node.js 22+ and ffmpeg and ffprobe on PATH. Local editing and rendering need no provider credentials. Optional media generation requires your chosen provider's credentials."
+  }
+}
