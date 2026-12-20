@@ -6,7 +6,7 @@
   "tagline": "Change monitoring for public web pages, with evidence",
   "description": "FluxProof watches public web pages and reports each change with evidence: content hashes, diffs and signed webhooks. Listing tools needs no key; creating a monitor needs a free or paid key. Paid evidence plans add price floors and timestamped proof packets. Hosted remote server, built and run by the FluxProof author.",
   "author": {
-    "name": "equinoxaifinance-rgb"
+    "name": "Steel Lantern"
   },
   "tags": [
     "research",
@@ -23,6 +23,6 @@
     ]
   },
   "homepage": "https://fluxproof.steellantern.com",
-  "repo": "https://github.com/equinoxaifinance-rgb/fluxproof-agent-card",
+  "repo": "https://github.com/steel-lantern/fluxproof-agent-card",
   "icon": "./icon.png"
 }
