@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "soloknuckle",
+  "type": "mcp",
+  "name": "Soloknuckle",
+  "tagline": "Local production-hygiene gate for AI coding agents and CI",
+  "description": "A local stdio MCP server that scans diffs for secrets/PII, blocks risky shell commands, and runs lint/typecheck/test/a11y hygiene checks before code ships.",
+  "author": { "name": "Vikto Souvik Chakraborty", "url": "https://github.com/z99wE" },
+  "homepage": "https://github.com/z99wE/soloknuckle",
+  "repo": "https://github.com/z99wE/soloknuckle",
+  "tags": ["security", "software"],
+  "license": "ISC",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["soloknuckle", "--", "npx", "-y", "-p", "soloknuckle@latest", "soloknuckle-mcp"]
+  }
+}
