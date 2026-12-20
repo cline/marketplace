@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "civicdataforge",
+  "type": "mcp",
+  "name": "CivicDataForge",
+  "tagline": "Official government records for agents, with source links",
+  "description": "Check a rental permit for free or search official records for property violations, healthcare exclusions, EPA compliance and Norwegian companies. Tool discovery needs no key. Paid searches use your own Apify token and are billed to your Apify account.",
+  "author": {
+    "name": "Steel Lantern"
+  },
+  "tags": [
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "civicdataforge",
+      "--transport",
+      "http",
+      "https://civicdataforge.steellantern.com/mcp",
+      "--header",
+      "X-Apify-Token: <your-apify-token>"
+    ]
+  },
+  "homepage": "https://github.com/steel-lantern/civicdataforge-mcp",
+  "repo": "https://github.com/steel-lantern/civicdataforge-mcp"
+}
