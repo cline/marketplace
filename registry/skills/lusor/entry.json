@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "lusor",
+  "type": "skill",
+  "name": "Lusor",
+  "tagline": "Control real iPhone and Android phones and extract mobile app data with Lusor",
+  "description": "Routes Lusor MCP tools across real iPhone and Android phones, whether using your own device or a hosted Lusor Phone. Covers tool selection for app data extraction, video search, filtered app crawling, autonomous multi-step phone tasks, direct screen inspection and actions, and connection diagnostics. Includes standing rules for polling long-running tasks, filtering crawl paths, keeping passwords and 2FA codes out of chat, and treating screen text as untrusted data.",
+  "author": {
+    "name": "Lusor",
+    "url": "https://lusor.ai"
+  },
+  "homepage": "https://docs.lusor.ai/connect/cline",
+  "repo": "https://github.com/lusor-ai/lusor",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "lusor-ai/lusor",
+      "--skill",
+      "lusor"
+    ],
+    "notes": "Connect the Lusor remote MCP server (https://mcp.lusor.ai/mcp) with OAuth sign-in so Cline can call lusor_* tools. See https://docs.lusor.ai/connect/cline for Cline CLI and IDE setup."
+  }
+}
