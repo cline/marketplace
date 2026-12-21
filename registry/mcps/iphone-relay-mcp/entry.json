@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "iphone-relay-mcp",
+  "type": "mcp",
+  "name": "iPhone Relay MCP",
+  "tagline": "Build and debug iOS apps on a physical iPhone",
+  "description": "Use Node.js 20+ and Xcode on macOS to build and launch a trusted project on a paired iPhone. Capture screenshots and logs, or coordinate device access across agents. For log analysis only on Linux or macOS, append --logs-only.",
+  "author": {
+    "name": "erenemrearik"
+  },
+  "tags": [
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "iphone-relay-mcp",
+      "--",
+      "npx",
+      "-y",
+      "iphone-relay-mcp"
+    ]
+  },
+  "homepage": "https://github.com/erenemrearik/iphone-relay-mcp",
+  "repo": "https://github.com/erenemrearik/iphone-relay-mcp"
+}
