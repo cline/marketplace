@@ -25,7 +25,8 @@
       "uvx",
       "--from",
       "git+https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
-      "noca-desktop-mcp"
+      "noca-desktop-mcp",
+      "serve"
     ],
     "env": [
       {
