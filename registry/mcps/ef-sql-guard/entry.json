@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ef-sql-guard",
+  "type": "mcp",
+  "name": "EF SQL Guard",
+  "tagline": "Review EF Core migrations and SQL Server query plans",
+  "description": "Audit EF Core migration scripts offline with the .NET 10 SDK. Optionally connect to a non-production SQL Server to inspect indexes and estimate query plans without running the submitted queries.",
+  "author": {
+    "name": "erenemrearik"
+  },
+  "tags": [
+    "databases",
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "ef-sql-guard",
+      "--",
+      "dotnet",
+      "dnx",
+      "EfSqlGuard.Mcp@0.1.0-preview.3",
+      "--yes"
+    ],
+    "env": [
+      {
+        "name": "EF_SQL_GUARD_CONNECTION",
+        "required": false,
+        "description": "Optional SQL Server connection string for query plan and schema tools. Use a least-privilege non-production login."
+      }
+    ]
+  },
+  "homepage": "https://github.com/erenemrearik/dotnet-ai-agent-suite",
+  "repo": "https://github.com/erenemrearik/dotnet-ai-agent-suite"
+}
