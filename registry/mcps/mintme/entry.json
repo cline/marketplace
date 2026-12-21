@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mintme",
+  "type": "mcp",
+  "name": "MintMe",
+  "tagline": "Live crypto market data and free token creation from the MintMe exchange",
+  "description": "Official remote MCP server of MintMe, the crypto exchange where anyone creates a token for free. Gives Cline live markets, tickers, order books, recent trades, token search and token details, plus a ready link to create a token on MintMe. Read-only, no API key or account needed.",
+  "author": {
+    "name": "MintMe",
+    "url": "https://www.mintme.com"
+  },
+  "homepage": "https://www.mintme.com",
+  "repo": "https://github.com/mintme-com/mcp",
+  "icon": "./icon.png",
+  "tags": [
+    "finance",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mintme",
+      "--transport",
+      "http",
+      "https://mintme.com/mcp"
+    ]
+  }
+}
