@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "supaseo-mcp",
+  "type": "mcp",
+  "name": "SupaSEO MCP",
+  "tagline": "Free open-source GEO/SEO technical audit MCP server for AI crawlers, sitemaps, meta, and schema",
+  "description": "Free open-source (MIT) GEO/SEO technical audit MCP server. Runs 4 unlimited zero-key local tools (16 AI crawlers in robots.txt + /llms.txt, XML sitemap crawl, SSR meta/JSON-LD/HTML structure, and combined 0-100 readiness score) plus 6 optional SupaSEO cloud tools for 12-engine AI citation tracking, competitor GEO gaps, and full-site AI Fix Packs.",
+  "author": {
+    "name": "Learnmore-smart",
+    "url": "https://github.com/Learnmore-smart"
+  },
+  "tags": [
+    "marketing",
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "supaseo-mcp",
+      "--",
+      "npx",
+      "-y",
+      "supaseo-mcp@0.1.0"
+    ],
+    "env": [
+      {
+        "name": "SUPASEO_API_KEY",
+        "required": false,
+        "description": "Optional SupaSEO API key (sk_...) to unlock 6 cloud GEO tools. Leave empty for unlimited free local audits.",
+        "url": "https://supaseo.dev/agent"
+      }
+    ]
+  },
+  "homepage": "https://supaseo.dev",
+  "repo": "https://github.com/Learnmore-smart/supaseo-mcp",
+  "license": "MIT"
+}
