@@ -1,0 +1,41 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "noca-desktop-mcp",
+  "type": "mcp",
+  "name": "noca-desktop-mcp",
+  "tagline": "Control NVIDIA NOCA desktop, browser and terminal with approvals and audit logs",
+  "description": "Local-first, cross-OS MCP server for NVIDIA Open Computer Agent (NOCA) unifying Desktop (:8000), Browser CDP (:8001) and Terminal (:8002) with focusless semantic actions, local WinRT OCR, DLP redaction, out-of-band HMAC approvals and SHA-256 audit logs. Pure Python 3.11+ stdlib core (optional `[vision]` extra adds Pillow); stdio transport; requires a local NVIDIA NOCA instance and `NOCA_SERVICE_TOKEN`.",
+  "author": {
+    "name": "Utkarsh Sinha",
+    "url": "https://github.com/Utkarsh-Sinha0"
+  },
+  "homepage": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
+  "repo": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "license": "Source-Available & Commercial Dual License v1.0 (free for individuals, education and entities <= $10M USD annual gross revenue; commercial license above $10M)",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "noca-desktop-mcp",
+      "--",
+      "uvx",
+      "--from",
+      "git+https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
+      "noca-desktop-mcp",
+      "serve"
+    ],
+    "env": [
+      {
+        "name": "NOCA_SERVICE_TOKEN",
+        "required": true,
+        "description": "Bearer token for the local NVIDIA NOCA controller (the bundled `noca-desktop-mcp setup` command auto-discovers it)",
+        "url": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp#readme"
+      }
+    ],
+    "notes": "Requires NVIDIA NOCA running locally (Desktop :8000, Browser CDP :8001, Terminal :8002). Run `noca-desktop-mcp setup` once to discover local NOCA credentials and write noca-mcp.toml. The optional `[vision]` extra adds Pillow for SoM overlays and OCR compositing."
+  }
+}
