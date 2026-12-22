@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "socialgummy",
+  "type": "mcp",
+  "name": "SocialGummy",
+  "tagline": "Render carousels, schedule posts and find Reddit leads",
+  "description": "A remote MCP server that renders carousel slides onto saved templates, manages a content calendar, and publishes to TikTok, LinkedIn, Pinterest and Bluesky.",
+  "author": { "name": "Nanograx", "url": "https://www.socialgummy.com" },
+  "homepage": "https://www.socialgummy.com/mcp",
+  "repo": "https://github.com/Fogged1/socialgummy-mcp",
+  "icon": "https://www.socialgummy.com/brand/icon-512.png",
+  "tags": ["marketing", "creative"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["socialgummy", "--transport", "http", "https://www.socialgummy.com/api/mcp"]
+  }
+}
