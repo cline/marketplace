@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "lena",
+  "type": "mcp",
+  "name": "Lena",
+  "tagline": "Bulk-upload ad creative and build Meta campaigns from your AI agent.",
+  "description": "Bulk-upload ad creative and build campaigns from your AI agent. Every ad lands paused, ready to review.",
+  "author": { "name": "Extuitive, Inc.", "url": "https://www.letlena.com/" },
+  "homepage": "https://www.letlena.com/",
+  "icon": "https://www.letlena.com/icon.svg",
+  "tags": ["marketing"],
+  "verified": false,
+  "install": {
+    "args": ["lena", "--transport", "http", "https://www.letlena.com/mcp"],
+    "notes": "Sign in to Lena with OAuth when prompted."
+  }
+}
