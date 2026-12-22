@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "generect",
+  "type": "mcp",
+  "name": "Generect",
+  "tagline": "Find B2B leads and companies, then get verified work emails and phone numbers for the people you pick",
+  "description": "Generect gives Cline live access to B2B lead and company data, with verified work emails and phone numbers on demand.\n\n- Size any audience for free: count the people or companies that match a job title, seniority, location, industry or headcount, and see what the next step would cost.\n- Browse who matches. Search returns free thin rows (name, role, company, location) up to a daily quota; full records are billed per row.\n- Find and verify work emails, look up phone numbers, and enrich a person or a company by LinkedIn URL, domain or name.\n- Reveal who is behind an anonymous Sales Navigator link (linkedin.com/in/ACwAA...).\n- Run bulk jobs of up to 50 records and get a webhook when they finish.\n\nEvery response reports exactly what it cost, tools that can spend credits are annotated `readOnlyHint: false`, and a per-call spend ceiling stops expensive calls until they are confirmed.\n\nYou need a Generect account. Sign-up at app.generect.com is free and new accounts get $5 of free credit. Sign-in happens in the browser through OAuth, so there is no API key to copy. Setup guide: https://docs.generect.com/integrations/mcp/remote-mcp",
+  "author": {
+    "name": "Generect",
+    "url": "https://generect.com"
+  },
+  "homepage": "https://generect.com/generect-mcp",
+  "repo": "https://github.com/generect/generect_mcp",
+  "icon": "./icon.svg",
+  "tags": [
+    "sales",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "generect",
+      "--transport",
+      "http",
+      "https://mcp.generect.com/mcp"
+    ],
+    "notes": "On first connect, sign in with your Generect account in the browser (OAuth). Local alternative: `npx -y generect-ultimate-mcp@latest` with GENERECT_API_KEY."
+  }
+}
