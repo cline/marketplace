@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "the-ugc-boy-marketing",
+  "type": "mcp",
+  "name": "The UGC Boy – UGC Marketing Tools",
+  "tagline": "Plan creator quotes, script timing, ad scenarios, creative briefs and offer checks.",
+  "description": "Five read-only creator marketing tools over Streamable HTTP: estimate script runtime, calculate an example UGC quote, model hypothetical ad campaign economics, format a creative brief, and review anonymized offer terms. No API key, account, or private documents are required. Campaign calculations are illustrative, not forecasts or market-rate recommendations.",
+  "author": {
+    "name": "The UGC Boy",
+    "url": "https://theugcboy.com/"
+  },
+  "homepage": "https://theugcboy.com/ugc-marketing-mcp/",
+  "tags": [
+    "marketing",
+    "creative",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "the-ugc-boy-marketing",
+      "--transport",
+      "http",
+      "https://theugcboy.com/api/ugc-mcp"
+    ],
+    "notes": "Use anonymous, non-sensitive inputs. No account or API key is required."
+  }
+}
