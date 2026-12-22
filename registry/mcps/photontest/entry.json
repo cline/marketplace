@@ -1,0 +1,43 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "photontest",
+  "type": "mcp",
+  "name": "PhotonTest",
+  "tagline": "Run local portfolio backtests and inspect the trades.",
+  "description": "PhotonTest checks RealTest-style scripts, runs multiple strategies against one simulated account and compares saved runs. Run the provided sample with made-up prices to see the report and trade file. This entry uses the free research profile and needs no broker account.",
+  "author": {
+    "name": "Photon Research",
+    "url": "https://photonresearch.dev/"
+  },
+  "homepage": "https://photonresearch.dev/photontest/mcp",
+  "repo": "https://github.com/photon-research/photontest",
+  "icon": "https://photonresearch.dev/logo-192.png",
+  "tags": [
+    "finance",
+    "research"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": [
+      "photontest",
+      "--",
+      "uvx",
+      "--python",
+      "3.12",
+      "--with",
+      "mcp>=1,<2",
+      "--with",
+      "photon-rust-core",
+      "--from",
+      "photontest[data]==0.10.5",
+      "photontest",
+      "mcp",
+      "--profile",
+      "rts",
+      "--data-root",
+      "./photon-research-data"
+    ],
+    "notes": "Install uv first. The server writes sample files in photon-research-data, relative to its working directory. To try it without a data provider, call run_quickstart with offline set to true. Use an absolute data root to point the server at a chosen local project."
+  }
+}
