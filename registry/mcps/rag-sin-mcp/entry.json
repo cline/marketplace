@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "rag-sin-mcp",
+  "type": "mcp",
+  "name": "rag-sin-mcp",
+  "tagline": "Verifiable Spanish RAG over Santa Fe public regulations with cited passages.",
+  "description": "Read-only MCP server over a local rag-sin Qdrant index of Santa Fe (Argentina) public regulations. Exposes three tools: `buscar_normativa` (hybrid/lexical search with filters), `obtener_pasaje` (fetch a cited passage) and `responder_con_citas` (grounded answer with citations or explicit abstention). Search tools work without an API key; generated answers use OpenCode Go/DeepSeek or a deterministic fake provider. Requires a local rag-sin index and Qdrant (`SIN_QDRANT_URL` or `SIN_QDRANT_PATH`, `SIN_INDEX_ALIAS`). Installable with `uvx rag-sin-mcp`; also published as `ghcr.io/juanaresse/rag-sin-mcp:0.1.0` and listed in the official MCP Registry.",
+  "author": {
+    "name": "Juan Aresse",
+    "url": "https://github.com/JuanAresse"
+  },
+  "homepage": "https://github.com/JuanAresse/rag-sin/blob/main/packages/rag-sin-mcp/README.md",
+  "repo": "https://github.com/JuanAresse/rag-sin",
+  "tags": [
+    "research",
+    "memory"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "rag-sin-mcp",
+      "--",
+      "uvx",
+      "rag-sin-mcp"
+    ],
+    "env": [
+      {
+        "name": "SIN_QDRANT_URL",
+        "required": false,
+        "description": "Qdrant endpoint with the rag-sin index (for example http://127.0.0.1:6333). Use SIN_QDRANT_PATH instead for a local embedded index.",
+        "url": "https://github.com/JuanAresse/rag-sin/blob/main/docs/mcp.md"
+      },
+      {
+        "name": "SIN_INDEX_ALIAS",
+        "required": false,
+        "description": "Qdrant alias or collection of the versioned rag-sin index (default sin_judicial_activo)."
+      },
+      {
+        "name": "OPENCODE_API_KEY",
+        "required": false,
+        "description": "Optional OpenCode Go API key for responder_con_citas when SIN_PROVIDER=opencode_go; search tools work without it."
+      }
+    ],
+    "notes": "Requires a local rag-sin Qdrant index. Set SIN_QDRANT_URL (or SIN_QDRANT_PATH) and SIN_INDEX_ALIAS in the server environment. Use SIN_PROVIDER=fake for a deterministic answer without a key. Full setup and limits: https://github.com/JuanAresse/rag-sin/blob/main/packages/rag-sin-mcp/README.md"
+  }
+}
