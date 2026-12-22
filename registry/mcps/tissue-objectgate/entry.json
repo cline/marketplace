@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tissue-objectgate",
+  "type": "mcp",
+  "name": "Tissue Objectgate",
+  "tagline": "Share files from your own S3 bucket behind a sign-in",
+  "description": "Share S3 files behind a sign-in and review download activity. Remote server, signs in with OAuth.",
+  "author": {
+    "name": "Tissue Systems, Inc.",
+    "url": "https://tissue.systems"
+  },
+  "tags": [
+    "productivity",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tissue-objectgate",
+      "--transport",
+      "http",
+      "https://tissue.systems/mcp/objectgate"
+    ]
+  },
+  "homepage": "https://tissue.systems/objectgate/",
+  "icon": "./icon.png"
+}

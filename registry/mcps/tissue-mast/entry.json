@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tissue-mast",
+  "type": "mcp",
+  "name": "Tissue Mast",
+  "tagline": "On-call paging and uptime monitoring for small teams",
+  "description": "Check who is on call, review incidents, monitor probes and create overrides. Remote server, signs in with OAuth.",
+  "author": {
+    "name": "Tissue Systems, Inc.",
+    "url": "https://tissue.systems"
+  },
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tissue-mast",
+      "--transport",
+      "http",
+      "https://tissue.systems/mcp/mast"
+    ]
+  },
+  "homepage": "https://tissue.systems/mast/",
+  "icon": "./icon.png"
+}
