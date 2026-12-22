@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "yapkin",
+  "type": "mcp",
+  "name": "Yapkin",
+  "tagline": "Save words you're learning to your Yapkin flashcards",
+  "description": "Official remote MCP server for Yapkin, the language-learning app for Spanish, French, German and more. Save a word or phrase you just learned as a flashcard, look through your deck, and see how many cards are due to review. Sign in with your Yapkin account through OAuth.",
+  "author": {
+    "name": "Yapkin"
+  },
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "icon": "./icon.png",
+  "install": {
+    "args": [
+      "yapkin",
+      "--transport",
+      "http",
+      "https://mcp.yapkin.app/mcp"
+    ]
+  },
+  "homepage": "https://yapkin.app/developers",
+  "repo": "https://github.com/constantinginga/yapkin-mcp"
+}
