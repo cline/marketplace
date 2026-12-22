@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "sofia",
+  "type": "mcp",
+  "name": "Sofia",
+  "tagline": "Turn release notes into scheduled social posts.",
+  "description": "Draft posts, reuse media, schedule publication and review performance on social accounts connected to Sofia. Sign in with a Sofia account through OAuth and select a business before publishing.",
+  "author": { "name": "BADJI DIGITAL SERVICES" },
+  "homepage": "https://www.sofia-post.com/en/ai-agents",
+  "repo": "https://github.com/badjilounes/sofia-mcp",
+  "icon": "https://raw.githubusercontent.com/badjilounes/sofia-cursor-plugin/main/assets/logo.png",
+  "license": "MIT",
+  "tags": ["marketing", "business"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["sofia", "--transport", "http", "https://mcp.sofia-post.com"]
+  }
+}
