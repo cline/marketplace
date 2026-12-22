@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "iphones-la",
+  "type": "mcp",
+  "name": "iPhones.LA",
+  "tagline": "Get US iPhone and iPad buyback and trade-in estimates in chat.",
+  "description": "Look up eligible models, get a USD estimate subject to inspection, compare trade-in options, search current inventory and check handoff methods by US ZIP code. The read-only server supports English and Spanish. It does not book appointments, place orders or transfer money.",
+  "author": { "name": "iPhones.LA", "url": "https://iphones.la/" },
+  "homepage": "https://iphones.la/",
+  "tags": ["business", "sales"],
+  "verified": false,
+  "install": {
+    "args": ["iphones-la", "--transport", "http", "https://iphones.la/api/mcp"]
+  }
+}
