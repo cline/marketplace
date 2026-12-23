@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "heyalgo",
+  "type": "mcp",
+  "name": "HeyAlgo",
+  "tagline": "Find B2B buyers with a dated reason to buy, and draft outreach",
+  "description": "Hosted MCP server for B2B sales. Research companies with dated public buying signals, build lead lists, draft email and LinkedIn sequences for review, and sort replies. Signs in through the browser with OAuth; no API key. Needs a HeyAlgo account.",
+  "author": {
+    "name": "HeyAlgo",
+    "url": "https://heyalgo.ai"
+  },
+  "homepage": "https://heyalgo.ai/mcp?utm_source=cline&utm_medium=directory",
+  "repo": "https://github.com/algominds-ai/heyalgo-plugin",
+  "icon": "https://app.heyalgo.ai/icon-512.png",
+  "license": "MIT",
+  "tags": ["sales", "marketing"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["heyalgo", "--transport", "http", "https://app.heyalgo.ai/api/mcp?profile=core"]
+  }
+}
