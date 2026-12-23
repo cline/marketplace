@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "giddh",
+  "type": "mcp",
+  "name": "Giddh",
+  "tagline": "Cloud accounting for invoicing, GST compliance, inventory, banking and financial reporting",
+  "description": "Giddh is an all-in-one cloud accounting and financial management platform designed to simplify business operations for startups, SMEs, enterprises, and accounting professionals.\n\nIt enables businesses to manage their complete accounting workflows, including sales and purchase invoices, ledger entries, expenses, inventory, bank reconciliation, GST compliance, and financial reporting through a centralized platform.\n\nWith Giddh, users can manage multiple companies, branches, warehouses, and currencies while collaborating with unlimited team members through role-based access controls. Its cloud-based infrastructure provides access to financial data across web, desktop, and mobile devices.\n\nKey Capabilities:\nAccounting & Ledgers: Manage accounts, journal entries, transactions, and financial records.\nInvoicing: Create, manage, and share professional invoices through email, SMS, and WhatsApp.\nGST Compliance: Generate GST reports, manage GST invoices, and streamline tax filing.\nInventory Management: Track products, services, stock levels, variants, and warehouses.\nBank Reconciliation: Connect bank accounts and match transactions with accounting records.\nFinancial Reporting: Generate Profit & Loss statements, Balance Sheets, Trial Balances, and other financial reports.\nMulti-Company Management: Manage multiple business entities from a single account.\nMulti-Currency Support: Handle international transactions with automatic currency conversion.\nBusiness Integrations: Connect with platforms such as Shopify to synchronize business and financial data.\nAccess Management: Collaborate with teams using customizable roles and permissions.\nGiddh helps businesses reduce manual accounting work, improve financial visibility, streamline compliance, and make better business decisions through centralized financial management.",
+  "author": {
+    "name": "Walkover",
+    "url": "https://walkover.in/"
+  },
+  "homepage": "https://giddh.com/",
+  "icon": "./icon.png",
+  "tags": [
+    "finance",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "giddh",
+      "--transport",
+      "http",
+      "https://mcp.giddh.com/mcp"
+    ]
+  }
+}
