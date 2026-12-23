@@ -27,7 +27,7 @@
       "npx",
       "--yes",
       "--ignore-scripts",
-      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.0"
+      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.1"
     ],
     "env": [
       {
