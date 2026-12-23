@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "server-noonien",
+  "type": "mcp",
+  "name": "server-noonien",
+  "tagline": "Shared, serverless, conflict-free memory for AI agents across machines",
+  "description": "A drop-in replacement for the official MCP memory server (the same nine tools, plus twelve extension tools: 21 in total). Each node keeps its own append-only shard; the knowledge graph converges conflict-free through a shared folder, an S3-compatible bucket, or peer-to-peer with the bundled nooniend daemon over a VPN or LAN.",
+  "author": { "name": "Sequi Company", "url": "https://sequi.company" },
+  "homepage": "https://github.com/sequico/server-noonien",
+  "repo": "https://github.com/sequico/server-noonien",
+  "icon": "./icon.png",
+  "tags": ["memory", "software"],
+  "license": "MPL-2.0",
+  "verified": false,
+  "install": {
+    "args": ["server-noonien", "--", "npx", "-y", "server-noonien"],
+    "env": [
+      {
+        "name": "NOONIEN_DIR",
+        "required": false,
+        "description": "Directory holding this machine's shards (default ~/.noonien)."
+      },
+      {
+        "name": "NOONIEN_NODE_ID",
+        "required": false,
+        "description": "This node's shard name (default the hostname). Must be unique per machine."
+      }
+    ],
+    "notes": "Set NOONIEN_DIR and NOONIEN_NODE_ID per machine. For peer-to-peer sync with no shared folder, run `npx -y -p server-noonien nooniend` on each machine (NOONIEND_TAILSCALE=true or NOONIEND_PEERS=host:49778)."
+  }
+}
