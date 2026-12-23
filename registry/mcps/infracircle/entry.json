@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "infracircle",
+  "type": "mcp",
+  "name": "infracircle",
+  "tagline": "Find the right bare metal server from Cline",
+  "description": "Compare bare metal and dedicated servers from many providers by price, CPU, RAM, disks, bandwidth and location, and read each provider's ratings. Read-only, no key and no account.",
+  "author": {
+    "name": "infracircle"
+  },
+  "tags": [
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "infracircle",
+      "--transport",
+      "http",
+      "https://infracircle.dev/mcp"
+    ]
+  },
+  "homepage": "https://infracircle.dev/docs/mcp",
+  "repo": "https://github.com/Infracircle/infracircle-mcp",
+  "license": "MIT"
+}
