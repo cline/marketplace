@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "wheelmachine",
+  "type": "mcp",
+  "name": "Wheelmachine",
+  "tagline": "Cloud computers for coding agents",
+  "description": "Create, fork, run, and manage Wheelmachine cloud computers; execute commands, work with files and repositories, and inspect remote desktops. Requires a Wheelmachine account. Cloud machines are metered; review machine creation and other state-changing actions before approving them.",
+  "author": {
+    "name": "Antelligen",
+    "url": "https://wheelmachine.ai"
+  },
+  "homepage": "https://wheelmachine.ai",
+  "repo": "https://github.com/Antelligen/wheelmachine-plugin",
+  "tags": [
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "wheelmachine",
+      "--transport",
+      "http",
+      "https://api.wheelmachine.ai/mcp"
+    ],
+    "notes": "Sign in to Wheelmachine in your browser; see https://docs.wheelmachine.ai/mcp.html for setup."
+  }
+}
