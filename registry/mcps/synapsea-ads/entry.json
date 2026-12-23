@@ -1,0 +1,25 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "synapsea-ads",
+  "type": "mcp",
+  "name": "Synapsea Ads",
+  "tagline": "Read reports from connected advertising accounts",
+  "description": "Review campaign performance, compare advertising channels, and prepare reports from your Synapsea Ads workspace. Sign in with Synapsea ID to grant analytics access.",
+  "author": {
+    "name": "Synapsea"
+  },
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "icon": "./icon.svg",
+  "install": {
+    "args": [
+      "synapsea-ads",
+      "--transport",
+      "http",
+      "https://mcp.ads.synapsea.agency/mcp/analytics"
+    ]
+  },
+  "homepage": "https://ads.synapsea.agency/docs"
+}
