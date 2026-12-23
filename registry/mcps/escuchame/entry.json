@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "escuchame",
+  "type": "mcp",
+  "name": "Escúchame",
+  "tagline": "Spanish listening practice with graded audio clips",
+  "description": "Practice Spanish listening comprehension: CEFR-leveled audio clips (A1–C1), numbers drills and AP/IB/GCSE/DELE-style exam tasks, graded with coaching on the phrase you missed. No account or API key needed.",
+  "author": {
+    "name": "InspectorT Labs"
+  },
+  "tags": [
+    "education"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "escuchame",
+      "--transport",
+      "http",
+      "https://api.escuchame.app/mcp"
+    ]
+  },
+  "homepage": "https://escuchame.app/plugins/",
+  "icon": "https://escuchame.app/brand/logo-512.png"
+}
