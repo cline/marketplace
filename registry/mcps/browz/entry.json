@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "browz",
+  "type": "mcp",
+  "name": "Browz",
+  "tagline": "Saved browser profiles for Cline, each with its own proxy, cookies and sign-ins",
+  "description": "Drives saved browser profiles in the Browz desktop app: open pages, read them, click, type, take screenshots and manage profiles. Needs Node.js 18 or later and the free Browz app open on the same computer. No account or API key for local use.",
+  "author": {
+    "name": "Browz",
+    "url": "https://gobrowz.com/?ref=gh-cline-marketplace"
+  },
+  "homepage": "https://gobrowz.com/?ref=gh-cline-marketplace",
+  "repo": "https://github.com/GoBrowz/browz-mcp",
+  "tags": [
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "browz",
+      "--",
+      "npx",
+      "-y",
+      "@browz/mcp"
+    ]
+  },
+  "icon": "./icon.png"
+}
