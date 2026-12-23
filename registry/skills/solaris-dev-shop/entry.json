@@ -1,0 +1,17 @@
+{
+  "id": "solaris-dev-shop",
+  "type": "skill",
+  "name": "Solaris Dev Shop",
+  "tagline": "61 specialist workflows plus a Chief of Staff, in one plugin",
+  "description": "Solaris Dev Shop is one plugin containing 61 specialist workflows plus a Chief of Staff for AI coding harnesses: software development, code review, testing, DevOps, design, data engineering, security, and business operations. MIT licensed, by Solaris Technologies.",
+  "author": { "name": "Solaris Technologies", "url": "https://solaristek.com" },
+  "homepage": "https://solaristek.com",
+  "repo": "https://github.com/shehryartali/solaris-dev-shop",
+  "tags": ["software", "business", "productivity"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["shehryartali/solaris-dev-shop"]
+  }
+}
