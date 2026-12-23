@@ -1,0 +1,15 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "otobiz",
+  "type": "mcp",
+  "name": "Otobiz",
+  "tagline": "Auto DMs, scheduled posts and one inbox across 15+ platforms",
+  "description": "Agentic social media automation: auto DMs, scheduled posts and one inbox across 15+ platforms. Schedule posts to the accounts you pick, send a link by DM to people who comment your keyword, and answer DMs, comments and Google reviews from one place. Needs an Otobiz account; sign-in is OAuth.",
+  "author": { "name": "Otobiz", "url": "https://otobiz.ai" },
+  "homepage": "https://otobiz.ai/docs/mcp",
+  "icon": "https://mcp.otobiz.ai/icon-512.png",
+  "tags": ["marketing", "productivity"],
+  "verified": false,
+  "featured": false,
+  "install": { "args": ["otobiz", "--transport", "http", "https://mcp.otobiz.ai"] }
+}
