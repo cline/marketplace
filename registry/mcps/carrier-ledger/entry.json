@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "carrier-ledger",
+  "type": "mcp",
+  "name": "Carrier Ledger",
+  "tagline": "FMCSA carrier and freight broker screening, with dataset citations",
+  "description": "Look up U.S. trucking companies and freight brokers in FMCSA public records by USDOT or MC number before you book or pay them. Check operating authority, liability insurance, bonds, and recent suspension or revocation notices - every fact cites its official FMCSA dataset. Hosted read-only remote server (Streamable HTTP); no API key required.",
+  "author": {
+    "name": "Steel Lantern",
+    "url": "https://steellantern.com"
+  },
+  "tags": [
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "carrier-ledger",
+      "--transport",
+      "http",
+      "https://carrierledger.steellantern.com/mcp"
+    ]
+  },
+  "homepage": "https://carrierledger.steellantern.com",
+  "repo": "https://github.com/steel-lantern/carrier-ledger-docs"
+}
