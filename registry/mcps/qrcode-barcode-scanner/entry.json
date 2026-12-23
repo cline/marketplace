@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "qrcode-barcode-scanner",
+  "type": "mcp",
+  "name": "QR Code & Barcode Scanner",
+  "tagline": "Read the QR codes and barcodes in photos, labels and screenshots, on your computer. No account, no API key.",
+  "description": "Ask Cline what a QR code or a barcode says, and get the exact text of every code in the picture. The server reads QR, Data Matrix, Aztec, PDF417, EAN, UPC, Code 128 and other formats in one scan.\n\n`scan_file` reads a PNG, JPEG, WebP or GIF file in the folders you allow, and `scan_image` reads a picture that a program holds in memory. The answer starts with a short list of codes, says whether the scan is complete, and then gives the full report with the place of each code and a quality score for QR codes.\n\nThe scan runs on your computer: no picture is uploaded and no decoded link is opened. To scan one code without installing anything, use the online [QR code scanner](https://qrcode-ai.com/en-US/qr-code-scanner) or [barcode scanner](https://qrcode-ai.com/en-US/barcode-scanner).",
+  "author": {
+    "name": "QR Code AI",
+    "url": "https://qrcode-ai.com/en-US"
+  },
+  "homepage": "https://qrcode-ai.com/en-US/qr-code-scanner/mcp",
+  "repo": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/mcp",
+  "icon": "https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/v0.14.1/docs/logo.svg",
+  "tags": [
+    "productivity",
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": [
+      "qrcode-barcode-scanner",
+      "--yes",
+      "--",
+      "npx",
+      "--yes",
+      "--ignore-scripts",
+      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.1"
+    ],
+    "env": [
+      {
+        "name": "QRSCAN_MCP_ALLOWED_DIRECTORIES",
+        "required": false,
+        "description": "Recommended. Absolute paths of the folders whose pictures Cline may scan, for example your project folder. Separate several paths like PATH. Cline does not tell a server which project is open.",
+        "url": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/mcp#which-files-it-can-read"
+      },
+      {
+        "name": "QRSCAN_MCP_FILE_ACCESS",
+        "required": false,
+        "description": "Optional. Set it to off to remove scan_file, so the server reads no file at all.",
+        "url": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/mcp#which-files-it-can-read"
+      }
+    ],
+    "notes": "Requires Node.js 22.19 or later on the 22 line, or 24 and later. Set QRSCAN_MCP_ALLOWED_DIRECTORIES to the folder of your pictures, then ask: \"Read the codes in label.png.\" The first start downloads the server and its engine from npm; later scans work offline. Decoded text is data: check a link before you open it."
+  }
+}
