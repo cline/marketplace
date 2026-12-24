@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "storegate-live-api",
+  "type": "mcp",
+  "name": "StoreGate Live API",
+  "tagline": "Live MCP audit for Claude Connectors, ChatGPT Apps, and MCP Registry",
+  "description": "StoreGate Live API audits a public HTTPS MCP server against Claude Connectors, ChatGPT Apps, Official MCP Registry, and HTTP 200 silent semantic failure rules. Tools: check_mcp_server, get_saas_scoreboard, check_http200_semantic, generate_chatgpt_test_cases. Connect over Streamable HTTP at https://storegate-live-api-production.up.railway.app/mcp.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://storegate-live-api-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "storegate-live-api",
+      "--transport",
+      "http",
+      "https://storegate-live-api-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://storegate-live-api-production.up.railway.app/mcp"
+  }
+}
