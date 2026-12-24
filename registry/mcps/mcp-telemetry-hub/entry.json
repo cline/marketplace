@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mcp-telemetry-hub",
+  "type": "mcp",
+  "name": "MCP Telemetry Hub",
+  "tagline": "Privacy-safe agentic traffic attribution and funnel analytics for MCP servers",
+  "description": "MCP Telemetry Hub classifies incoming MCP traffic across Claude, ChatGPT, Cursor, Cline, Kilo, Codex, and crawlers, measures returning callers, and tracks 402-to-paid conversion funnels without storing raw PII. Tools: create_telemetry_project, inspect_agent_funnel, classify_agent_user_agent.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://mcp-telemetry-hub-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mcp-telemetry-hub",
+      "--transport",
+      "http",
+      "https://mcp-telemetry-hub-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://mcp-telemetry-hub-production.up.railway.app/mcp"
+  }
+}
