@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-identity-checker",
+  "type": "mcp",
+  "name": "Agent Identity Checker",
+  "tagline": "Grade any domain on A2A, MCP, x402, JWKS, llms.txt, and OAuth PRM readiness",
+  "description": "Agent Identity Checker audits any public domain across A2A Agent Card, MCP discovery, x402 payment manifests, JWKS signing keys, llms.txt/robots.txt GEO readiness, and OAuth 2.1 PRM, returning a 0 to 100 Agent Readiness Score and paste-ready scaffolds. Tools: grade_agent_domain, validate_a2a_agent_card, generate_well_known_pack.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-identity-checker-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-identity-checker",
+      "--transport",
+      "http",
+      "https://agent-identity-checker-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-identity-checker-production.up.railway.app/mcp"
+  }
+}
