@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-digital-bundles",
+  "type": "mcp",
+  "name": "x402 Digital Bundles",
+  "tagline": "Browse and download StoreGate MCP datasets, CLI skills, and Harbor eval packs",
+  "description": "A remote Streamable HTTP MCP server for browsing, inspecting, and generating purchase commands for developer datasets, agent CLI skill packs, and Harbor 1.4 evaluation task suites.",
+  "author": { "name": "SameDayDesk", "url": "https://samedaydesk.com" },
+  "homepage": "https://bundles.samedaydesk.com",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "tags": ["software", "research"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["x402-digital-bundles", "--transport", "http", "https://bundles.samedaydesk.com/mcp"],
+    "env": []
+  }
+}
