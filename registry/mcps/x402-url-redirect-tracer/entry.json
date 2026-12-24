@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-url-redirect-tracer",
+  "type": "mcp",
+  "name": "x402 URL Redirect Tracer",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) hop-by-hop HTTPS redirect, TLS cert, and HSTS tracer",
+  "description": "x402 URL Redirect Tracer traces HTTP/HTTPS redirect chains hop-by-hop with SSRF protection on every hop, reporting status codes, latency, canonical tags, robots meta, TLS certificate expiry, and HSTS status.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-url-redirect-tracer-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-url-redirect-tracer",
+      "--transport",
+      "http",
+      "https://x402-url-redirect-tracer-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-url-redirect-tracer-production.up.railway.app/mcp"
+  }
+}
