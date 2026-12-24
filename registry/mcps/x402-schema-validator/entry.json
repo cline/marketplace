@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-schema-validator",
+  "type": "mcp",
+  "name": "x402 Schema Validator",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) JSON Schema Draft 2020-12 and OpenAPI 3.1 validator",
+  "description": "x402 Schema Validator validates OpenAPI 3.0/3.1 specifications, JSON Schema Draft 2020-12 payloads, and MCP tool schema closure (additionalProperties: false and annotations) with deterministic JSON pointer error paths. Tools: validate_openapi_spec, validate_json_schema_payload, audit_mcp_tools_closure.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-schema-validator-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-schema-validator",
+      "--transport",
+      "http",
+      "https://x402-schema-validator-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-schema-validator-production.up.railway.app/mcp"
+  }
+}
