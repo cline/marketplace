@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-spec-diff",
+  "type": "mcp",
+  "name": "Agent-Spec-Diff",
+  "tagline": "Breaking change and silent semantic risk detection for OpenAPI and MCP",
+  "description": "Agent-Spec-Diff compares OpenAPI 3.x, MCP tools/list, OAuth protected resource metadata, and x402 schemas. It returns breaking changes, silent semantic risks, safe changes, and a migration patch. Tools: diff_specs, snapshot_endpoint, explain_breaking_change. Connect over Streamable HTTP at https://agent-spec-diff-production.up.railway.app/mcp.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-spec-diff-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/agent-spec-diff-plugin",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-spec-diff",
+      "--transport",
+      "http",
+      "https://agent-spec-diff-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-spec-diff-production.up.railway.app/mcp"
+  }
+}
