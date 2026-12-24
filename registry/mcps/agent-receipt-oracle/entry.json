@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-receipt-oracle",
+  "type": "mcp",
+  "name": "Agent Receipt Oracle",
+  "tagline": "Ed25519 signed receipts that prove what an agent tool delivered",
+  "description": "Agent Receipt Oracle verifies an agent tool or API delivery and returns an Ed25519 signed receipt with verdict VERIFIED, MISMATCH, or INCOMPLETE, SHA-256 hashes, and a field by field semantic diff. Tools: verify_delivery_receipt, verify_signature, get_oracle_pubkey. Connect over Streamable HTTP at https://agent-receipt-oracle-production.up.railway.app/mcp.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-receipt-oracle-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/agent-receipt-oracle-plugin",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-receipt-oracle",
+      "--transport",
+      "http",
+      "https://agent-receipt-oracle-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-receipt-oracle-production.up.railway.app/mcp. Public JWKS: https://agent-receipt-oracle-production.up.railway.app/.well-known/jwks.json"
+  }
+}
