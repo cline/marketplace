@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-geo-auditor",
+  "type": "mcp",
+  "name": "x402 GEO Auditor",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) AI search GEO auditor for robots.txt, llms.txt, JSON-LD",
+  "description": "x402 GEO Auditor grades any public HTTPS site on AI crawler access (GPTBot, ClaudeBot, PerplexityBot), /llms.txt quality, /sitemap.xml coverage, JSON-LD structured data, and OpenGraph metadata with paste-ready fixes. Priced at $0.001 Base USDC via x402 v2. Tools: audit_geo_visibility, check_ai_robots_access, generate_geo_fixes.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-geo-auditor-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-geo-auditor",
+      "--transport",
+      "http",
+      "https://x402-geo-auditor-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-geo-auditor-production.up.railway.app/mcp"
+  }
+}
