@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-bench-hub",
+  "type": "mcp",
+  "name": "Agent Semantic Bench Hub",
+  "tagline": "Harbor 1.4 HTTP 200 silent semantic failure benchmark and leaderboard",
+  "description": "Agent Semantic Bench Hub serves Harbor 1.4 tasks that test agents on HTTP 200 silent semantic failures, scores inline submissions deterministically, and publishes a live leaderboard. Tools: list_semantic_bench_tasks, get_semantic_bench_task, score_semantic_submission.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-bench-hub-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/agent-semantic-bench",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-bench-hub",
+      "--transport",
+      "http",
+      "https://agent-bench-hub-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-bench-hub-production.up.railway.app/mcp"
+  }
+}
