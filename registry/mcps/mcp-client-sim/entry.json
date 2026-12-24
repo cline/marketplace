@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mcp-client-sim",
+  "type": "mcp",
+  "name": "MCP Client Sim",
+  "tagline": "Simulate Claude Connectors, ChatGPT Apps, Cursor, and Cline against any MCP URL",
+  "description": "MCP Client Sim probes a public HTTPS MCP server and simulates how Claude Connectors, ChatGPT Apps, Cursor, Cline, and Official MCP Registry validate OAuth 2.1 PRM, DCR, tool annotations, and schemas. Tools: simulate_mcp_clients, diagnose_client_rejection, get_client_requirements.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://mcp-client-sim-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-client-sim-plugin",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mcp-client-sim",
+      "--transport",
+      "http",
+      "https://mcp-client-sim-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://mcp-client-sim-production.up.railway.app/mcp"
+  }
+}
