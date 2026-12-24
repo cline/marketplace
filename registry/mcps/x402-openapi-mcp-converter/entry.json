@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-openapi-mcp-converter",
+  "type": "mcp",
+  "name": "x402 OpenAPI MCP Converter",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) OpenAPI 3.0/3.1 to strict StoreGate MCP tool converter",
+  "description": "x402 OpenAPI MCP Converter turns any OpenAPI 3.0/3.1 JSON specification into StoreGate-compliant MCP tool definitions with strict additionalProperties: false, human-readable titles, boolean annotations, and TypeScript SDK stubs.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-openapi-mcp-converter-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-openapi-mcp-converter",
+      "--transport",
+      "http",
+      "https://x402-openapi-mcp-converter-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-openapi-mcp-converter-production.up.railway.app/mcp"
+  }
+}
