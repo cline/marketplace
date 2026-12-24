@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-settle-ping",
+  "type": "mcp",
+  "name": "x402 Settle Ping",
+  "tagline": "Live x402 Base USDC settlement echo, payment header decoder, and Ed25519 receipt oracle",
+  "description": "x402 Settle Ping verifies x402 v1 and v2 Base USDC payments end-to-end with on-chain settlement latency, EIP-3009 payment header decoding, facilitator health checks, and signed Ed25519 receipts. Tools: decode_x402_header, check_facilitator_health, get_ping_payment_spec.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-settle-ping-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-settle-ping",
+      "--transport",
+      "http",
+      "https://x402-settle-ping-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-settle-ping-production.up.railway.app/mcp"
+  }
+}
