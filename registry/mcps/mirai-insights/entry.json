@@ -1,0 +1,39 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mirai-insights",
+  "type": "mcp",
+  "name": "Tenderbok",
+  "tagline": "Paid SA and Africa public data for agents: tender risk, municipal payment risk. Pay by x402",
+  "description": "Hosted MCP server with 59 tools for South African and African public-sector data, each result cited. 26 paid tools from R1 to R1,490 per call (excl. VAT where applicable): municipal payment risk, tender competition risk (Uganda, Zambia, Scotland, EU TED, World Bank), municipal capex pipeline, climate and water risk, Cape Town geo enrichment and provincial spend pulse. Pay per call with x402 (USDC on Base, no account) or an API key with a prepaid rand wallet topped up by PayFast. 33 free tools need no key: municipal audits and finances, eTenders search, SARB rates, Cape Town parcels and outages. Publisher: Mirai Insights (Pty) Ltd.",
+  "author": {
+    "name": "Tenderbok (Mirai Insights (Pty) Ltd)",
+    "url": "https://data.mirai-insights.com"
+  },
+  "homepage": "https://data.mirai-insights.com",
+  "repo": "https://github.com/mirainsights/sa-public-data",
+  "icon": "./icon.png",
+  "tags": [
+    "data",
+    "finance",
+    "research"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mirai-insights",
+      "--transport",
+      "http",
+      "https://mcp.mirai-insights.com/mcp"
+    ],
+    "env": [
+      {
+        "name": "MIRAI_API_KEY",
+        "required": false,
+        "description": "Optional. Paid tools also accept x402 (USDC on Base) without a key; for the rand wallet reinstall with --header \"X-API-Key: <key>\". Free tools work without it.",
+        "url": "https://data.mirai-insights.com/get-started.html"
+      }
+    ]
+  }
+}
