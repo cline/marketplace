@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-pricing-oracle",
+  "type": "mcp",
+  "name": "Agent Pricing Oracle",
+  "tagline": "Live x402 and paid-agent API market pricing benchmarks and monetization gaps",
+  "description": "Agent Pricing Oracle benchmarks live x402 and MPP paid agent APIs with p25/p50/p75/p90 Base USDC pricing percentiles, protocol adoption rates, and monetization gap detection. Tools: get_x402_market_benchmarks, evaluate_endpoint_pricing, detect_monetization_gaps.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-pricing-oracle-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "data",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-pricing-oracle",
+      "--transport",
+      "http",
+      "https://agent-pricing-oracle-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-pricing-oracle-production.up.railway.app/mcp"
+  }
+}
