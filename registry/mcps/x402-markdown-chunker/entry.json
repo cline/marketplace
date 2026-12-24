@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-markdown-chunker",
+  "type": "mcp",
+  "name": "x402 Markdown Chunker",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) HTML/Markdown cleaner, token counter, and RAG chunker",
+  "description": "x402 Markdown Chunker converts HTML or messy Markdown into clean semantic Markdown, estimates cl100k/o200k token counts, and splits documents into heading-aware overlapping RAG chunks with SHA-256 IDs.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-markdown-chunker-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-markdown-chunker",
+      "--transport",
+      "http",
+      "https://x402-markdown-chunker-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-markdown-chunker-production.up.railway.app/mcp"
+  }
+}
