@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-email-auth",
+  "type": "mcp",
+  "name": "x402 Email Auth Inspector",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) SPF, DKIM, DMARC, MX, and MTA-STS email auth auditor",
+  "description": "x402 Email Auth Inspector audits any domain for SPF lookup limits, DMARC enforcement policy, DKIM selectors, MX records, and MTA-STS, returning a deliverability and anti-spoofing grade with ready-to-publish DNS TXT records. Tools: parse_spf_record, parse_dmarc_record, describe_email_auth_quote.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-email-auth-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-email-auth",
+      "--transport",
+      "http",
+      "https://x402-email-auth-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-email-auth-production.up.railway.app/mcp"
+  }
+}
