@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-robots-sitemap-diff",
+  "type": "mcp",
+  "name": "x402 Robots Sitemap Diff",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) AI crawler robots.txt, sitemap.xml, and llms.txt differ",
+  "description": "x402 Robots Sitemap Diff audits and diffs AI crawler policies (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot), XML sitemaps, and /llms.txt across domains or snapshots.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-robots-sitemap-diff-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-robots-sitemap-diff",
+      "--transport",
+      "http",
+      "https://x402-robots-sitemap-diff-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-robots-sitemap-diff-production.up.railway.app/mcp"
+  }
+}
