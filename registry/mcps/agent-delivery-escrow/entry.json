@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-delivery-escrow",
+  "type": "mcp",
+  "name": "Agent Delivery Escrow",
+  "tagline": "Ed25519 signed delivery contracts and milestone attestations for agent workflows",
+  "description": "Agent Delivery Escrow creates deterministic delivery contract hashes, evaluates delivered payloads against semantic assertions, and issues Ed25519 signed RELEASE, DISPUTE, or PARTIAL milestone receipts. Tools: create_delivery_contract, attest_milestone_delivery, verify_escrow_receipt, get_escrow_pubkey.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-delivery-escrow-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-delivery-escrow",
+      "--transport",
+      "http",
+      "https://agent-delivery-escrow-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-delivery-escrow-production.up.railway.app/mcp"
+  }
+}
