@@ -1,0 +1,18 @@
+{
+	"$schema": "../../../schemas/mcp.schema.json",
+	"id": "sauravel",
+	"type": "mcp",
+	"name": "Sauravel",
+	"tagline": "100,000+ commercial-safe game SFX plus AI sound effects and music",
+	"description": "Sauravel is a remote MCP server for game audio. From inside Cline, search 100,000+ commercial-safe sound effects (CC0 / CC-BY real recordings), generate AI sound effects, ambience and game music, download audio straight into your project, and auto-generate a CREDITS.md attribution file. Search is free and unlimited; a free account includes 20 downloads/month, with paid plans for more downloads and AI generation credits. Connects over Streamable HTTP with OAuth browser sign-in — no local server or API key required.",
+	"author": { "name": "Sauravel", "url": "https://sauravel.com" },
+	"homepage": "https://sauravel.com",
+	"repo": "https://github.com/sauravel/sauravel-mcp",
+	"icon": "./icon.png",
+	"tags": ["creative", "software"],
+	"verified": false,
+	"install": {
+		"args": ["sauravel", "--transport", "http", "https://api.sauravel.com/mcp"],
+		"notes": "On first use, Cline opens a browser window to sign in to Sauravel via OAuth. No API key is needed."
+	}
+}
