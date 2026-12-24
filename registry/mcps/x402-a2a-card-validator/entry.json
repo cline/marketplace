@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-a2a-card-validator",
+  "type": "mcp",
+  "name": "x402 A2A Card Validator",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) A2A agent-card.json, Open Agentic Web, and MCP validator",
+  "description": "x402 A2A Card Validator grades Google A2A /.well-known/agent-card.json, Open Agentic Web /agent-manifest.json and *.network.json, and /.well-known/mcp.json with a 0-100 interoperability score and RFC 6902 JSON Patch fixes.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-a2a-card-validator-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-a2a-card-validator",
+      "--transport",
+      "http",
+      "https://x402-a2a-card-validator-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-a2a-card-validator-production.up.railway.app/mcp"
+  }
+}
