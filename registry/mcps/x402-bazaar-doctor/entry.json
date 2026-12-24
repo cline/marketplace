@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-bazaar-doctor",
+  "type": "mcp",
+  "name": "x402 Bazaar Doctor",
+  "tagline": "Audit live x402 paid APIs for PayAI and CDP Bazaar listing defects",
+  "description": "x402 Bazaar Doctor inspects live HTTP 402 endpoints against x402 v1 and v2 wire specs, PayAI Bazaar listing status, stale quotes, placeholder wallets, and Bazaar discovery metadata. Tools: diagnose_x402_endpoint, check_bazaar_listing, generate_bazaar_metadata.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-bazaar-doctor-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-bazaar-doctor",
+      "--transport",
+      "http",
+      "https://x402-bazaar-doctor-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-bazaar-doctor-production.up.railway.app/mcp"
+  }
+}
