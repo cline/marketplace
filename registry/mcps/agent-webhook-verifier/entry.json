@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-webhook-verifier",
+  "type": "mcp",
+  "name": "Agent Webhook Verifier",
+  "tagline": "Verify Stripe, GitHub, x402, and Ed25519 webhooks with signed audit proofs",
+  "description": "Agent Webhook Verifier validates Stripe HMAC-SHA256, GitHub X-Hub-Signature-256, x402 payment envelopes, and Ed25519 webhooks, checks replay windows and decimal mismatches, and returns signed Ed25519 audit receipts. Tools: verify_webhook_signature, check_webhook_replay_safety, get_verifier_jwks.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-webhook-verifier-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-webhook-verifier",
+      "--transport",
+      "http",
+      "https://agent-webhook-verifier-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-webhook-verifier-production.up.railway.app/mcp"
+  }
+}
