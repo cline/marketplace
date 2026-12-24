@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-weather-pulse",
+  "type": "mcp",
+  "name": "x402 Weather Pulse",
+  "tagline": "Live global weather forecasts, current conditions, and geocoding via Open-Meteo",
+  "description": "x402 Weather Pulse delivers live global current conditions, 1 to 14 day structured daily weather forecasts, and city-to-coordinate geocoding over Streamable HTTP MCP and x402 Base USDC. Tools: get_weather_forecast, geocode_location.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-weather-pulse-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "data",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-weather-pulse",
+      "--transport",
+      "http",
+      "https://x402-weather-pulse-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-weather-pulse-production.up.railway.app/mcp"
+  }
+}
