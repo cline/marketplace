@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-token-verdict",
+  "type": "mcp",
+  "name": "x402 Token Verdict",
+  "tagline": "Pay-per-call ($0.001 Base USDC) Base, Ethereum, and Solana token safety verdicts",
+  "description": "x402 Token Verdict combines live DexScreener liquidity and volume telemetry with public Base and Ethereum JSON-RPC bytecode and ERC-20 metadata checks to return GREEN/YELLOW/RED token safety verdicts over Streamable HTTP MCP and x402 v2. Tools: get_token_verdict, search_dex_pairs, check_evm_contract_bytecode.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-token-verdict-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "data",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-token-verdict",
+      "--transport",
+      "http",
+      "https://x402-token-verdict-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-token-verdict-production.up.railway.app/mcp"
+  }
+}
