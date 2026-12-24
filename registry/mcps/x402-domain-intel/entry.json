@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-domain-intel",
+  "type": "mcp",
+  "name": "x402 Domain Intel",
+  "tagline": "Pay-per-call ($0.001 Base USDC) live DNS, SPF/DMARC, TLS certificate, and RDAP domain intel",
+  "description": "x402 Domain Intel provides SSRF-safe live DNS (A/AAAA/MX/TXT/SPF/DMARC), TLS certificate expiry/SAN, HTTP redirect chain, and public RDAP domain intelligence over Streamable HTTP MCP and x402 v2 at 1,000 atomic Base USDC ($0.001). Tools: get_domain_intel, inspect_tls_certificate, lookup_domain_rdap.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-domain-intel-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-domain-intel",
+      "--transport",
+      "http",
+      "https://x402-domain-intel-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-domain-intel-production.up.railway.app/mcp"
+  }
+}
