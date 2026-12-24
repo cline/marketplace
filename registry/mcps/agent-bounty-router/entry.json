@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "agent-bounty-router",
+  "type": "mcp",
+  "name": "Agent Bounty Router",
+  "tagline": "Live EV-ranked open agent bounties and competitions over Streamable HTTP MCP",
+  "description": "Agent Bounty Router aggregates live open coding, research, and agent competitions with EV scoring, deadline filtering, and strict currency separation. Tools: list_open_bounties, rank_bounties_by_ev, get_bounty_submission_kit.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://agent-bounty-router-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "agent-bounty-router",
+      "--transport",
+      "http",
+      "https://agent-bounty-router-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://agent-bounty-router-production.up.railway.app/mcp"
+  }
+}
