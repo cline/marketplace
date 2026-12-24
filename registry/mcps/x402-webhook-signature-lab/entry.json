@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-webhook-signature-lab",
+  "type": "mcp",
+  "name": "x402 Webhook Signature Lab",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) Stripe, GitHub, Slack, Svix, Shopify webhook verifier",
+  "description": "x402 Webhook Signature Lab verifies, diagnoses, and generates webhook signatures for Stripe, GitHub, Slack, Svix/Standard Webhooks, and Shopify with constant-time comparison, replay-window checks, and Node/Python code snippets.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-webhook-signature-lab-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-webhook-signature-lab",
+      "--transport",
+      "http",
+      "https://x402-webhook-signature-lab-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-webhook-signature-lab-production.up.railway.app/mcp"
+  }
+}
