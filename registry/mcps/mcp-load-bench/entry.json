@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mcp-load-bench",
+  "type": "mcp",
+  "name": "MCP Load Bench",
+  "tagline": "Benchmark remote MCP servers for p50/p95/p99 latency, SSE stability, and A-F grades",
+  "description": "MCP Load Bench measures initialize, tools/list, and tools/call p50/p95/p99 latency, SSE stability, and cold-start overhead on any public HTTPS MCP server, returning A to F grades and live SVG badges. Tools: benchmark_mcp_server, compare_two_mcp_servers, get_latency_leaderboard.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://mcp-load-bench-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mcp-load-bench",
+      "--transport",
+      "http",
+      "https://mcp-load-bench-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://mcp-load-bench-production.up.railway.app/mcp"
+  }
+}
