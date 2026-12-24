@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "memoryrouter",
+  "type": "mcp",
+  "name": "MemoryRouter",
+  "tagline": "One memory for every AI, kept across Cline and every other AI you use",
+  "description": "Switch AIs without starting over. MemoryRouter gives Cline, Claude, ChatGPT, Muse, Grok Bot and every other AI one memory that belongs to you. Connect the AIs you use and take your story with you.\n\nTell ChatGPT, \"Remember that Dad wants one night on a sleeper train in Italy.\" Later, open Claude and ask, \"What was the one thing Dad wanted to do on our trip?\" The sleeper train. You never had to tell Claude.\n\nYour writing voice can travel the same way. So can the decision you made in Muse or the project brief you want Cline to build from. Pick the AI for what you want to do next, not for what you've already told it.\n\nMemoryRouter is a hosted remote MCP server with OAuth, so there is no API key and no local process. Connect it in Cline, approve the vault you want to share, and store or recall a memory from any AI you connect next.\n\nInstall MemoryRouter and connect your first two AIs. What's the first thing you want them both to remember?",
+  "author": {
+    "name": "MemoryRouter",
+    "url": "https://memoryrouter.ai"
+  },
+  "homepage": "https://memoryrouter.ai",
+  "repo": "https://github.com/John-Rood/memoryrouter-sdk",
+  "icon": "https://memoryrouter.ai/logo-512.png",
+  "tags": ["memory", "productivity"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["memoryrouter", "--transport", "http", "https://mcp.memoryrouter.ai/mcp"],
+    "notes": "Cline opens browser OAuth after install. Sign in, pick one MemoryRouter vault, approve the scopes, then ask Cline to run memory_status to confirm the vault it reads."
+  }
+}
