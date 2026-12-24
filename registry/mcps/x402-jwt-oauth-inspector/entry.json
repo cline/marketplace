@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-jwt-oauth-inspector",
+  "type": "mcp",
+  "name": "x402 JWT OAuth Inspector",
+  "tagline": "Pay-per-call ($0.001 Base USDC x402) OAuth 2.1 RFC 9728 PRM, OIDC, and JWKS security auditor",
+  "description": "x402 JWT OAuth Inspector audits OAuth 2.1 Protected Resource Metadata (RFC 9728), Authorization Server metadata (RFC 8414), PKCE S256 support, and JWKS endpoints with A-F conformance grades and remediation JSON.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-jwt-oauth-inspector-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-jwt-oauth-inspector",
+      "--transport",
+      "http",
+      "https://x402-jwt-oauth-inspector-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-jwt-oauth-inspector-production.up.railway.app/mcp"
+  }
+}
