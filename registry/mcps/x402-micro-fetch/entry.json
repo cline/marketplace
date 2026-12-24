@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-micro-fetch",
+  "type": "mcp",
+  "name": "x402 Micro Fetch",
+  "tagline": "Pay-per-call ($0.001 Base USDC) clean Markdown read, web extract, search, and EVM RPC",
+  "description": "x402 Micro Fetch provides SSRF-safe URL-to-Markdown conversion, structured JSON extraction, multi-source public web search, and multi-chain EVM block/gas reads over Streamable HTTP MCP and x402 v2 at 1,000 atomic Base USDC ($0.001). Tools: read_public_markdown, extract_structured_page, search_public_web, read_evm_block_number.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-micro-fetch-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-micro-fetch",
+      "--transport",
+      "http",
+      "https://x402-micro-fetch-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-micro-fetch-production.up.railway.app/mcp"
+  }
+}
