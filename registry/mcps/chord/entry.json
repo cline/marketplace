@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "chord",
+  "type": "mcp",
+  "name": "Chord",
+  "tagline": "Hosted MCP server: DEX swap quotes, unsigned swap transactions, token checks and on-chain market data. No key for data.",
+  "description": "A hosted MCP server over Streamable HTTP with 17 tools. Data and quotes need no API key (about 60 requests a minute); only `chord_ask` needs one. `chord_quote` and `chord_swap_tx` return the best DEX route Chord finds on an EVM chain and the unsigned transaction, with the approval and a simulation run as the taker wallet. `chord_check` looks at a token before a buy: whether it can be sold, what its owner can still do, and whether its volume is real. `chord_overview`, `chord_tokens`, `chord_search`, `chord_token`, `chord_trades`, `chord_candles`, `chord_balances`, `chord_wallet`, `chord_wallet_trades`, `chord_smart_money` and `chord_holders` read market data from Chord's own index of on-chain trades. `chord_chains` and `chord_status` say what each chain supports and how fresh its data is. `chord_ask` puts a question to Chord's analyst in plain language. Nothing is signed or sent by the server: the user approves each trade in their own wallet.",
+  "author": { "name": "Chord", "url": "https://getchord.xyz" },
+  "homepage": "https://getchord.xyz/docs/agents/mcp/",
+  "repo": "https://github.com/getchordlabs/chord",
+  "icon": "./icon.png",
+  "tags": ["finance", "data"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["chord", "--transport", "http", "https://api.getchord.xyz/v1/mcp"]
+  }
+}
