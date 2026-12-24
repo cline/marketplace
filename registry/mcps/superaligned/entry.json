@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "superaligned",
+  "type": "mcp",
+  "name": "Superaligned",
+  "tagline": "One memory for Cline and your other AI tools",
+  "description": "Cline remembers your decisions, preferences and how things are done, and finds them again in later sessions. Claude Code, Codex, Cursor and other tools share the same memory. When something changes you correct it, and the old version stays in the history.\n\nThis entry connects to Superaligned Personal Cloud, which is a paid plan. Superaligned is also open source and runs on your own computer for free, see the [install steps](https://github.com/superaligned-to/superaligned#install).",
+  "author": {
+    "name": "Superaligned",
+    "url": "https://superaligned.to"
+  },
+  "homepage": "https://superaligned.to",
+  "repo": "https://github.com/superaligned-to/superaligned",
+  "icon": "./icon.svg",
+  "tags": [
+    "memory",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "superaligned",
+      "--transport",
+      "http",
+      "https://app.superaligned.to/mcp"
+    ],
+    "notes": "Choose OAuth when Cline asks how to sign in, leave the client ID empty, and allow access in the browser."
+  }
+}
