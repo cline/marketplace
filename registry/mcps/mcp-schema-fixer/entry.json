@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mcp-schema-fixer",
+  "type": "mcp",
+  "name": "MCP Schema Fixer",
+  "tagline": "Auto-repair MCP tool schemas, annotations, OAuth PRM slashes, and prompt hazards",
+  "description": "MCP Schema Fixer automatically repairs failing tools/list JSON schemas (adding additionalProperties: false, titles, and boolean annotations), strips OAuth 2.1 PRM trailing slashes, and neutralizes prompt-steering hazards with unified diffs. Tools: fix_mcp_tool_schemas, fix_oauth_prm_metadata, neutralize_tool_descriptions.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://mcp-schema-fixer-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mcp-schema-fixer",
+      "--transport",
+      "http",
+      "https://mcp-schema-fixer-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://mcp-schema-fixer-production.up.railway.app/mcp"
+  }
+}
