@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "x402-ephemeral-drop",
+  "type": "mcp",
+  "name": "x402 Ephemeral Drop",
+  "tagline": "Pay-per-call ($0.001 Base USDC) ephemeral artifact upload with SHA-256 and Ed25519 receipts",
+  "description": "x402 Ephemeral Drop stores JSON, text, or base64 artifacts up to 256 KB for 24 hours at 1,000 atomic Base USDC ($0.001) and returns a public retrieval URL, SHA-256 digest, and Ed25519 JWKS-verifiable receipt. Tools: quote_ephemeral_upload, inspect_artifact_receipt, verify_artifact_signature.",
+  "author": {
+    "name": "SameDayDesk",
+    "url": "https://samedaydesk.com"
+  },
+  "homepage": "https://x402-ephemeral-drop-production.up.railway.app",
+  "repo": "https://github.com/epistemedeus/mcp-store-gate",
+  "icon": "./icon.svg",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "x402-ephemeral-drop",
+      "--transport",
+      "http",
+      "https://x402-ephemeral-drop-production.up.railway.app/mcp"
+    ],
+    "notes": "Streamable HTTP endpoint: https://x402-ephemeral-drop-production.up.railway.app/mcp"
+  }
+}
