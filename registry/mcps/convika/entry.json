@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "Convika",
   "tagline": "Publish AI-made landing pages on your own domain, with a signup form and visitor stats",
-  "description": "Hosted landing page service. Cline writes the page and saves it to Convika, which returns a private preview link and publishes the page only when you ask, at your-page.convika.com or on your own domain. A page can carry a signup form that keeps every entry, and Cline can read visits, traffic sources, UTM campaigns, button clicks, and signups back to you. Each save is a new version, so a rollback is one call. The server has 37 tools. You can also upload an HTML file or generate a page in the Convika dashboard. Sign-in is OAuth in the browser, with no API key. Free plan: $0, no credit card, 10 pages, 10,000 pageviews a month, 50 form entries a month, and 1 custom domain (a subdomain such as www). Pro is $12 a month.",
+  "description": "Cline sends your HTML to Convika, which returns a private preview link. Publish on request at a convika.page address or on your own domain. Cline can read visits, traffic sources, button clicks and form entries. Sign in through your browser with OAuth. Free includes 10 live pages, 3 custom domains, 10 tracked links per page and 10,000 monthly page views. Across all forms, view and export 200 entries and receive up to 50 individual email notifications per UTC month. Direct HTML code saves through MCP accept 2 MB per page. Dashboard uploads accept 10 MB per HTML page. Free pages are public and display the Convika bar. No credit card is required.",
   "author": {
     "name": "Convika",
     "url": "https://convika.com"
