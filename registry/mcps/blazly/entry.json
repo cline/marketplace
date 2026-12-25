@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "blazly",
+  "type": "mcp",
+  "name": "Blazly",
+  "tagline": "SEO, GEO and AI visibility agents",
+  "description": "Hosted MCP server for Blazly's SEO, GEO and AI visibility agents: site audits, keyword research, AI visibility in Google AI Overview, ChatGPT, Claude, Gemini and Grok, blog writing and publishing. Needs a Blazly API key (Basic plan or above).",
+  "author": {
+    "name": "Blazly"
+  },
+  "tags": [
+    "marketing",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "blazly",
+      "--transport",
+      "http",
+      "https://app.blazly.ai/mcp",
+      "--header",
+      "Authorization: Bearer <token>"
+    ],
+    "env": [
+      {
+        "name": "BLAZLY_API_KEY",
+        "required": true,
+        "description": "Blazly API key for the project, created under Connect AI tools.",
+        "url": "https://docs.blazly.ai/docs/blazly/connect-ai"
+      }
+    ]
+  },
+  "homepage": "https://www.blazly.ai",
+  "repo": "https://github.com/Blazly/Blazly-cursor-plugin"
+}
