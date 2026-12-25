@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "id": "synter",
+  "type": "plugin",
+  "name": "Synter",
+  "tagline": "Synter hosted MCP server (30+ ad platforms + analytics/CRMs) plus 33 paid-media skills",
+  "description": "Registers Synter's official hosted Streamable HTTP MCP server and bundles 33 paid-media and analytics skills in one install: cross-channel reporting, attribution, pixel/CAPI audits, wasted spend, creative fatigue, campaign planning, launch preflight, and LLM visibility audits across 30+ ad platforms, GA4, Search Console, PostHog, Mixpanel, and CRMs. New campaigns start paused and spend changes require explicit approval. Browser OAuth sign-in; no API key required.",
+  "author": {
+    "name": "Synter",
+    "url": "https://synterai.com"
+  },
+  "homepage": "https://github.com/Synter-Media-AI/synter-cline",
+  "repo": "https://github.com/Synter-Media-AI/synter-cline",
+  "icon": "./icon.png",
+  "tags": [
+    "marketing",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "https://github.com/Synter-Media-AI/synter-cline"
+    ],
+    "notes": "Cline opens Synter's browser OAuth sign-in on first connect. Connect ad accounts at https://synterai.com/settings/credentials."
+  }
+}
