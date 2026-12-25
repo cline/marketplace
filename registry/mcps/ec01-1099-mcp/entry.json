@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "ec01-1099-mcp",
+  "type": "mcp",
+  "name": "1099 IRIS 2026 & PFML 2027 Preflight (ec01-1099-mcp)",
+  "tagline": "Offline TY 2026 51-jurisdiction 1099-NEC/IRIS thresholds, backup-withholding flags & 2027 PFML math.",
+  "description": "Deterministic offline software for TY 2026 Form 1099-NEC 51-jurisdiction (50 states + DC) reporting thresholds, IRS IRIS 10-return aggregate electronic filing readiness, CF/SF dead-zone detection, Missouri Rev. Stat. 143.591 checks, IRC section 3406 backup-withholding screening via de-identified TIN-status enums, and 2027 state Paid Family and Medical Leave (PFML) wage-cap/share arithmetic (including Minnesota $192,000 cap). Thirteen tools and 1-3 record previews run free offline via `uvx ec01-1099-mcp==1.2.0`; never pass raw SSNs or full TINs. Deterministic offline developer software only; not legal, tax, accounting, or medical advice.",
+  "author": {
+    "name": "GodParticle",
+    "url": "https://github.com/GodParticle72774"
+  },
+  "homepage": "https://godparticle72774.github.io/playgrounds/ec01/",
+  "repo": "https://github.com/GodParticle72774/ec01-1099-mcp",
+  "icon": "./icon.svg",
+  "tags": [
+    "finance",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "ec01-1099-mcp",
+      "--",
+      "uvx",
+      "ec01-1099-mcp==1.2.0",
+      "--transport",
+      "stdio"
+    ],
+    "env": [
+      {
+        "name": "EC01_1099_LICENSE_KEY",
+        "required": false,
+        "description": "Optional IRIS- license key for Pro nec_audit_batch (13 lookup/PFML tools and 1-3 record previews run free offline).",
+        "url": "https://buy.polar.sh/polar_cl_gsz9TMlxqXOV3wIUFpUNJKu8BcwPqm9dpYkft0GjCxO"
+      },
+      {
+        "name": "GODPARTICLE_API_KEY",
+        "required": false,
+        "description": "Optional GPAPI- universal metered credits fallback for --online batch tools.",
+        "url": "https://buy.polar.sh/polar_cl_zbL53gEC4vHoRGPMyZHFSsbfxhgFCxMXbfyaP4KY2Hv"
+      }
+    ],
+    "notes": "De-identified surrogate IDs and tin_status enums only; never pass raw SSNs, full TINs, or unmasked names. 13 tools run free offline."
+  }
+}
