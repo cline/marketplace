@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "poly-glot-ai-workspace",
+  "type": "mcp",
+  "name": "Poly-Glot AI Workspace",
+  "tagline": "Build multilingual prompts and prepare comparisons across AI services.",
+  "description": "15 hosted MCP tools for 2,075 prompt templates, 38 languages, eight built-in AI destinations, custom model adapters and language/audio utilities. Build prompts and prepare manual comparisons; the built-in AI providers are not called automatically. Protected actions require a verified active Apple Pro subscription, including an eligible three-day introductory trial that renews unless canceled. No continuing free Sends.",
+  "author": {
+    "name": "Poly-Glot AI Workspace"
+  },
+  "homepage": "https://hmoses.github.io/poly-glot-site/mcp-integrations.html",
+  "tags": [
+    "productivity",
+    "software",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "poly-glot-ai-workspace",
+      "--transport",
+      "http",
+      "https://br-steep-leaf-ae2o29qz-mcp.compute.c-2.us-east-2.aws.neon.tech/mcp"
+    ],
+    "notes": "Connect using OAuth for protected account access; link an existing eligible Apple subscription rather than purchasing twice. The built-in comparison tool prepares manual provider destinations."
+  }
+}
