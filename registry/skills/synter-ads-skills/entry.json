@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "synter-ads-skills",
+  "type": "skill",
+  "name": "Synter Ads & Analytics Skills",
+  "tagline": "33 paid-media and attribution skills for Google, Meta, LinkedIn, Reddit, TikTok, CTV, GA4, and CRMs",
+  "description": "33 production-tested Agent Skills for Synter's hosted MCP server: cross-channel reporting, executive briefs, attribution, ROAS modeling, pixel and CAPI auditing, conversion tracking, account structure audits, geo integrity, creative fatigue, negative keywords, audience strategy, media planning, approval-gated launch, and AI search visibility audits.",
+  "author": {
+    "name": "Synter",
+    "url": "https://synterai.com"
+  },
+  "homepage": "https://github.com/Synter-Media-AI/synter-cline#skills",
+  "repo": "https://github.com/Synter-Media-AI/synter-cline",
+  "icon": "./icon.png",
+  "tags": [
+    "marketing",
+    "business"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "Synter-Media-AI/synter-cline"
+    ]
+  }
+}
