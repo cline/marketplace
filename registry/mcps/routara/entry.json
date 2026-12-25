@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "routara",
+  "type": "mcp",
+  "name": "Routara",
+  "tagline": "Discover model IDs, send a chat request, and generate images or videos from Cline.",
+  "description": "Use one Routara key to list models, send a prompt to a selected model, generate an image, start a video job, or check a job's status. The server runs locally over stdio. Tool calls send the supplied inputs to the Routara API. Generation may consume credits. Cline keeps its own model provider settings.",
+  "author": {
+    "name": "Routara",
+    "url": "https://routara.ai"
+  },
+  "homepage": "https://routara.ai/mcp?client=cline",
+  "repo": "https://github.com/36412749-collab/routara-mcp",
+  "icon": "./icon.png",
+  "tags": [
+    "software",
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "routara",
+      "--",
+      "npx",
+      "-y",
+      "routara-mcp@1.0.2"
+    ],
+    "env": [
+      {
+        "name": "ROUTARA_API_KEY",
+        "required": true,
+        "description": "Routara API key for tool calls. Set it in the local server environment.",
+        "url": "https://routara.ai/mcp?client=cline"
+      }
+    ],
+    "notes": "Requires Node.js 18+ and npx. Start with routara_list_models to check access without generating content. Keep approval enabled for generation tools."
+  }
+}
