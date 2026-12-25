@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "domains-fun-public",
+  "type": "mcp",
+  "name": "domains.fun Public Research",
+  "tagline": "Estimate a domain, explore potential buyers and search public listings.",
+  "description": "Research a name for a project or a domain you already own. See a USD range with confidence and available references, compare potential uses, or search domains.fun listings by name and topic. This free, read-only server needs no account. It has no access to private portfolios and cannot send offers. Estimates and ideas do not establish buyer interest.",
+  "author": {
+    "name": "domains.fun",
+    "url": "https://domains.fun/about"
+  },
+  "homepage": "https://domains.fun/developers#public-mcp",
+  "repo": "https://github.com/markeljan/domains-fun-research",
+  "icon": "https://domains.fun/icon.png",
+  "tags": [
+    "research",
+    "business",
+    "sales"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "domains-fun-public",
+      "--transport",
+      "http",
+      "https://public.domains.fun/mcp"
+    ]
+  }
+}
