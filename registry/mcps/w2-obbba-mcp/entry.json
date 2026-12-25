@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "w2-obbba-mcp",
+  "type": "mcp",
+  "name": "TY 2026 W-2 OBBBA Audit Suite (w2-obbba-mcp)",
+  "tagline": "Offline validator for 2026 Forms W-2/W-3 Box 12 Code TT/TP/TA and TD 10044 Box 14b TTOC codes.",
+  "description": "Zero-egress deterministic Decimal validator for 2026 IRS Forms W-2 and W-3 under Public Law 119-21 (OBBBA) and TD 10044 (91 FR 19026). Computes weekly FLSA half-time overtime premiums (Box 12 Code TT), searches all 71 TD 10044 Treasury Tipped Occupation Codes plus 000 (Box 14b), validates voluntary tip deductions (Code TP) and employer contribution ceilings (Code TA), and checks single de-identified W-2 records free offline via `uvx w2-obbba-mcp==1.0.1`. Multi-employee CSV batch audits and Form W-3 variance workpapers unlock via optional license keys or metered credits. Deterministic offline developer software only; not legal, tax, accounting, or medical advice.",
+  "author": {
+    "name": "GodParticle",
+    "url": "https://github.com/GodParticle72774"
+  },
+  "homepage": "https://godparticle72774.github.io/",
+  "repo": "https://github.com/GodParticle72774/w2-obbba-mcp",
+  "icon": "./icon.svg",
+  "tags": [
+    "finance",
+    "business"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "w2-obbba-mcp",
+      "--",
+      "uvx",
+      "w2-obbba-mcp==1.0.1",
+      "--transport",
+      "stdio"
+    ],
+    "env": [
+      {
+        "name": "W2_OBBBA_LICENSE_KEY",
+        "required": false,
+        "description": "Optional W2- license key for Pro batch CSV audits and W-3 reconciliation workpapers (5 core tools run free offline).",
+        "url": "https://buy.polar.sh/polar_cl_OKqtpKZTQT5T0zOWenEMhztfdBYkpKKdfVqDt41tbuN"
+      },
+      {
+        "name": "GODPARTICLE_API_KEY",
+        "required": false,
+        "description": "Optional GPAPI- universal metered credits fallback for --online batch tools.",
+        "url": "https://buy.polar.sh/polar_cl_zbL53gEC4vHoRGPMyZHFSsbfxhgFCxMXbfyaP4KY2Hv"
+      }
+    ],
+    "notes": "Accepts de-identified payroll records (surrogate employee_id only; never raw SSNs or unmasked names). Five single-record and lookup tools run free offline."
+  }
+}

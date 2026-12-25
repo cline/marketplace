@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "cert-airlock-100",
+  "type": "mcp",
+  "name": "CertAirlock-100 SC-081v3 TLS Auditor",
+  "tagline": "Offline X.509, PFX/JKS, K8s cert-manager, Terraform & ACME preflight auditor for the SC-081v3 100-day TLS cliff.",
+  "description": "Deterministic offline X.509, .PFX/.P12/.JKS, Kubernetes cert-manager/Ingress, Terraform HCL, ACME timer, CT-log snapshot, and BIMI Tiny-PS SVG auditor built on gp-agent-chassis. Evaluates certificate lifetimes and DCV reuse windows against CA/B Forum Ballot SC-081v3 milestones (200-day, 100-day March 15, 2027, and 47-day March 15, 2029) without exporting or retaining private keys. Seven single-artifact checks run free offline via `uvx cert-airlock-100==1.0.0`; batch fleet audits and SARIF v2.1.0 inventory exports unlock via optional license keys or metered credits.",
+  "author": {
+    "name": "GodParticle",
+    "url": "https://github.com/GodParticle72774"
+  },
+  "homepage": "https://godparticle72774.github.io/playgrounds/cert-airlock-100/",
+  "repo": "https://github.com/GodParticle72774/cert-airlock-100",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cert-airlock-100",
+      "--",
+      "uvx",
+      "cert-airlock-100==1.0.0",
+      "--transport",
+      "stdio"
+    ],
+    "env": [
+      {
+        "name": "CERT_AIRLOCK_LICENSE_KEY",
+        "required": false,
+        "description": "Optional CERT- license key for Pro/Team/Org fleet batch audits and SARIF/CSV exports (7 core tools run free offline with no key).",
+        "url": "https://buy.polar.sh/polar_cl_KQGTQ8JO2nPjREZ4B990bMPeLZgVdDIQl71243HQw10"
+      },
+      {
+        "name": "GODPARTICLE_API_KEY",
+        "required": false,
+        "description": "Optional GPAPI- universal metered credits fallback for --online batch tools.",
+        "url": "https://buy.polar.sh/polar_cl_zbL53gEC4vHoRGPMyZHFSsbfxhgFCxMXbfyaP4KY2Hv"
+      }
+    ],
+    "notes": "Runs 7 single-artifact and preview checks completely offline with zero credentials. Requires uv (uvx) installed on PATH."
+  }
+}
