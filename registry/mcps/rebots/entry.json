@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "rebots",
+  "type": "mcp",
+  "name": "Re:bots",
+  "tagline": "One inbox for everything your agents are waiting on",
+  "description": "Re:bots is the inbox where your agents file what they need from you. Each question, decision, approval or to-do becomes its own item, so nothing gets lost in a long chat message. You answer in the chat or in Re:bots, on the web, desktop or phone, and the agent picks the answer up. The questions and the context your agent writes are stored on rebots.app, in your account. Remote server with OAuth sign-in and no API key.",
+  "author": { "name": "Re:bots", "url": "https://rebots.app" },
+  "homepage": "https://rebots.app",
+  "repo": "https://github.com/AlexDemzz/rebots",
+  "icon": "./icon.svg",
+  "tags": ["productivity"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["rebots", "--transport", "http", "https://rebots.app/mcp"],
+    "notes": "Sign in after installing: choose Authenticate on the server's row, or Authorize OAuth in `cline mcp`. To also add the skill that tells Cline when to use Re:bots, run `cline skill install AlexDemzz/rebots-plugin --skill rebots`."
+  }
+}
