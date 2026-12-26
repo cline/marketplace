@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "class-action-hero",
+  "type": "mcp",
+  "name": "Class Action Hero",
+  "tagline": "Open U.S. class action settlements: deadlines, eligibility, claim kits, and payout status",
+  "description": "Free, read-only MCP server for the Class Action Hero open dataset of U.S. class action settlements. Search open settlements, list claims closing soon, get claim kits with proof requirements and official claim URLs, verify whether a settlement site is legitimate, check breach exposure, match a situation to settlements you may qualify for, and see whether closed settlements have started paying. Hosted and keyless: no account or API key required. Data is published by Class Action Hero under CC BY 4.0 and refreshed several times a day. Contact: press@classactionhero.app.",
+  "author": {
+    "name": "Class Action Hero",
+    "url": "https://classactionhero.app/"
+  },
+  "tags": [
+    "data",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "class-action-hero",
+      "--transport",
+      "http",
+      "https://mcp.classactionhero.app/mcp"
+    ],
+    "notes": "Nothing to install and nothing to configure: the server is hosted and the free tools need no API key. After installing, try: \"Which class action settlements close in the next 30 days?\" or \"Is there a settlement for the Equifax data breach?\""
+  },
+  "homepage": "https://classactionhero.app/",
+  "repo": "https://github.com/classactionhero/mcp-server",
+  "icon": "./icon.png"
+}
