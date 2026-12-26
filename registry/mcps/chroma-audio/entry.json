@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "chroma-audio",
+  "type": "mcp",
+  "name": "Chroma Audio Suite",
+  "tagline": "Search 38 native VST3/AU audio plugins, build DAW chains, and check $0/$5/$15 tiers",
+  "description": "Public read-only 8-tool MCP server for Chroma Audio: search 38 native C++ Win64 VST3/VST2 and Universal macOS AU/VST3 studio plugins, build tailored mixing and mastering signal chains, compare single plugin costs against the $5 Indie Mix Pack and $15 flat lifetime suite, fetch zero-signup downloads for 5 permanently free plugins plus Chroma Pocket, and verify published SHA-256 checksums and Steinberg VST 3.8.1 validator proofs. Zero authentication required.",
+  "author": {
+    "name": "Chroma Audio (haidood)",
+    "url": "https://github.com/haidood"
+  },
+  "homepage": "https://haidood.github.io/chroma-release/",
+  "repo": "https://github.com/haidood/chroma-audio-mcp",
+  "icon": "./icon.png",
+  "tags": [
+    "creative"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "chroma-audio",
+      "--transport",
+      "http",
+      "https://chroma-cdn.chromaaudio.workers.dev/mcp"
+    ]
+  }
+}
