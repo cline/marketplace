@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "server-noonien",
+  "type": "mcp",
+  "name": "server-noonien",
+  "tagline": "Shared agent memory with safe transactions",
+  "description": "A drop-in replacement for the official MCP memory server — the same nine official tools, entities, observations and relations — built multi-machine by design. Each machine keeps its own append-only shard and the graph converges through a shared folder, an S3-compatible bucket, or peer-to-peer with the bundled nooniend daemon: no central server, no account and no merge conflicts. Scopes and quotas isolate collections; content-addressed attachments replicate with the graph; as-of history, versions, diffs, provenance annotations and conflict settlement make memory auditable; BM25 search with Unicode/CJK analysis, matched observations, filters, snippets and graph proximity improves retrieval; multi-step writes are transactional with dry-run and idempotency keys; verified deletion, active retention, audit and revert prove data control; secure Streamable HTTP with bearer auth, profiles, AES-256-GCM sealing and TLS/mTLS, one versioned JSON settings file, progress/logging, memory://guide, auto-import, client setup and a typed client SDK complete the surface. Node.js 24+; MPL-2.0.",
+  "author": { "name": "Sequi Company", "url": "https://sequi.company" },
+  "homepage": "https://github.com/sequico/server-noonien",
+  "repo": "https://github.com/sequico/server-noonien",
+  "icon": "./icon.png",
+  "tags": ["memory", "software"],
+  "license": "MPL-2.0",
+  "verified": false,
+  "install": {
+    "args": ["server-noonien", "--", "npx", "-y", "server-noonien"],
+    "env": [
+      {
+        "name": "NOONIEN_DIR",
+        "required": false,
+        "description": "First-start migration input for the dir setting (default ~/.noonien). Ignored once the v2 settings file exists; edit dir there afterwards."
+      },
+      {
+        "name": "NOONIEN_NODE_ID",
+        "required": false,
+        "description": "First-start migration input for the nodeId setting (default the hostname), unique per machine. Ignored once the v2 settings file exists; edit nodeId there afterwards."
+      }
+    ],
+    "notes": "Settings live in ~/.config/noonien/config.json (or $NOONIEN_CONFIG_FILE); NOONIEN_DIR and NOONIEN_NODE_ID are first-start migration inputs only. For peer-to-peer sync with no shared folder, run `npx -y -p server-noonien nooniend` on each machine with `daemon.tailscale: true` or a `daemon.peers` seed (default port 49778)."
+  }
+}
