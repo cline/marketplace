@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "arcops",
+  "type": "mcp",
+  "name": "Arcops",
+  "tagline": "Product ops control plane for traffic, search, Stripe revenue, and support",
+  "description": "Open-source product ops control plane uniting first-party traffic, multi-engine search health (Google Search Console, Bing), server-verified Stripe revenue, integration diagnostics, and approval-gated Email and Telegram customer support via OAuth 2.1.",
+  "author": {
+    "name": "Arcops"
+  },
+  "tags": [
+    "productivity",
+    "data",
+    "marketing",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "arcops",
+      "--transport",
+      "http",
+      "https://arcops.cc/api/mcp/connector"
+    ]
+  },
+  "homepage": "https://arcops.cc/docs/connector",
+  "repo": "https://github.com/arcolabs/arcops",
+  "license": "AGPL-3.0"
+}
