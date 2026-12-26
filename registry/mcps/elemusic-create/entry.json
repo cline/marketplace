@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "elemusic-create",
+  "type": "mcp",
+  "name": "eleMusic Create",
+  "tagline": "Plan original songs, estimate costs and compose editable MIDI arrangements.",
+  "description": "Create multitrack MIDI for a game or video, plan an original soundtrack and check progress in your private eleMusic library. Sign in with your eleMusic Create account. Paid actions use Studio Credits after you approve the quote.",
+  "author": {
+    "name": "eleMusic Inc.",
+    "url": "https://elemusiclabs.com"
+  },
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "elemusic",
+      "--transport",
+      "http",
+      "https://create.elemusiclabs.com/mcp"
+    ],
+    "notes": "Sign in through your browser and review the requested permissions. Start by asking for an estimate without rendering."
+  },
+  "homepage": "https://create.elemusiclabs.com/mcp-setup",
+  "repo": "https://github.com/eleMusicLabs/elemusic-studio-mcp",
+  "icon": "https://raw.githubusercontent.com/eleMusicLabs/elemusic-studio-mcp/28b0f6555964584f4d3deda225ae785f5e012d4a/assets/logo.svg"
+}
