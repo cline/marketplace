@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "parlay",
+  "type": "mcp",
+  "name": "Parlay",
+  "tagline": "Read-only prediction market data across Polymarket, Kalshi, Limitless and Manifold",
+  "description": "Parlay is a remote MCP server with six read-only tools. They search markets, build topic briefs, browse markets by volume, inspect a single venue, compare the same event across venues and find cross-venue price gaps. Polymarket, Kalshi and Limitless are real-money venues. Manifold is included as play-money sentiment. Parlay cannot place orders or transfer funds.",
+  "author": { "name": "Parlay", "url": "https://www.parlay.run" },
+  "homepage": "https://www.parlay.run",
+  "repo": "https://github.com/parlay-run/parlay-mcp",
+  "icon": "./icon.svg",
+  "tags": ["research", "data", "finance"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["parlay", "--transport", "http", "https://mcp.parlay.run/mcp"],
+    "notes": "Connect over Streamable HTTP and sign in with OAuth. For a manual setup with a Parlay personal access token, see the [setup guide](https://github.com/parlay-run/parlay-mcp/blob/main/llms-install.md). Free includes a monthly allowance for search and topic briefs. The other tools require Pro or credits. Calls outside your plan or past the allowance use existing credits automatically. Failed calls and retries may count toward usage."
+  }
+}
