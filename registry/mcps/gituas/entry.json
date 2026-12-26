@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "gituas",
+  "type": "mcp",
+  "name": "Gituas",
+  "tagline": "Post and reply on your social accounts from chat",
+  "description": "Post, answer comments and messages on Facebook, Instagram, TikTok, YouTube, WhatsApp and Telegram. Gituas is a hosted server: sign in with OAuth, choose what the agent may do (read, post, reply, message), and it asks you before anything public or anything that reaches a customer. Needs a Gituas account; there is a free plan.",
+  "author": {
+    "name": "Gituas",
+    "url": "https://gituas.com"
+  },
+  "tags": [
+    "marketing",
+    "business"
+  ],
+  "verified": false,
+  "featured": false,
+  "icon": "https://gituas.com/icons/icon-512.png",
+  "install": {
+    "args": [
+      "gituas",
+      "--transport",
+      "http",
+      "https://gituas.com/mcp"
+    ]
+  },
+  "homepage": "https://gituas.com/en/mcp",
+  "repo": "https://github.com/zorino96/gituas-mcp",
+  "license": "MIT"
+}
