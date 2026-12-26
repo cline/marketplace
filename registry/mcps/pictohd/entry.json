@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "pictohd",
+  "type": "mcp",
+  "name": "PicToHD",
+  "tagline": "Upscale transparent PNGs 2x/4x/8x without edge halos, rebuild faces, and restore old photos",
+  "description": "Remote MCP server for PicToHD cloud image upscaling and restoration. Upload raw transparent PNGs (RGBA, Gray+Alpha, or indexed PLTE+tRNS), JPEGs, or WebPs to upscale 2x, 4x, or 8x up to 64 MP with server-side RGB color bleed so alpha edges stay crisp with zero white or black halos. Also supports blurry face rebuild and old photo restoration & colorization. Uses pay-once credit packs ($5.99 for 150 credits, no subscription, automatic failure refunds) with an API key from pictohd.com/app/api-keys.",
+  "author": {
+    "name": "PicToHD",
+    "url": "https://pictohd.com"
+  },
+  "tags": [
+    "creative",
+    "software"
+  ],
+  "icon": "./icon.png",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "pictohd",
+      "--transport",
+      "http",
+      "https://pictohd.com/mcp?via=cline"
+    ]
+  },
+  "homepage": "https://pictohd.com/api",
+  "repo": "https://github.com/flreey/pictohd-skills",
+  "license": "MIT"
+}
