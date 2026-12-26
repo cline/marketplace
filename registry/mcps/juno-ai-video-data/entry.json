@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "juno-ai-video-data",
+  "type": "mcp",
+  "name": "JUNO COMMERCE AI video data",
+  "tagline": "AI film festival deadlines and official AI video model specifications",
+  "description": "A read-only remote MCP server for people making AI films. It lists AI film festivals and AI video contests that are still open for entry (deadline, region, allowed length, entry fee, prize, subtitle rule, official URL) and AI video generation models compared by official specification (maximum clip length, resolutions, native audio, open weights, official API price). Every value was read from the organiser's or developer's own page on the date recorded in the data. Free, no sign-in, no API key. Datasets are CC BY 4.0 (credit JUNO COMMERCE with the page URL). Published by JUNO COMMERCE, https://junocommerce.kr/\n\nTools: `list_ai_festivals`, `list_ai_video_models`, `how_to_contact_juno`. Snapshot at 2026-12-25: 24 open AI film festivals and contests, and 13 AI video generation models.",
+  "author": { "name": "JUNO COMMERCE", "url": "https://junocommerce.kr/" },
+  "homepage": "https://junocommerce.kr/en/data/",
+  "repo": "https://github.com/fossil5945-cyber/juno-ai-video-mcp",
+  "icon": "./icon.svg",
+  "tags": ["creative", "data", "research"],
+  "license": "CC-BY-4.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["juno-ai-video-data", "--transport", "http", "https://junocommerce.kr/mcp"],
+    "notes": "No authentication or API key is needed. The server is read-only and exposes three tools: list_ai_festivals, list_ai_video_models and how_to_contact_juno. Official MCP Registry name: kr.junocommerce/ai-video-data."
+  }
+}
