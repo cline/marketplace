@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "minionarts",
+  "type": "mcp",
+  "name": "MinionArts",
+  "tagline": "Your AI assistant, connected to a creative production studio",
+  "description": "Remote MCP server for MinionArts, an AI video production workspace. Browse projects, plan storyboards, estimate credits, and run image and video workflows. Requires a MinionArts account; generation uses MinionArts credits.",
+  "author": {
+    "name": "MinionArts",
+    "url": "https://www.minionarts.com"
+  },
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "minionarts",
+      "--transport",
+      "http",
+      "https://api.minionarts.com/mcp"
+    ],
+    "notes": "Sign in with your MinionArts account and choose which access to allow. Viewing projects, editing them and running workflows that spend credits are separate permissions."
+  },
+  "homepage": "https://www.minionarts.com/mcp"
+}
