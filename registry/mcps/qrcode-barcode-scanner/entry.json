@@ -4,14 +4,14 @@
   "type": "mcp",
   "name": "QR Code & Barcode Scanner",
   "tagline": "Read the QR codes and barcodes in photos, labels and screenshots, on your computer. No account, no API key.",
-  "description": "Ask Cline what a QR code or a barcode says, and get the exact text of every code in the picture. The server reads QR, Data Matrix, Aztec, PDF417, EAN, UPC, Code 128 and other formats in one scan.\n\n`scan_file` reads a PNG, JPEG, WebP or GIF file in the folders you allow, and `scan_image` reads a picture that a program holds in memory. The answer starts with a short list of codes, says whether the scan is complete, and then gives the full report with the place of each code and a quality score for QR codes.\n\nThe scan runs on your computer: no picture is uploaded and no decoded link is opened. To scan one code without installing anything, use the online [QR code scanner](https://qrcode-ai.com/en-US/qr-code-scanner) or [barcode scanner](https://qrcode-ai.com/en-US/barcode-scanner).",
+  "description": "Ask Cline what a QR code or a barcode says, and get the exact text of the codes in the picture. The server reads QR, Data Matrix, Aztec, PDF417, EAN, UPC, Code 128 and other formats in one scan.\n\n`scan_file` reads a PNG, JPEG, WebP or GIF file in the folders you allow, and `scan_image` reads a picture that a program holds in memory. The answer starts with a short list of codes, says whether the scan is complete, and then gives the full report with the place of each code and a quality score for QR codes.\n\nThe scan runs on your computer: no picture is uploaded and no decoded link is opened. To scan one code without installing anything, use the online [QR code scanner](https://qrcode-ai.com/en-US/qr-code-scanner) or [barcode scanner](https://qrcode-ai.com/en-US/barcode-scanner).",
   "author": {
     "name": "QR Code AI",
     "url": "https://qrcode-ai.com/en-US"
   },
   "homepage": "https://qrcode-ai.com/en-US/qr-code-scanner/mcp",
   "repo": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/mcp",
-  "icon": "https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/v0.14.1/docs/logo.svg",
+  "icon": "https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/v0.15.0/docs/logo.svg",
   "tags": [
     "productivity",
     "software",
@@ -27,7 +27,7 @@
       "npx",
       "--yes",
       "--ignore-scripts",
-      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.1"
+      "@qrcode-ai-com/qrcode-barcode-scanner-mcp@0.4.3"
     ],
     "env": [
       {
