@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "raisekit",
+  "type": "mcp",
+  "name": "RaiseKit: Find Investors",
+  "tagline": "Fundraising CRM for founders: find investors, track your pipeline, draft follow-ups",
+  "description": "RaiseKit is a fundraising CRM for founders raising investment, used from Cline. Find and match investors, keep your fundraising pipeline current, prep for investor meetings, and draft follow-ups. Drafts wait for the founder to approve them; nothing is sent on its own. Remote server over Streamable HTTP with OAuth sign-in to your own RaiseKit account. Setup: https://raisekit.co/mcp",
+  "author": {
+    "name": "RaiseKit",
+    "url": "https://raisekit.co"
+  },
+  "homepage": "https://raisekit.co/mcp",
+  "repo": "https://github.com/pareen/raisekit-claude-plugin",
+  "tags": [
+    "business",
+    "productivity",
+    "finance"
+  ],
+  "license": "ISC",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "raisekit",
+      "--transport",
+      "http",
+      "https://raisekit.co/api/mcp"
+    ],
+    "notes": "On first use, sign in to your RaiseKit account in the browser window that opens."
+  }
+}
