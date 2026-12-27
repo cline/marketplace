@@ -4,12 +4,12 @@
   "type": "mcp",
   "name": "German & EU E-Invoice Preflight (gp-einvoice-mcp)",
   "tagline": "Offline preflight for UBL 2.1, CII D16B, XRechnung 3.0.2, Peppol BIS 3.0 & ZUGFeRD / Factur-X.",
-  "description": "Deterministic local developer validator for UBL 2.1 invoices and credit notes, UN/CEFACT CII D16B, XRechnung 3.0.2, Peppol BIS Billing 3.0, and hybrid ZUGFeRD 2.5.2 / Factur-X 1.09.2 PDF/XML files. Reconciles line totals and VAT breakdown groups in exact integer cents, checks IBAN/Leitweg-ID checksums and VAT/BIC formats, evaluates German UStG section 14 / 27(38) B2B rollout thresholds by supply date, and audits 1 to 3 documents completely offline for free via `uvx gp-einvoice-mcp==1.0.0`. Deterministic offline software only; not legal, tax, accounting, or medical advice.",
+  "description": "Deterministic local developer validator for UBL 2.1 invoices and credit notes, UN/CEFACT CII D16B, XRechnung 3.0.2, Peppol BIS Billing 3.0, Polish KSeF FA(3), Slovak Peppol and hybrid ZUGFeRD 2.5.2 / Factur-X 1.09.2 PDF/XML files. Reconciles line totals and VAT breakdown groups in exact integer cents, checks IBAN/Leitweg-ID checksums and VAT/BIC formats, evaluates German UStG section 14 / 27(38) B2B rollout thresholds by supply date, and audits 1 to 3 documents completely offline for free via `uvx gp-einvoice-mcp==1.1.0`. Deterministic offline software only; not legal, tax, accounting, or medical advice.",
   "author": {
     "name": "GodParticle",
     "url": "https://github.com/GodParticle72774"
   },
-  "homepage": "https://godparticle72774.github.io/playgrounds/einvoice/",
+  "homepage": "https://godparticle.dev/playgrounds/einvoice/",
   "repo": "https://github.com/GodParticle72774/gp-einvoice-mcp",
   "icon": "./icon.svg",
   "tags": [
@@ -24,7 +24,7 @@
       "gp-einvoice-mcp",
       "--",
       "uvx",
-      "gp-einvoice-mcp==1.0.0"
+      "gp-einvoice-mcp==1.1.0"
     ],
     "env": [
       {
