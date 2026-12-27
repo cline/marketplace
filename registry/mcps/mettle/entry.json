@@ -1,0 +1,40 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "mettle",
+  "type": "mcp",
+  "name": "METTLE Reverse CAPTCHA",
+  "tagline": "Take a timed agent screening and review the results.",
+  "description": "Start a quick screening, answer challenges and inspect the session result. METTLE can issue a signed badge for a qualifying session. A result describes performance in that session and cannot establish identity or trustworthiness.\n\nRequires uvx and network access to mettle.sh. METTLE records answers and timing. Quick screenings work without a key. Authenticated suites require your own METTLE API key.",
+  "author": {
+    "name": "Creed Space",
+    "url": "https://creed.space"
+  },
+  "homepage": "https://mettle.sh/guide#mcp-integration",
+  "repo": "https://github.com/Creed-Space/METTLE",
+  "icon": "https://mettle.sh/static/favicon-192.png",
+  "tags": [
+    "software",
+    "research"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "mettle",
+      "--",
+      "uvx",
+      "--with",
+      "mettle-verifier[mcp]==0.5.14",
+      "mettle-verifier@0.5.14"
+    ],
+    "env": [
+      {
+        "name": "METTLE_API_KEY",
+        "required": false,
+        "description": "Only needed for authenticated suites.",
+        "url": "https://mettle.sh/guide"
+      }
+    ]
+  }
+}
