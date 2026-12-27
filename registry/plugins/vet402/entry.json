@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "id": "vet402",
+  "type": "plugin",
+  "name": "vet402",
+  "tagline": "Checks an x402 or MPP seller's purchase record before Cline pays",
+  "description": "Registers a `beforeTool` hook that finds x402 and MPP payments in tool calls and looks up the seller in vet402's public purchase records. A BLOCK record stops the call. With no record, a WARN about past results or a failed lookup, the call stops until you allow that seller. A listed seller that vet402 has not bought from yet is let through. Scripts and libraries that pay by themselves are not seen. A check sends the HTTP method and the URL without its query. No wallet or API key is needed, and lookups without a key are limited per day. Runs in the Cline CLI. The VS Code and JetBrains extensions do not load plugins.",
+  "author": {
+    "name": "vet402",
+    "url": "https://vet402.com"
+  },
+  "homepage": "https://github.com/vet402/vet402-cline",
+  "repo": "https://github.com/vet402/vet402-cline",
+  "icon": "./icon.svg",
+  "tags": [
+    "security",
+    "finance"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": [
+      "npm:@vet402/cline-vet402"
+    ],
+    "env": [
+      {
+        "name": "VET402_CLINE_API_KEY",
+        "required": false,
+        "description": "Optional vet402 key for more lookups per day.",
+        "url": "https://vet402.com/signup"
+      }
+    ]
+  }
+}
