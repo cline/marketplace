@@ -9,6 +9,7 @@
     "name": "MinionArts",
     "url": "https://www.minionarts.com"
   },
+  "icon": "./icon.png",
   "tags": [
     "creative"
   ],
