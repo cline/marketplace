@@ -3,8 +3,8 @@
   "id": "elemusic-create",
   "type": "mcp",
   "name": "eleMusic Create",
-  "tagline": "Plan original songs, estimate costs and compose editable MIDI arrangements.",
-  "description": "Create multitrack MIDI for a game or video, plan an original soundtrack and check progress in your private eleMusic library. Sign in with your eleMusic Create account. Paid actions use Studio Credits after you approve the quote.",
+  "tagline": "Create original songs with vocals or turn text into editable MIDI and synced WAV stems.",
+  "description": "Write an original song with vocals or plan an album of 2 to 16 tracks. Arrange your own sheet music from a supported PDF, or make instrumental covers from verified U.S. public-domain editions. Compose editable multitrack MIDI for your game or video and export the parts as synced WAV stems. Check progress in your private eleMusic Library. Sign in with your eleMusic Create account. Paid actions use Studio Credits after you approve the quote.",
   "author": {
     "name": "eleMusic Inc.",
     "url": "https://elemusiclabs.com"
