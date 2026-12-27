@@ -1,0 +1,26 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "instabids-home-calculators",
+  "type": "skill",
+  "name": "InstaBids Home Calculators",
+  "tagline": "Add home project calculators to a website",
+  "description": "Choose a supported calculator, embed it in HTML, and read home project data as JSON. Includes examples for concrete, roofing, and heating and cooling projects.",
+  "author": {
+    "name": "InstaBids"
+  },
+  "homepage": "https://instabids.ai/us/calculators",
+  "repo": "https://github.com/instabids/home-calculators",
+  "tags": [
+    "software",
+    "data"
+  ],
+  "license": "MIT",
+  "featured": false,
+  "install": {
+    "args": [
+      "instabids/home-calculators",
+      "--skill",
+      "instabids-home-calculators"
+    ]
+  }
+}
