@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "spicrawl",
+  "type": "mcp",
+  "name": "Spicrawl",
+  "tagline": "Scrape, map and crawl websites as Markdown, HTML, text or JSON",
+  "description": "Web scraping for Cline. Read a URL as Markdown, HTML, text or JSON, render pages that build their content with JavaScript, list a site's URLs, crawl a site, take screenshots and scrape many URLs in one batch job.",
+  "author": {
+    "name": "Spicrawl",
+    "url": "https://spicrawl.com"
+  },
+  "homepage": "https://docs.spicrawl.com/agents/mcp",
+  "repo": "https://github.com/OfficialSpicrawl/mcp",
+  "icon": "./icon.png",
+  "tags": ["research", "data", "software"],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["spicrawl", "--", "npx", "-y", "@spicrawl/mcp"],
+    "env": [
+      {
+        "name": "SPICRAWL_API_KEY",
+        "required": true,
+        "description": "Spicrawl API key. Requests use Spicrawl credits.",
+        "url": "https://app.spicrawl.com/dashboard/keys"
+      }
+    ],
+    "notes": "To use the hosted server instead of running it locally, follow https://github.com/OfficialSpicrawl/mcp/blob/main/llms-install.md"
+  }
+}
