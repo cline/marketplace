@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "vsnews",
+  "type": "mcp",
+  "name": "VsNews",
+  "tagline": "Real-time AI, tech and finance news flashes",
+  "description": "Remote MCP for VsNews. List, search and read AI, tech and finance flashes, plus KOL posts. No API key.",
+  "author": { "name": "VsNews", "url": "https://www.vsnews.ai" },
+  "homepage": "https://www.vsnews.ai/mcp.html",
+  "repo": "https://github.com/VSNEWS/VSNEWS",
+  "icon": "https://www.vsnews.ai/fav.png",
+  "tags": ["research", "finance"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["vsnews", "--transport", "http", "https://www.vsnews.ai/mcp"]
+  }
+}
