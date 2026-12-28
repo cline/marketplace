@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "IPtorch",
   "tagline": "Prior-art and invalidity search for mechanical patents",
-  "description": "Search about 7.2 million US granted patents and European Patent Office publications in mechanical fields, read one by its number, and order a prior-art or invalidity search that charts each claim limitation with the passage quoted. Needs an IPtorch API key. New accounts get $30 of credit, no card.",
+  "description": "Search about 6.2 million US granted patents and European Patent Office publications in mechanical fields, read one by its number, and order a prior-art or invalidity search that charts each claim limitation with the passage quoted. Needs an IPtorch API key. New accounts get $30 of credit, no card.",
   "author": {
     "name": "IPtorch",
     "url": "https://iptorch.com"
