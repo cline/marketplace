@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "share402-preview",
+  "type": "mcp",
+  "name": "Share402 Free Preview",
+  "tagline": "Render structured reports into portable HTML previews.",
+  "description": "Share402 Free Preview renders a schema 1.0 report into deterministic, print-friendly HTML with a content hash. The public Streamable HTTP endpoint exposes one tool, `preview_report`. Preview is free and stateless, with no account, authentication, storage, payment, publishing, or share links. Use synthetic or non-confidential report data. [Official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.lukaramishvili1000-cell%2Fshare402-preview).",
+  "author": {
+    "name": "Share402",
+    "url": "https://share402.app"
+  },
+  "homepage": "https://share402.app",
+  "repo": "https://github.com/lukaramishvili1000-cell/share402-sdk",
+  "tags": [
+    "productivity",
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "share402-preview",
+      "--transport",
+      "http",
+      "https://share402.app/mcp-preview"
+    ],
+    "notes": "Call preview_report with a schema 1.0 report. Use https://share402.app/docs for the schema, templates and limits. This MCP server only provides free previews."
+  }
+}
