@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "elemusic-create",
+  "type": "mcp",
+  "name": "eleMusic Create",
+  "tagline": "Create original songs with vocals or turn text into editable MIDI and synced WAV stems.",
+  "description": "Create original songs with vocals, albums of 2 to 16 tracks or bulk catalogs of 2 to 500 distinct originals. Arrange your own sheet music from a supported PDF. With an eligible U.S. account, make instrumental covers of verified public-domain scores or add vocals to supported English editions after reviewing the lyrics. Compose editable multitrack MIDI for games or videos and render the parts as synced WAV stems. Sign in to track progress in your private eleMusic Library. Paid actions use Studio Credits after you approve a quote.",
+  "author": {
+    "name": "eleMusic Inc.",
+    "url": "https://elemusiclabs.com"
+  },
+  "tags": [
+    "creative"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "elemusic",
+      "--transport",
+      "http",
+      "https://create.elemusiclabs.com/mcp"
+    ],
+    "notes": "Sign in through your browser and review the requested permissions. Start by asking for an estimate without rendering."
+  },
+  "homepage": "https://create.elemusiclabs.com/mcp-setup",
+  "repo": "https://github.com/eleMusicLabs/elemusic-studio-mcp",
+  "icon": "https://raw.githubusercontent.com/eleMusicLabs/elemusic-studio-mcp/28b0f6555964584f4d3deda225ae785f5e012d4a/assets/logo.svg"
+}
