@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "overdrive-lab-agent",
+  "type": "mcp",
+  "name": "Overdrive Lab Agent",
+  "tagline": "Draft, review, and schedule social posts for your brand from Cline.",
+  "description": "Overdrive Lab Agent connects Cline to your brand workspace through a hosted MCP server. Draft channel-specific posts, review them before scheduling, and check the publishing status of approved posts on connected social accounts. The hosted Agent is $24.99 USD per brand per month after a seven-day trial that requires a card.",
+  "author": {
+    "name": "Overdrive Lab",
+    "url": "https://overdrivelab.com/"
+  },
+  "homepage": "https://overdrivelab.com/agents",
+  "repo": "https://github.com/shifteddevlabs/overdrive-lab-agents",
+  "tags": [
+    "marketing",
+    "productivity"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "overdrive-lab-agent",
+      "--transport",
+      "http",
+      "https://mcp.overdrivelab.com/mcp"
+    ],
+    "notes": "Authorize your Overdrive Lab account in Cline after installation. You need Agent access for a brand workspace to use its tools."
+  }
+}
