@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "seencat",
+  "type": "mcp",
+  "name": "SeenCat",
+  "tagline": "Connect Cline to SeenCat",
+  "description": "See where AI search recommends or cites your website. Read saved answers and sources from SeenCat.",
+  "homepage": "https://www.seencat.com/mcp",
+  "tags": [
+    "marketing",
+    "data"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "seencat",
+      "--transport",
+      "http",
+      "https://www.seencat.com/api/mcp"
+    ],
+    "notes": "OAuth requires approved SeenCat access. Request access at https://www.seencat.com/sign-up."
+  }
+}
