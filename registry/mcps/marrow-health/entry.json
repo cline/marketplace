@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "marrow-health",
+  "type": "mcp",
+  "name": "Marrow Health",
+  "tagline": "Compare sleep, meals and workouts across Apple Health, Health Connect and other sources.",
+  "description": "Ask how you slept after a run, see which meals contributed the most protein, or log a workout when writes are enabled. Use a private workspace. Hosted access requires the Marrow app on iPhone or Android and Marrow Pro.",
+  "author": {
+    "name": "Marrow Health LLC",
+    "url": "https://marrowhealthapp.com/"
+  },
+  "homepage": "https://marrowhealthapp.com/connects/ai/cline",
+  "icon": "./icon.png",
+  "tags": [
+    "data",
+    "productivity"
+  ],
+  "install": {
+    "args": [
+      "marrow-health",
+      "--transport",
+      "http",
+      "https://connect.marrowhealthapp.com/mcp"
+    ],
+    "notes": "Enable Cloud MCP in Marrow and choose what to share. Turn off writes for read-only access. Sign in through the browser and approve on your phone."
+  }
+}
