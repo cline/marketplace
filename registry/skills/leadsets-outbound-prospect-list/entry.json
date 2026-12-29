@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "leadsets-outbound-prospect-list",
+  "type": "skill",
+  "name": "Leadsets Outbound Prospect List",
+  "tagline": "Build B2B prospect lists, enrich contacts, and verify work emails",
+  "description": "Turns a plain-language ideal customer profile into a B2B prospect list using Leadsets. Finds matching companies and people, enriches each contact, verifies emails, and exports separate segments. Requires the Leadsets remote MCP server at https://mcp.leadsets.ai and a Leadsets account. Sign up free at https://www.leadsets.ai/signup for 1,000 free enrichments plus 100 free search records, no card.",
+  "author": {
+    "name": "Leadsets",
+    "url": "https://www.leadsets.ai"
+  },
+  "homepage": "https://github.com/leadsets/leadsets-skills/tree/main/skills/outbound-prospect-list",
+  "repo": "https://github.com/leadsets/leadsets-skills",
+  "tags": [
+    "sales",
+    "marketing"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "leadsets/leadsets-skills",
+      "--skill",
+      "outbound-prospect-list"
+    ]
+  }
+}
