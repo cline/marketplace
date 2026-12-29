@@ -2,7 +2,7 @@
   "$schema": "../../../schemas/mcp.schema.json",
   "id": "glimpse-google-trends",
   "type": "mcp",
-  "name": "Google Trends MCP Server by Glimpse",
+  "name": "Glimpse",
   "tagline": "Compare keywords and spot seasonal trends with Google Trends data and estimated search volumes.",
   "description": "Access live Google Trends data and estimated absolute search volumes to compare keywords, analyze seasonality, and track changes in search demand over time.",
   "author": {
@@ -24,6 +24,7 @@
       "https://api.meetglimpse.com/mcp"
     ]
   },
+  "repo": "https://github.com/meetglimpse/google-trends-mcp-server",
   "homepage": "https://meetglimpse.com/google-trends-mcp-server/",
   "icon": "https://meetglimpse.com/favicon.svg"
 }
