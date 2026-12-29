@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "meetcal",
+  "type": "mcp",
+  "name": "MeetCal",
+  "tagline": "Connect Cline to MeetCal",
+  "description": "Read bookings and free time, and create, move or cancel meetings after a preview.",
+  "homepage": "https://meetcal.cc",
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "meetcal",
+      "--transport",
+      "http",
+      "https://api.meetcal.cc/mcp"
+    ],
+    "notes": "MeetCal OAuth sign-in requires Telegram."
+  }
+}
