@@ -1,0 +1,22 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "alvar",
+  "type": "mcp",
+  "name": "Alvar",
+  "tagline": "Connect Cline to Alvar",
+  "description": "Market research for founders: read plans, evidence and answers, and start approved research.",
+  "homepage": "https://alvar.cc/mcp",
+  "tags": [
+    "research"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "alvar",
+      "--transport",
+      "http",
+      "https://alvar.cc/api/mcp"
+    ],
+    "notes": "Alvar is available by invitation. Sign in with OAuth and select an Alvar project."
+  }
+}
