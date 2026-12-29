@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "orgx",
+  "type": "mcp",
+  "name": "OrgX",
+  "tagline": "Resume a coding task with the decisions, pull requests, and test results behind it.",
+  "description": "Ask Cline what changed since the last session, why a decision was made, and what still needs review. Open an OrgX work receipt to see the linked pull request, recorded checks, and missing evidence. With write access, save a handoff for the next agent.",
+  "author": {
+    "name": "OrgX",
+    "url": "https://useorgx.com"
+  },
+  "homepage": "https://useorgx.com",
+  "repo": "https://github.com/useorgx/orgx-mcp",
+  "icon": "https://useorgx.com/orgx-logo%20Medium.png",
+  "tags": [
+    "software",
+    "memory",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "orgx",
+      "--transport",
+      "http",
+      "https://mcp.useorgx.com/mcp"
+    ],
+    "notes": "Sign in to your OrgX workspace with OAuth. Choose Read to inspect existing work. Operate also allows changes and can start paid agent tasks under your workspace budget."
+  }
+}
