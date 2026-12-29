@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "altworthy",
+  "type": "mcp",
+  "name": "Altworthy",
+  "tagline": "Move away from Big Tech by comparing alternatives to the apps you use",
+  "description": "Start with an app like Gmail, find alternatives and compare up to four products. Check who owns each service and see dated sources for ownership, pricing and licensing. Ten lookup tools work without an account or API key. Submitting a product or correction and checking its status require OAuth.",
+  "author": { "name": "Scheduled B.V.", "url": "https://altworthy.com" },
+  "homepage": "https://altworthy.com/agents",
+  "repo": "https://github.com/robertkeus/altworthy-mcp",
+  "icon": "./icon.png",
+  "tags": ["research", "productivity"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["altworthy", "--transport", "http", "https://altworthy.com/mcp"]
+  }
+}
