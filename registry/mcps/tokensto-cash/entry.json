@@ -3,8 +3,8 @@
   "id": "tokensto-cash",
   "type": "mcp",
   "name": "tokensto.cash",
-  "tagline": "See live Surplus market prices and what spare AI API credit could earn.",
-  "description": "tokensto.cash is sell-side only: sellers list spare Claude, OpenAI, Gemini or OpenRouter API credit on the Surplus market. The free, read-only MCP server shows live market prices, upper-bound earnings estimates, listing requirements and a link to start listing. No sign-in, and it never takes an API key. Cash out to your bank in the app.",
+  "tagline": "See live AI API market prices and what spare AI API credit could earn.",
+  "description": "tokensto.cash is sell-side only: sellers list spare Claude, OpenAI, Gemini or OpenRouter API credit on tokensto.cash. The free, read-only MCP server shows live market prices, upper-bound earnings estimates, listing requirements and a link to start listing. No sign-in, and it never takes an API key. Cash out to your bank in the app.",
   "author": {
     "name": "tokensto.cash",
     "url": "https://tokensto.cash/?utm_source=cline-marketplace&utm_medium=directory&utm_campaign=agent-directories"
