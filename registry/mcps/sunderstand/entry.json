@@ -3,8 +3,8 @@
   "id": "sunderstand",
   "type": "mcp",
   "name": "Sunderstand",
-  "tagline": "US plug-in solar laws, kits and savings, with sources",
-  "description": "Check if plug-in (balcony) solar is legal in a US state, compare solar kits by rating, price and size, and estimate savings. Each answer shows its source and the date it was last checked. Read-only, with no login or key.",
+  "tagline": "Compare solar kits, check state plug-in solar laws, and estimate savings",
+  "description": "Compare complete solar kits in the US: plug-in kits for a balcony or yard, off-grid kits for a cabin or van, and power stations sold with panels. Each kit comes with a rating, pros and cons, its price and its size. Check if plug-in solar is legal in a state, and get a savings range for a plug-in kit. Answers show their source and the date last checked. Read-only, with no login or key.",
   "author": {
     "name": "Sunderstand",
     "url": "https://sunderstand.com"
