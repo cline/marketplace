@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "sunderstand",
+  "type": "mcp",
+  "name": "Sunderstand",
+  "tagline": "US plug-in solar laws, kits and savings, with sources",
+  "description": "Check if plug-in (balcony) solar is legal in a US state, compare solar kits by rating, price and size, and estimate savings. Each answer shows its source and the date it was last checked. Read-only, with no login or key.",
+  "author": {
+    "name": "Sunderstand",
+    "url": "https://sunderstand.com"
+  },
+  "homepage": "https://sunderstand.com/mcp",
+  "icon": "https://sunderstand.com/brand/linkedin-avatar-light-800.png",
+  "tags": [
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "sunderstand",
+      "--transport",
+      "http",
+      "https://sunderstand.com/mcp"
+    ]
+  }
+}
