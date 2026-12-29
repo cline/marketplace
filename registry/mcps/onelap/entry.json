@@ -1,0 +1,23 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "onelap",
+  "type": "mcp",
+  "name": "OneLap",
+  "tagline": "Connect Cline to OneLap",
+  "description": "Let your agent read marketing data, save sourced reports and propose decisions people approve.",
+  "homepage": "https://onelap.ai",
+  "tags": [
+    "marketing",
+    "data"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "onelap",
+      "--transport",
+      "http",
+      "https://onelap.ai/api/mcp"
+    ],
+    "notes": "OneLap early access is by invitation. OAuth requires an invited OneLap account."
+  }
+}
