@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "shirli",
+  "type": "mcp",
+  "name": "Shirli",
+  "tagline": "Review customer chats, missed calls and bookings for an Israeli business",
+  "description": "Find customers waiting for a reply on WhatsApp, Instagram or Messenger and draft responses for human review. Check callbacks, leads and appointments, or plan a call to an Israeli office. Calls require approval and use business minutes. An active paid Shirli workspace in Israel is required.",
+  "author": { "name": "BERMA AI TECHNOLOGIES LTD", "url": "https://shirli.berma.ai" },
+  "homepage": "https://shirli.berma.ai/en/integrations/assistants",
+  "icon": "https://shirli.berma.ai/icon-512.png",
+  "tags": ["business", "productivity"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["shirli", "--transport", "http", "https://shirli.berma.ai/mcp"],
+    "notes": "Sign in to Shirli with OAuth, select a workspace and grant the permissions you need. For a chat summary, choose chat list and message access. Pausing automation requires separate permission. Connecting does not enable automatic replies."
+  }
+}
