@@ -1,0 +1,28 @@
+{
+    "install":  {
+                    "args":  [
+                                 "bijack-loadboard",
+                                 "--transport",
+                                 "http",
+                                 "https://mcp.bijack.ir/mcp"
+                             ]
+                },
+    "id":  "bijack-loadboard",
+    "type":  "mcp",
+    "featured":  false,
+    "verified":  false,
+    "description":  "Bijack is an open road-freight load board for drivers, shippers and logistics companies in Iran. Its public remote MCP provides read-only searches for loads, halls and announced driver availability, plus live-board information and freight tools. The public endpoint does not require an API key. See the official documentation for tool details and rate limits.",
+    "author":  {
+                   "name":  "Bijack",
+                   "url":  "https://bijack.ir/"
+               },
+    "name":  "Bijack Loadboard",
+    "homepage":  "https://bijack.ir/mcp/",
+    "$schema":  "../../../schemas/mcp.schema.json",
+    "tagline":  "Search public freight loads, loadboard halls and available drivers in Iran.",
+    "tags":  [
+                 "business",
+                 "data",
+                 "research"
+             ]
+}
