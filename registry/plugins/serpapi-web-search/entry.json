@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/plugin.schema.json",
+  "id": "serpapi-web-search",
+  "type": "plugin",
+  "name": "SerpApi Web Search",
+  "tagline": "Web search through SerpApi's Search Index or Google",
+  "description": "Adds a `serpapi_search` tool that returns titles, URLs, snippets, and dates. Searches SerpApi's Search Index by default, or Google with `google_light`. Results can be limited to specific domains, recent pages, or a country.",
+  "author": { "name": "SerpApi", "url": "https://serpapi.com" },
+  "homepage": "https://github.com/serpapi/cline-plugin-serpapi",
+  "repo": "https://github.com/serpapi/cline-plugin-serpapi",
+  "icon": "./icon.svg",
+  "tags": ["research", "software"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["https://github.com/serpapi/cline-plugin-serpapi"],
+    "env": [
+      {
+        "name": "SERPAPI_API_KEY",
+        "required": true,
+        "description": "SerpApi API key used for search.",
+        "url": "https://serpapi.com/manage-api-key"
+      }
+    ]
+  }
+}
