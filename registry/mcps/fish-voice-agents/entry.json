@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "fish-voice-agents",
+  "type": "mcp",
+  "name": "Fish Audio Voice Agents",
+  "tagline": "Build, test, and deploy AI voice agents with Fish Audio voice models.",
+  "description": "Create a phone receptionist or customer support agent, connect phone numbers, configure call transfers, and review conversations from Cline.",
+  "author": { "name": "Fish Audio" },
+  "tags": ["business", "software"],
+  "verified": false,
+  "featured": false,
+  "icon": "./icon.png",
+  "install": {
+    "args": ["fish-voice-agents", "--transport", "http", "https://api.fish.audio/mcp/voice-agents"],
+    "notes": "Requires a Fish Audio account. Sign in with OAuth and confirm Voice Agents access. Phone numbers and calls may incur charges."
+  },
+  "homepage": "https://docs.fish.audio/overview/mcp/voice-agents"
+}
