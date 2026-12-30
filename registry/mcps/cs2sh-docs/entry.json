@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "cs2sh-docs",
+  "type": "mcp",
+  "name": "cs2.sh Docs",
+  "tagline": "Search and read the cs2.sh docs, the price API for Counter-Strike 2 skins.",
+  "description": "The docs MCP server at https://cs2.sh/mcp lets your agent search and read these docs. It needs no API key.\n\n[Connect the docs MCP server](https://cs2.sh/docs/quickstart#connect-the-docs-mcp-server)",
+  "author": {
+    "name": "Open Mesa Corporation",
+    "url": "https://cs2.sh/"
+  },
+  "tags": [
+    "software",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cs2sh-docs",
+      "--transport",
+      "http",
+      "https://cs2.sh/mcp"
+    ]
+  },
+  "homepage": "https://cs2.sh/docs/quickstart#connect-the-docs-mcp-server",
+  "icon": "https://cs2.sh/icon3.png"
+}
