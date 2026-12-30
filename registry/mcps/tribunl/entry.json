@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tribunl",
+  "type": "mcp",
+  "name": "Tribunl",
+  "tagline": "Independent complete or reject verdicts for AI work.",
+  "description": "Verification layer for AI. Independent TEE-attested evaluator with a hosted MCP server. Nine tools are free signed out. Paid evaluate runs through OAuth after sign in, with keyless verdicts at $2 for core and retail and $25 for B2B. Concierge: https://thetribunl.com/concierge",
+  "author": { "name": "Tribunl", "url": "https://thetribunl.com" },
+  "homepage": "https://thetribunl.com",
+  "repo": "https://github.com/tribunl/tribunl-mcp",
+  "icon": "https://github.com/tribunl.png?size=400",
+  "tags": ["software", "business", "security"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["tribunl", "--transport", "http", "https://a2a.thetribunl.com/mcp"]
+  }
+}
