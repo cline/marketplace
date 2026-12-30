@@ -1,0 +1,34 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "whoisfreaks",
+  "type": "mcp",
+  "name": "Whoisfreaks",
+  "tagline": "WHOIS, DNS, SSL and IP lookups for domain and security research",
+  "description": "Official Whoisfreaks remote MCP server with 28 read-only tools: live, historical and reverse WHOIS, live and historical DNS, subdomains, typosquatting, SSL certificates, domain reputation, and IP geolocation and security.",
+  "author": { "name": "Whoisfreaks", "url": "https://whoisfreaks.com" },
+  "homepage": "https://whoisfreaks.com/integrations/third-party/mcp-server",
+  "repo": "https://github.com/WhoisFreaks/whoisfreaks-mcp-server",
+  "icon": "./icon.png",
+  "tags": ["security", "research", "data"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "whoisfreaks",
+      "--transport",
+      "http",
+      "https://mcp.whoisfreaks.com/mcp",
+      "--header",
+      "Authorization: Bearer ${WHOISFREAKS_API_KEY}"
+    ],
+    "env": [
+      {
+        "name": "WHOISFREAKS_API_KEY",
+        "required": true,
+        "description": "Whoisfreaks API key. New accounts get 500 free credits.",
+        "url": "https://billing.whoisfreaks.com/signup"
+      }
+    ]
+  }
+}
