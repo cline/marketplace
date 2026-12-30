@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "kaizen",
+  "type": "mcp",
+  "name": "Kaizen (Kai)",
+  "tagline": "Multi-tenant, read-only SQL over PostgreSQL, MySQL, and MariaDB with AST isolation.",
+  "description": "Official Kaizen MCP server for Kai, Enzan, and Sōzō. Ask plain-English questions over PostgreSQL, MySQL 8.0+, and MariaDB 10.6+ with AST-verified single-tenant isolation via short-lived tenant tokens (`kzt_v1.`), plus AI cost tracking and synthetic data tools with an owner key. Free Builder tier (50 queries/day) and paid Pro/Enterprise plans at kaizenaisystems.com.",
+  "author": {
+    "name": "Kaizen AI Systems",
+    "url": "https://www.kaizenaisystems.com"
+  },
+  "homepage": "https://www.kaizenaisystems.com",
+  "repo": "https://github.com/kaizen-ai-systems/mcp-server",
+  "icon": "./icon.png",
+  "tags": [
+    "databases",
+    "data",
+    "security"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "kaizen",
+      "--",
+      "docker",
+      "run",
+      "-i",
+      "--rm",
+      "-e",
+      "KAIZEN_API_KEY=${KAIZEN_API_KEY}",
+      "ghcr.io/kaizen-ai-systems/mcp-server:0.27.2"
+    ],
+    "env": [
+      {
+        "name": "KAIZEN_API_KEY",
+        "required": true,
+        "description": "Kaizen owner API key (full catalog) or short-lived kzt_v1. tenant token (single-tenant SQL mode).",
+        "url": "https://www.kaizenaisystems.com/signup"
+      }
+    ],
+    "notes": "Use a short-lived kzt_v1. tenant token instead of an owner key to lock the MCP server to one tenant's rows. Official MCP Registry ID: io.github.kaizen-ai-systems/mcp-server."
+  }
+}
