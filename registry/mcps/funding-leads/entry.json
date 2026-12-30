@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "funding-leads",
+  "type": "mcp",
+  "name": "Funding and New Business Leads",
+  "tagline": "Search funded startups, new US businesses, trucking carriers, and the Internet Archive.",
+  "description": "An open-source MCP server that lets AI agents find recently funded US startups from SEC Form D filings, newly registered trucking companies from FMCSA, and newly registered businesses in Colorado, New York, Connecticut, and Oregon. It also searches Internet Archive metadata. Each user supplies their own Apify token. Search calls are billed by Apify at $0.0025 per result for the three lead tools and $0.0015 per Internet Archive result, plus $0.00005 per Actor start at 1 GB. Calls default to five results with a $0.25 spending cap.",
+  "author": {
+    "name": "Asfandyar Khan",
+    "url": "https://github.com/asfandyarworks"
+  },
+  "homepage": "https://github.com/asfandyarworks/mcp-funding-leads#readme",
+  "repo": "https://github.com/asfandyarworks/mcp-funding-leads",
+  "icon": "./icon.png",
+  "tags": [
+    "business",
+    "sales",
+    "finance",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "funding-leads",
+      "--",
+      "npx",
+      "-y",
+      "github:asfandyarworks/mcp-funding-leads"
+    ],
+    "env": [
+      {
+        "name": "APIFY_TOKEN",
+        "required": true,
+        "description": "Your own Apify API token. Search calls are billed to your Apify account.",
+        "url": "https://console.apify.com/settings/integrations"
+      }
+    ],
+    "notes": "Requires Node.js 20 or later and Git. Call the free list_data_tools tool to verify installation without starting a paid search."
+  }
+}
