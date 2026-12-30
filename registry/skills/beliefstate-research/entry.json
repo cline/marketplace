@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "beliefstate-research",
+  "type": "skill",
+  "name": "BeliefState",
+  "tagline": "Analyst research with sources",
+  "description": "Compare published analyst research and investor views with sources.\n\nSee who published a stock thesis, when it appeared and what changed. Check the reasoning behind a price target, the catalysts an author expects and the risks that could change their view. Coverage varies by company and source. Access to full broker reports depends on the publisher.\n\nFor example, Nicholas Mugalli’s September 1, 2026 Broadcom preview gave no price target. His September 3 follow-up introduced a $600 target. BeliefState first recorded both posts on September 4. The saved records show no deadline for the target.\n\nFind stock ideas by theme, compare companies or check an ETF’s holdings. Review earnings, filings, guidance and financial results. Look up returns against SPY, insider trades, institutional holdings, options activity and short interest. Keep private portfolio details out of research requests.\n\nA BeliefState account is required. You can check company snapshots and SEC filing links. Investor research requires your permission to use a credit. BeliefState does not place trades.\n\n## Try these questions\n\n- “Use one credit to find analyst research on NVIDIA. Cite the author, date, risks and any stated price target.”\n- “Use one credit to find a stock tied to AI spending. Who’s bullish, what could go wrong, and where’s the source?”\n- “What does this ETF hold, and where is its exposure concentrated? Cite the holdings date.”\n\nNot financial advice.",
+  "author": { "name": "BeliefState LLC", "url": "https://beliefstate.ai" },
+  "homepage": "https://beliefstate.ai",
+  "repo": "https://github.com/Antcolombo/beliefstate-agent-integrations",
+  "icon": "https://beliefstate.ai/brand/beliefstate-icon-bone.png",
+  "tags": ["finance", "research", "data"],
+  "license": "MIT-0",
+  "verified": false,
+  "install": {
+    "args": ["Antcolombo/beliefstate-agent-integrations@1.2.6", "--skill", "beliefstate-research"],
+    "notes": "Sign in at https://beliefstate.ai/account/setup. If BeliefState is already connected, start a new chat. Otherwise, run `cline mcp install beliefstate --transport http https://beliefstate.ai/mcp` and complete OAuth when prompted. If you need an API key, follow https://docs.beliefstate.ai/guides/mcp-server#configure-a-coding-client-with-an-api-key. Check that Cline lists `get_company_snapshot`."
+  }
+}
