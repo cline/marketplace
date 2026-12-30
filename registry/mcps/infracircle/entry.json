@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "infracircle",
   "tagline": "Find the right bare metal server from Cline",
-  "description": "Compare bare metal and dedicated servers from many providers by price, CPU, RAM, disks, bandwidth and location, and read each provider's ratings. Read-only, no key and no account.",
+  "description": "Compare bare metal and dedicated servers from many providers by price, CPU, RAM, disks, bandwidth and location, read each provider's ratings, and post a server request that providers answer with their own offers, often a better deal than the listed prices. No key and no account.",
   "author": {
     "name": "infracircle"
   },
