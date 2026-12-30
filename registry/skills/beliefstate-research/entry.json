@@ -13,7 +13,7 @@
   "license": "MIT-0",
   "verified": false,
   "install": {
-    "args": ["Antcolombo/beliefstate-agent-integrations@1.2.6", "--skill", "beliefstate-research"],
+    "args": ["Antcolombo/beliefstate-agent-integrations@1.2.7", "--skill", "beliefstate-research"],
     "notes": "Sign in at https://beliefstate.ai/account/setup. If BeliefState is already connected, start a new chat. Otherwise, run `cline mcp install beliefstate --transport http https://beliefstate.ai/mcp` and complete OAuth when prompted. If you need an API key, follow https://docs.beliefstate.ai/guides/mcp-server#configure-a-coding-client-with-an-api-key. Check that Cline lists `get_company_snapshot`."
   }
 }
