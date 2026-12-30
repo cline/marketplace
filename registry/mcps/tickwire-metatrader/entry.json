@@ -1,0 +1,37 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tickwire-metatrader",
+  "type": "mcp",
+  "name": "Tickwire MetaTrader",
+  "tagline": "Read and trade MT4 and MT5 terminals hosted in the cloud",
+  "description": "A remote MCP server for hosted MetaTrader 4 and 5 terminals on Tickwire: account state, open positions, quotes, candles, history and audited idempotent order placement. Free sandbox tier with a demo account.",
+  "author": {
+    "name": "Tickwire Labs",
+    "url": "https://tickwire.io"
+  },
+  "homepage": "https://tickwire.io/metatrader-mcp-server/",
+  "repo": "https://github.com/Desmath3/metatrader-mcp",
+  "tags": [
+    "finance",
+    "data"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "tickwire-metatrader",
+      "--transport",
+      "http",
+      "https://api.tickwire.io/mcp"
+    ],
+    "env": [
+      {
+        "name": "TICKWIRE_AGENT_KEY",
+        "required": true,
+        "description": "Agent key (twag_...) created in the Tickwire dashboard, sent as a Bearer token.",
+        "url": "https://tickwire.io/dashboard/"
+      }
+    ]
+  }
+}
