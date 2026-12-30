@@ -1,0 +1,45 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "penpal",
+  "type": "mcp",
+  "name": "Penpal",
+  "tagline": "Local-first activity memory for AI agents on macOS",
+  "description": "Search enabled local activity and imported AI sessions, browse timelines, and retrieve stored evidence using per-client, category-scoped grants. Penpal's service and database run on your Mac; context returned to an AI host may be sent to its model provider. macOS 12+ only. Requires a matching local Penpal daemon and manual authorization before the MCP server can be used.",
+  "author": {
+    "name": "Harland",
+    "url": "https://github.com/Longfellow1"
+  },
+  "homepage": "https://github.com/Longfellow1/penpal",
+  "repo": "https://github.com/Longfellow1/penpal",
+  "icon": "https://raw.githubusercontent.com/Longfellow1/penpal/v0.6.0/assets/brand/penpal-mark.svg",
+  "tags": [
+    "memory",
+    "productivity",
+    "software"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "penpal",
+      "--",
+      "uvx",
+      "penpal-mcp==0.6.0"
+    ],
+    "env": [
+      {
+        "name": "PENPAL_CLIENT",
+        "required": true,
+        "description": "Client ID for a locally created grant, e.g. cline.",
+        "url": "https://github.com/Longfellow1/penpal/blob/v0.6.0/README.en.md#quick-start"
+      },
+      {
+        "name": "PENPAL_TOKEN",
+        "required": true,
+        "description": "Token from the same client's local grant; keep secret."
+      }
+    ],
+    "notes": "On the same Mac, first install and initialize Penpal 0.6.0 (the current stable Homebrew package: `brew install longfellow1/penpal/penpal && penpal install init`). Run `penpal doctor` and review source permissions; use only the sources and categories you intend to share. Ensure `uvx` is available. Create a scoped read-only grant, for example `penpal mcp grant cline --buckets Work,Personal --operations read`. In Cline's MCP settings, set PENPAL_CLIENT=cline and PENPAL_TOKEN to the token printed for that grant. The marketplace command registers only the stdio client; it does not install/start the daemon or grant access. Cline configuration is manual; no real-device Cline compatibility claim."
+  }
+}
