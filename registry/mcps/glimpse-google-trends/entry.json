@@ -3,8 +3,8 @@
   "id": "glimpse-google-trends",
   "type": "mcp",
   "name": "Glimpse",
-  "tagline": "Compare keywords and spot seasonal trends with Google Trends data and estimated search volumes.",
-  "description": "Access live Google Trends data and estimated absolute search volumes to compare keywords, analyze seasonality, and track changes in search demand over time.",
+  "tagline": "Google Trends data and estimated search volumes",
+  "description": "Compare up to five keywords, analyze seasonality, and track demand with Google Trends data and estimated absolute search volumes. Explore five years of historical data worldwide or by country.",
   "author": {
     "name": "Glimpse",
     "url": "https://meetglimpse.com/"
@@ -22,7 +22,8 @@
       "--transport",
       "http",
       "https://api.meetglimpse.com/mcp"
-    ]
+    ],
+    "notes": "Try sample searches without signing in. For other searches, sign in to Glimpse through your browser. Free usage is limited, and paid calls are disabled by default."
   },
   "repo": "https://github.com/meetglimpse/google-trends-mcp-server",
   "homepage": "https://meetglimpse.com/google-trends-mcp-server/",
