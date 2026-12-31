@@ -1,0 +1,21 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "goony",
+  "type": "mcp",
+  "name": "Goony",
+  "tagline": "Fit focused work around meetings and deadlines.",
+  "description": "Ask Goony to find time for a code review, split a project into work sessions, or replan your week after a meeting runs long. Goony can read and update your planner.",
+  "author": {
+    "name": "Goony",
+    "url": "https://goonyai.com"
+  },
+  "homepage": "https://goonyai.com",
+  "icon": "https://goonyai.com/icon-512.png",
+  "tags": ["productivity"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["goony", "--transport", "http", "https://goonyai.com/mcp"],
+    "notes": "Sign in to Goony in your browser and approve access to your planner. No API key is required."
+  }
+}
