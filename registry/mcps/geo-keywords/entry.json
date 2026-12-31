@@ -1,0 +1,36 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "geo-keywords",
+  "type": "mcp",
+  "name": "GEO Keywords",
+  "tagline": "See which keywords to target first for AI search.",
+  "description": "Ask Cline to estimate the cost of scoring the keywords in a CSV. After you approve a credit limit, Cline can add GeoZ’s Signal and Pulse scores alongside each keyword, keeping the original row order and duplicates. An active paid GEO Keywords subscription is required. Only scoring spends credits.",
+  "author": {
+    "name": "GeoZ Inc",
+    "url": "https://geoz.ai/"
+  },
+  "homepage": "https://keywords.geoz.ai/docs#mcp",
+  "icon": "./icon.svg",
+  "tags": ["marketing", "research", "data"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "geo-keywords",
+      "--transport",
+      "http",
+      "https://keywords.geoz.ai/mcp",
+      "--header",
+      "Authorization: Bearer <GEO_API_KEY>"
+    ],
+    "env": [
+      {
+        "name": "GEO_API_KEY",
+        "required": true,
+        "description": "Use a GEO Keywords subscriber API key. Enable scoring only if you want Cline to spend credits.",
+        "url": "https://keywords.geoz.ai/docs#authentication"
+      }
+    ],
+    "notes": "In Cline’s local MCP settings, replace <GEO_API_KEY> including the brackets with your key. Keep the Bearer prefix and space. Reconnect and run get_usage to check your balance for free. A read-only key also supports quote_keywords and get_results. Review the quote and approve a credit limit before using score_keywords."
+  }
+}
