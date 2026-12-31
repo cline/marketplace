@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "tokino",
+  "type": "mcp",
+  "name": "Tokino",
+  "tagline": "Check whether AI recommends your local business.",
+  "description": "Bring a dated, saved business check into your assistant: the question tested, who was named, and the next step for your business. The check_business tool works without a Tokino account. Connect with OAuth to read your business’s saved AI answers, cited sources, rival comparisons, Maps results, site findings, Google reviews, and work awaiting your action.",
+  "author": {
+    "name": "Tokino",
+    "url": "https://tokino.ai"
+  },
+  "homepage": "https://tokino.ai/developers/visibility",
+  "icon": "https://tokino.ai/app-icons/tokino-192.png",
+  "tags": [
+    "marketing",
+    "business"
+  ],
+  "verified": false,
+  "install": {
+    "args": [
+      "tokino",
+      "--transport",
+      "http",
+      "https://tokino.ai/mcp"
+    ],
+    "notes": "The business check needs no Tokino account. For connected-business tools, choose Connect, sign in to Tokino, and Allow access to your business. The Tokino plan includes the connection during the free period."
+  }
+}
