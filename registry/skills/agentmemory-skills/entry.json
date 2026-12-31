@@ -1,0 +1,32 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "agentmemory-skills",
+  "type": "skill",
+  "name": "AgentMemory Skills",
+  "tagline": "Recall, remember, hand off, and learn from project context",
+  "description": "Installs 18 AgentMemory skills for saving and recalling knowledge, session handoffs, lessons, history, and configuration guidance. The bundle is pinned to the 0.9.41 source commit.",
+  "author": {
+    "name": "Rohit Ghumare",
+    "url": "https://github.com/rohitg00"
+  },
+  "homepage": "https://agent-memory.dev",
+  "repo": "https://github.com/rohitg00/agentmemory",
+  "icon": "./icon.svg",
+  "tags": [
+    "memory",
+    "software",
+    "productivity"
+  ],
+  "license": "Apache-2.0",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "https://github.com/rohitg00/agentmemory/tree/5e7d62a66a2b5b34b738d6fb832f5b219b302953/plugin/skills",
+      "--skill",
+      "*",
+      "--global"
+    ],
+    "notes": "Installs all 18 skills at user scope for use across projects. Requires Node.js 22.20 or newer for the skills installer. Install the companion AgentMemory MCP entry and run `npx -y @agentmemory/agentmemory@0.9.41` separately for the full tool set. Automatic capture of prompts and tool activity requires a separate hook integration."
+  }
+}
