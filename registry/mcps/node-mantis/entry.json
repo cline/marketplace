@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "node-mantis",
+  "type": "mcp",
+  "name": "Node Mantis",
+  "tagline": "Run browser tasks and collect structured data from websites.",
+  "description": "Give Node Mantis a task in plain language to navigate pages, fill forms, or compare information across sites. The MCP server runs locally and connects to the usage-based Node Mantis service. An API key is required.",
+  "author": { "name": "Node Mantis" },
+  "homepage": "https://nodemantis.com/docs/mcp",
+  "repo": "https://github.com/Node-Mantis/node-mantis-mcp",
+  "icon": "./icon.png",
+  "license": "MIT",
+  "tags": ["software", "data", "research"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["node-mantis", "--", "npx", "-y", "node-mantis", "mcp"],
+    "env": [
+      {
+        "name": "NODEMANTIS_API_KEY",
+        "required": true,
+        "description": "API key for the usage-based Node Mantis service",
+        "url": "https://nodemantis.com/app"
+      }
+    ]
+  }
+}
