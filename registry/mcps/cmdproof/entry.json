@@ -1,0 +1,35 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "cmdproof",
+  "type": "mcp",
+  "name": "CmdProof",
+  "tagline": "Validate CLI flags and subcommands against versioned specs before running them.",
+  "description": "CmdProof statically validates terminal commands — flags, subcommands, option values and version ranges — against evidence-backed specifications for nine CLIs (docker incl. compose, gh, git, kubectl, npm, pnpm, pytest, python, uv). It never executes or approves the command it checks. Exposes validate_command, validate_argv, scan_script, list_supported_commands and get_validation_explanation over stdio MCP.",
+  "author": {
+    "name": "Majid Asghari Tabrizi",
+    "url": "https://github.com/MajidAsghariTabrizi"
+  },
+  "homepage": "https://majidasgharitabrizi.github.io/cmdproof/",
+  "repo": "https://github.com/MajidAsghariTabrizi/cmdproof",
+  "icon": "./icon.svg",
+  "tags": [
+    "software"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "cmdproof",
+      "--",
+      "uvx",
+      "--from",
+      "git+https://github.com/MajidAsghariTabrizi/cmdproof.git@v0.2.0",
+      "cmdproof",
+      "mcp",
+      "serve",
+      "--transport",
+      "stdio"
+    ]
+  }
+}

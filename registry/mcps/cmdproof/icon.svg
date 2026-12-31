@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="CmdProof logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1f27"/>
+      <stop offset="1" stop-color="#0f1115"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#262b36" stroke-width="4"/>
+  <!-- terminal window -->
+  <rect x="92" y="140" width="328" height="232" rx="28" fill="#151922" stroke="#2b3345" stroke-width="6"/>
+  <circle cx="132" cy="178" r="9" fill="#ff5f57"/>
+  <circle cx="162" cy="178" r="9" fill="#febc2e"/>
+  <circle cx="192" cy="178" r="9" fill="#28c840"/>
+  <!-- prompt chevron -->
+  <path d="M138 238 L182 270 L138 302" fill="none" stroke="url(#accent)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- proof check -->
+  <path d="M218 274 L252 308 L330 226" fill="none" stroke="#4ade80" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- cursor block -->
+  <rect x="356" y="292" width="26" height="14" rx="3" fill="#f5f1e8" opacity="0.9"/>
+  <!-- underline signature -->
+  <text x="256" y="438" text-anchor="middle" font-family="ui-monospace, Consolas, Menlo, monospace" font-size="44" font-weight="700" letter-spacing="2" fill="#f5f1e8">cmdproof</text>
+  <rect x="196" y="454" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>
