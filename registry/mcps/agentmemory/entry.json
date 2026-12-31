@@ -26,7 +26,7 @@
       "--",
       "npx",
       "-y",
-      "@agentmemory/mcp@0.9.40"
+      "@agentmemory/mcp@0.9.41"
     ],
     "env": [
       {
@@ -45,6 +45,6 @@
         "description": "Set to 1 to require the daemon and disable the separate local fallback store."
       }
     ],
-    "notes": "Requires Node.js 20 or newer. Start `npx -y @agentmemory/agentmemory@0.9.40` in a separate terminal and keep it running. The bridge discovers local credentials automatically. Remote servers require HTTPS and AGENTMEMORY_SECRET. If the daemon is unreachable, the bridge can use seven tools with a separate local store. Set AGENTMEMORY_FORCE_PROXY=1 to require the daemon. Model and embedding providers process data only when configured."
+    "notes": "Requires Node.js 20 or newer. Start `npx -y @agentmemory/agentmemory@0.9.41` in a separate terminal and keep it running. The bridge discovers local credentials automatically. Remote servers require HTTPS and AGENTMEMORY_SECRET. If the daemon is unreachable, the bridge can use seven tools with a separate local store. Set AGENTMEMORY_FORCE_PROXY=1 to require the daemon. Model and embedding providers process data only when configured."
   }
 }
