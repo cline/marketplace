@@ -24,7 +24,7 @@
       "--",
       "uvx",
       "--from",
-      "cmdproof[mcp] @ git+https://github.com/MajidAsghariTabrizi/cmdproof@81a92ebbca50adb5dab01932e68199a1827d7ac8",
+      "cmdproof[mcp]",
       "cmdproof",
       "mcp",
       "serve",
