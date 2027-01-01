@@ -1,0 +1,31 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "analyst-ai",
+  "type": "mcp",
+  "name": "analyst.ai",
+  "tagline": "Live user-perspective QA for web apps, Android APKs, and localhost",
+  "description": "Outside-the-repo live QA over MCP. AI analysts walk your live web app, Android .apk build, or local dev server like a new customer, return ranked bugs with screenshots and ready-to-paste fix briefs, and re-verify fixes automatically.",
+  "author": {
+    "name": "analyst.ai",
+    "url": "https://analyst.ai"
+  },
+  "icon": "./icon.svg",
+  "homepage": "https://analyst.ai/agents/",
+  "repo": "https://github.com/AnalystAIlab/analyst-ai-mcp",
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "analyst-ai",
+      "--transport",
+      "http",
+      "https://analyze.analyst.ai/mcp/auth"
+    ],
+    "notes": "Sign in via OAuth 2.1 in your browser, or use guest mode at https://analyze.analyst.ai/mcp. For localhost or Android .apk checks, run `npx -y @analyst-ai/cli@latest mcp`. Setup guide: https://analyst.ai/agents/"
+  }
+}
