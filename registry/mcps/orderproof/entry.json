@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "orderproof",
+  "type": "mcp",
+  "name": "OrderProof",
+  "tagline": "Reconcile supplier quotes, stock and open purchase orders with auditable SKU evidence.",
+  "description": "Free public beta for procurement reconciliation. Compare supplier prices across up to 12 suppliers, normalize uniquely matched SKU formatting, and plan replenishment using user-provided inventory, monthly demand and complete open purchase orders. Returns reviewable decisions, source-row evidence and exceptions; does not place orders, access live inventory, or verify vehicle fitment. The hosted API accepts up to 500 rows per input; larger datasets can use the separate local workbook kit. Read-only, no OrderProof account or API key required. Developer docs: https://orderproof.bar595959.chatgpt.site/developers. Synthetic benchmark: https://orderproof.bar595959.chatgpt.site/benchmark.",
+  "author": {
+    "name": "OrderProof",
+    "url": "https://orderproof.bar595959.chatgpt.site/"
+  },
+  "homepage": "https://orderproof.bar595959.chatgpt.site/",
+  "icon": "https://orderproof.bar595959.chatgpt.site/brand.svg",
+  "tags": [
+    "business",
+    "data",
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "orderproof",
+      "--transport",
+      "http",
+      "https://orderproof.bar595959.chatgpt.site/agent/mcp"
+    ],
+    "notes": "No OrderProof account or API key. Test orderproof_synthetic_demo with {}; expect 53 suggested units and USD 595 estimated spend. Only send data you are authorized to use; this is a planning aid, not order placement."
+  }
+}
