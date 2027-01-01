@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/skill.schema.json",
+  "id": "analyst-ai",
+  "type": "skill",
+  "name": "analyst.ai QA Loop",
+  "tagline": "Run outside-the-repo live web and Android QA, fix ranked bugs, and re-verify",
+  "description": "Guides your coding agent to connect analyst.ai over MCP, run live user-perspective QA on web apps, localhost builds, or Android .apk files, patch ranked P0/P1 findings from screenshot briefs, and re-check fixes.",
+  "author": {
+    "name": "analyst.ai",
+    "url": "https://analyst.ai"
+  },
+  "icon": "./icon.svg",
+  "homepage": "https://analyst.ai/agents/",
+  "repo": "https://github.com/AnalystAIlab/skills",
+  "tags": [
+    "software",
+    "productivity"
+  ],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "AnalystAIlab/skills"
+    ]
+  }
+}
