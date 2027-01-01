@@ -4,7 +4,7 @@
   "type": "mcp",
   "name": "SuperToken",
   "tagline": "Prepaid AI API credits: list models and chat via one OpenAI-compatible key",
-  "description": "MCP server for SuperToken (supertoken.id), a prepaid AI API credit service — not a cryptocurrency or token project. One API key reaches a hosted model catalog through an OpenAI-compatible endpoint (https://api.supertoken.id/v1), paid with prepaid quota packages instead of a subscription. Tools: `list_models` lists the models available to your key; `chat` sends a chat completion (default model `st/GLM-5.3-Flash`) and charges prepaid quota.",
+  "description": "MCP server for SuperToken (supertoken.id), a prepaid AI API credit service — not a cryptocurrency or token project. One API key reaches a hosted model catalog through an OpenAI-compatible endpoint (https://api.supertoken.id/v1), paid with prepaid quota packages instead of a subscription. Tools: `list_models` lists the models available to your key; `chat` sends a chat completion (default model `supertoken/glm-5.3-flash`) and charges prepaid quota.",
   "author": { "name": "SuperToken", "url": "https://supertoken.id" },
   "homepage": "https://supertoken.id",
   "repo": "https://github.com/yanstd888/supertoken-mcp",
