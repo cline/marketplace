@@ -1,0 +1,27 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "pacevault",
+  "type": "mcp",
+  "name": "PaceVault",
+  "tagline": "Historical point-in-time basketball data for backtesting and analysis",
+  "description": "Remote MCP server for PaceVault basketball data API (pacevault.dev): game archives, decision-point line history, quarter lines, stats, standings, schedules and rosters across 40+ competitions. 12 tools; leagues and coverage work without a key. Free 306-game sample season, plans from $2.",
+  "author": { "name": "PaceVault", "url": "https://pacevault.dev/?utm_source=cline-marketplace&utm_medium=listing&utm_campaign=ops-sprint-202701" },
+  "homepage": "https://pacevault.dev/?utm_source=cline-marketplace&utm_medium=listing&utm_campaign=ops-sprint-202701",
+  "repo": "https://github.com/pacevault-dev/pacevault-mcp",
+  "icon": "https://pacevault.dev/logo-192.png",
+  "tags": ["data", "research"],
+  "license": "MIT",
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["pacevault", "--transport", "http", "https://api.pacevault.dev/mcp", "--header", "Authorization: Bearer <your-key>"],
+    "env": [
+      {
+        "name": "PACEVAULT_API_KEY",
+        "required": false,
+        "description": "PaceVault API key for tools beyond leagues and coverage. Plans from $2.",
+        "url": "https://pacevault.dev/?utm_source=cline-marketplace&utm_medium=listing&utm_campaign=ops-sprint-202701"
+      }
+    ]
+  }
+}
