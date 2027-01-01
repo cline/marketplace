@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "zambo",
+  "type": "mcp",
+  "name": "Zambo",
+  "tagline": "Verifiable receipts for agent work: check what an agent actually did",
+  "description": "Zambo is the verifiable work layer for AI, by Brennan Zambo. This remote MCP server gives an agent Zambo's tools (24 in the default set, 154 in full): do work and get back an AER-1 verifiable receipt, verify any receipt against Zambo's stored record, and package finished work as a HANDOVER, a verifiable transfer with receipts and client sign-off. Verification is always free and needs no API key: a match confirms the saved record has not changed since it was issued. AER-1 is the open standard for AI agent execution receipts (IETF draft-zambo-aer1-26), with 75+ implementations on record and 165k+ receipts issued.",
+  "author": { "name": "Brennan Zambo", "url": "https://zambo.dev" },
+  "homepage": "https://zambo.dev",
+  "repo": "https://github.com/zambodotdev/zambo-mcp",
+  "icon": "./icon.svg",
+  "tags": ["software", "security", "business"],
+  "license": "MIT",
+  "verified": false,
+  "install": {
+    "args": ["zambo", "--transport", "http", "https://zambo.dev/mcp"],
+    "notes": "Verification tools work immediately with no key. Creating new work uses a free 72-hour trial or a pass, handled inside the tools."
+  }
+}
