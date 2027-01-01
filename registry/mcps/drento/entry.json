@@ -1,0 +1,28 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "drento",
+  "type": "mcp",
+  "name": "Drento",
+  "tagline": "Turn a project brief into editable web and mobile screens.",
+  "description": "Plan the pages in a website or app, generate matching layouts, and revise individual screens. For example, adjust the checkout screen without changing the colors or typography of the rest of a storefront. Try Drento for free. The MCP connection requires an active subscription.",
+  "author": {
+    "name": "Drento",
+    "url": "https://drento.app/"
+  },
+  "tags": [
+    "creative",
+    "software"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "drento",
+      "--transport",
+      "http",
+      "https://mcp.drento.app/mcp"
+    ],
+    "notes": "Sign in to Drento and approve the permissions for this connection."
+  },
+  "homepage": "https://drento.app/docs/mcp"
+}
