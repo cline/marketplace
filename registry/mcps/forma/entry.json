@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "forma",
+  "type": "mcp",
+  "name": "Forma",
+  "tagline": "Quote and generate images, video and speech with a prepaid Forma account.",
+  "description": "Discover media-generation models and workflows, obtain exact quotes, approve a maximum spend before starting generation, and check job status or fetch results. Generation uses prepaid balance; quotes do not reserve funds or start generation. This entry uses Streamable HTTP with a user-supplied Forma API key. See the installation notes and Forma documentation before connecting.",
+  "author": { "name": "Forma", "url": "https://forma.cam" },
+  "homepage": "https://forma.cam/api-mcp",
+  "tags": ["creative"],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": ["forma", "--transport", "http", "https://forma.cam/api/v1/mcp", "--header", "Authorization: Bearer <FORMA_API_KEY>"],
+    "notes": "Create your own Forma API key and set a spending limit at https://forma.cam/settings#api-keys. Replace <FORMA_API_KEY> in the Authorization header with your own key through your client's secure configuration; do not share the real key in a public configuration or issue. Approve the exact quote before generation. See https://forma.cam/api-mcp for documentation. Automatic OAuth connection compatibility is not claimed by this entry."
+  }
+}
