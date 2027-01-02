@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "crawlapi",
+  "type": "mcp",
+  "name": "crawlapi",
+  "tagline": "Scrape web pages and PDFs to markdown or JSON",
+  "description": "Web scraping API, CLI & MCP server for AI agents. Any URL, JS page, or PDF to markdown or JSON.",
+  "icon": "./icon.svg",
+  "author": {
+    "name": "crawlapi",
+    "url": "https://crawlapi.dev"
+  },
+  "tags": [
+    "software",
+    "research",
+    "data"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "crawlapi",
+      "--transport",
+      "http",
+      "https://mcp.crawlapi.dev/mcp"
+    ]
+  },
+  "homepage": "https://crawlapi.dev",
+  "repo": "https://github.com/crawlapi-dev/crawl"
+}
