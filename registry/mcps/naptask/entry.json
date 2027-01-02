@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "naptask",
+  "type": "mcp",
+  "name": "Naptask",
+  "tagline": "A calm task manager for you, your team and your AI agents.",
+  "description": "Connect Cline to your [Naptask](https://naptask.com) workspace to see assigned and overdue cards, create and update tasks, assign teammates, set due dates, add checklists and comments, and move cards between lists. Cline uses your own Naptask permissions.\n\nA Naptask account with a confirmed email address is required. The Free plan supports up to 3 members and includes 100 MCP calls a day.",
+  "author": {
+    "name": "Abdelrhman Said",
+    "url": "https://naptask.com"
+  },
+  "homepage": "https://naptask.com",
+  "repo": "https://github.com/AbdelrhmanSaid/naptask-cursor-plugin",
+  "icon": "https://naptask.com/icons/icon-512.png",
+  "tags": [
+    "productivity"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "naptask",
+      "--transport",
+      "http",
+      "https://naptask.com/mcp"
+    ],
+    "notes": "Sign in to Naptask and approve access when prompted."
+  }
+}
