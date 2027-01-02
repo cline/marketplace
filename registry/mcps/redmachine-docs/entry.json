@@ -1,0 +1,30 @@
+{
+  "$schema": "../../../schemas/mcp.schema.json",
+  "id": "redmachine-docs",
+  "type": "mcp",
+  "name": "RedMachine Docs",
+  "tagline": "Ask about RedMachine, the tool that makes sure your tests catch mistakes in the lines you changed",
+  "description": "Your assistant says the tests pass. RedMachine makes them prove it. This read-only, no-sign-in MCP server gives your assistant the RedMachine documents: overview, search, install steps, how to use it with an assistant, and pricing and terms. RedMachine itself is one command-line tool for Rust, Python, JavaScript, TypeScript, Go and Swift. It runs on your own machine, makes sure your tests catch mistakes in the lines you changed, and gives you a PASS or FAIL with a receipt. It is sold at https://redmachine.dev: one payment, no subscription.",
+  "author": {
+    "name": "XETENET LLC",
+    "url": "https://redmachine.dev"
+  },
+  "tags": [
+    "software",
+    "research"
+  ],
+  "verified": false,
+  "featured": false,
+  "install": {
+    "args": [
+      "redmachine-docs",
+      "--transport",
+      "http",
+      "https://redmachine.dev/mcp"
+    ],
+    "notes": "No sign-in or key is needed for this docs server. To judge a change, install the RedMachine program and activate a license key: https://redmachine.dev/download/."
+  },
+  "homepage": "https://redmachine.dev",
+  "repo": "https://github.com/xetenet/redmachine",
+  "license": "Proprietary"
+}
